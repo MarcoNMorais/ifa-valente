@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 16:15:43",
+  "atualizado_em": "30/11/2026 16:15:52",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107733,
-    "total_farmacia": 30573,
-    "total_geral": 138306,
+    "total_farmacia": 30548,
+    "total_geral": 138281,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -5951,19 +5951,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 600,
-      "farmacia": 125,
+      "farmacia": 100,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 725,
+      "total": 700,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 13:42:39",
+      "atualizado_em": "2026-11-30 16:15:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5977,17 +5977,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 150
+          "quantidade": 125
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1060,
-      "previsao_20_dias": 1060,
+      "minimo_alerta": 1064,
+      "previsao_20_dias": 1064,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 52.95,
-      "total_saida_historica": 5825,
-      "cobertura_dias": 13.7,
+      "media_diaria_saida": 53.18,
+      "total_saida_historica": 5850,
+      "cobertura_dias": 13.2,
       "alerta_estoque": true
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7384,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 16:15:50",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7383,
       "item_id": 102,
       "produto_nome": "Seringa 5ml",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:57:59",
       "item": "Ondansetrona 2mg/ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6884,
-      "item_id": 11,
-      "produto_nome": "Midazolam 5mg/ml 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:57:50",
-      "item": "Midazolam 5mg/ml 10ml",
       "usuario": "Leiliana"
     }
   ]
