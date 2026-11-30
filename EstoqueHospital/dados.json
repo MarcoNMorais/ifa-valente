@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 11:29:15",
+  "atualizado_em": "30/11/2026 11:29:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108593,
-    "total_farmacia": 31758,
-    "total_geral": 140351,
+    "total_farmacia": 31757,
+    "total_geral": 140350,
     "perto_de_terminar": 38,
     "zerados": 15
   },
@@ -12055,19 +12055,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 12,
-      "farmacia": 4,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 16,
+      "total": 15,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 11:29:13",
+      "atualizado_em": "2026-11-30 11:29:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12081,17 +12081,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 3
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 3,
-      "previsao_20_dias": 3,
+      "minimo_alerta": 4,
+      "previsao_20_dias": 4,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 49,
-      "media_diaria_saida": 0.14,
-      "total_saida_historica": 7,
-      "cobertura_dias": 112.0,
+      "media_diaria_saida": 0.16,
+      "total_saida_historica": 8,
+      "cobertura_dias": 91.9,
       "alerta_estoque": false
     },
     {
@@ -17735,6 +17735,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7272,
+      "item_id": 410,
+      "produto_nome": "oleo de girasol AGE",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 11:29:44",
+      "item": "oleo de girasol AGE",
+      "usuario": "Assucena"
+    },
     {
       "id": 7270,
       "item_id": 195,
@@ -25218,21 +25233,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:33:52",
       "item": "Succinil 100mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6772,
-      "item_id": 163,
-      "produto_nome": "Eletrodo ECG descartável",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:33:39",
-      "item": "Eletrodo ECG descartável",
       "usuario": "Leiliana"
     }
   ]
