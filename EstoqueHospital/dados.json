@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "30/11/2026 13:45:32",
+  "atualizado_em": "30/11/2026 13:45:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 107743,
-    "total_farmacia": 30917,
+    "total_almoxarifado": 107733,
+    "total_farmacia": 30927,
     "total_geral": 138660,
     "perto_de_terminar": 38,
     "zerados": 16
@@ -10257,8 +10257,8 @@
       "nome": "Luva de látex tam. M",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 110,
-      "farmacia": 3,
+      "almoxarifado": 100,
+      "farmacia": 13,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10270,7 +10270,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 13:39:15",
+      "atualizado_em": "2026-11-30 13:45:47",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10278,13 +10278,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 100
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 16
         }
       ],
       "minimo_manual": 0,
@@ -17722,6 +17722,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7362,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 13:45:47",
+      "item": "Luva de látex tam. M",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7361,
       "item_id": 102,
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:52:23",
       "item": "ABAIXADOR DE LINGUA",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6862,
-      "item_id": 75,
-      "produto_nome": "Escopolamina 20mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:52:06",
-      "item": "Escopolamina 20mg",
       "usuario": "Leiliana"
     }
   ]
