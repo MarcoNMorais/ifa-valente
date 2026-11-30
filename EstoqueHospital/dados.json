@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 13:36:55",
+  "atualizado_em": "30/11/2026 13:37:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108593,
-    "total_farmacia": 30732,
-    "total_geral": 139325,
+    "total_farmacia": 30730,
+    "total_geral": 139323,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -14809,19 +14809,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6,
-      "farmacia": 15,
+      "farmacia": 13,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 21,
+      "total": 19,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-24 10:22:17",
+      "atualizado_em": "2026-11-30 13:37:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -14835,7 +14835,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 15
+          "quantidade": 13
         }
       ],
       "minimo_manual": 0,
@@ -14843,9 +14843,9 @@
       "previsao_20_dias": 2,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 0.08,
-      "total_saida_historica": 9,
-      "cobertura_dias": 256.7,
+      "media_diaria_saida": 0.1,
+      "total_saida_historica": 11,
+      "cobertura_dias": 190.0,
       "alerta_estoque": false
     },
     {
@@ -17722,6 +17722,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7327,
+      "item_id": 173,
+      "produto_nome": "Sonda Foley nº 16 - 2 vias",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 13:37:22",
+      "item": "Sonda Foley nº 16 - 2 vias",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7326,
       "item_id": 276,
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:45:55",
       "item": "Agulha 30x8",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6827,
-      "item_id": 200,
-      "produto_nome": "Caixa de perfurocortante",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:45:44",
-      "item": "Caixa de perfurocortante",
       "usuario": "Leiliana"
     }
   ]
