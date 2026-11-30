@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 16:13:42",
+  "atualizado_em": "30/11/2026 16:13:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107733,
-    "total_farmacia": 30796,
-    "total_geral": 138529,
+    "total_farmacia": 30790,
+    "total_geral": 138523,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -2553,19 +2553,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 46,
+      "farmacia": 40,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 116,
+      "total": 110,
       "minimo": 0,
       "validade": "2027-05",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-24 10:22:17",
+      "atualizado_em": "2026-11-30 16:13:49",
       "validade_mais_proxima": "2027-05",
       "vencimento_mais_proximo": "2027-05",
       "lotes_validade": [
@@ -2573,7 +2573,7 @@
           "local": "farmacia",
           "validade": "2027-05",
           "lote": "",
-          "quantidade": 46
+          "quantidade": 40
         },
         {
           "local": "almoxarifado",
@@ -2583,13 +2583,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 19,
-      "previsao_20_dias": 19,
+      "minimo_alerta": 20,
+      "previsao_20_dias": 20,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 0.92,
-      "total_saida_historica": 101,
-      "cobertura_dias": 126.3,
+      "media_diaria_saida": 0.97,
+      "total_saida_historica": 107,
+      "cobertura_dias": 113.1,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7371,
+      "item_id": 56,
+      "produto_nome": "Benzilpenicilina 600 UI",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 16:13:49",
+      "item": "Benzilpenicilina 600 UI",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7370,
       "item_id": 203,
       "produto_nome": "Soro fisiológico 250ml",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:54:14",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6871,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:54:04",
-      "item": "Gelco nº 24",
       "usuario": "Leiliana"
     }
   ]
