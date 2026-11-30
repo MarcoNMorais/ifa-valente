@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 13:32:59",
+  "atualizado_em": "30/11/2026 13:33:10",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108593,
-    "total_farmacia": 31064,
-    "total_geral": 139657,
+    "total_farmacia": 31004,
+    "total_geral": 139597,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -560,19 +560,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5300,
-      "farmacia": 655,
+      "farmacia": 595,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5955,
+      "total": 5895,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 11:32:30",
+      "atualizado_em": "2026-11-30 13:33:08",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -586,17 +586,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 655
+          "quantidade": 595
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1738,
-      "previsao_20_dias": 1738,
+      "minimo_alerta": 1752,
+      "previsao_20_dias": 1752,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 88,
-      "media_diaria_saida": 86.88,
-      "total_saida_historica": 7645,
-      "cobertura_dias": 68.5,
+      "media_diaria_saida": 87.56,
+      "total_saida_historica": 7705,
+      "cobertura_dias": 67.3,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7312,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 13:33:08",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7311,
       "item_id": 385,
       "produto_nome": "LIDOCAINA S/ VASO",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:43:09",
       "item": "Diclofenaco 25mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6812,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:43:00",
-      "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Leiliana"
     }
   ]
