@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 16:17:24",
+  "atualizado_em": "30/11/2026 16:17:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107709,
-    "total_farmacia": 30530,
-    "total_geral": 138239,
+    "total_farmacia": 30529,
+    "total_geral": 138238,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -7565,19 +7565,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 177,
-      "farmacia": 6,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 183,
+      "total": 182,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-24 10:22:17",
+      "atualizado_em": "2026-11-30 16:17:33",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7591,17 +7591,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 8
+          "quantidade": 7
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 5,
-      "previsao_20_dias": 5,
+      "minimo_alerta": 6,
+      "previsao_20_dias": 6,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
       "media_diaria_saida": 0.25,
-      "total_saida_historica": 27,
-      "cobertura_dias": 745.6,
+      "total_saida_historica": 28,
+      "cobertura_dias": 715.0,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7391,
+      "item_id": 175,
+      "produto_nome": "Fita cirúrgica microporosa",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 16:17:33",
+      "item": "Fita cirúrgica microporosa",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7390,
       "item_id": 294,
       "produto_nome": "Glicerina 12%",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:59:37",
       "item": "AGULHA  40X1,2",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6891,
-      "item_id": 12,
-      "produto_nome": "Morfina 10mg/ml 1ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 14,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:59:27",
-      "item": "Morfina 10mg/ml 1ml",
       "usuario": "Leiliana"
     }
   ]
