@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 13:40:04",
+  "atualizado_em": "30/11/2026 13:40:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108393,
-    "total_farmacia": 30824,
-    "total_geral": 139217,
+    "total_farmacia": 30804,
+    "total_geral": 139197,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -15943,19 +15943,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 908,
-      "farmacia": 159,
+      "farmacia": 139,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1067,
+      "total": 1047,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 13:39:25",
+      "atualizado_em": "2026-11-30 13:40:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15969,17 +15969,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 207
+          "quantidade": 187
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 550,
-      "previsao_20_dias": 550,
+      "minimo_alerta": 553,
+      "previsao_20_dias": 553,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 27.45,
-      "total_saida_historica": 3020,
-      "cobertura_dias": 38.9,
+      "media_diaria_saida": 27.64,
+      "total_saida_historica": 3040,
+      "cobertura_dias": 37.9,
       "alerta_estoque": false
     },
     {
@@ -17728,6 +17728,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7338,
+      "item_id": 203,
+      "produto_nome": "Soro fisiológico 250ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 13:40:15",
+      "item": "Soro fisiológico 250ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7337,
       "item_id": 204,
@@ -25211,21 +25226,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:48:00",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6838,
-      "item_id": 194,
-      "produto_nome": "Lanceta de segurança",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:47:50",
-      "item": "Lanceta de segurança",
       "usuario": "Leiliana"
     }
   ]
