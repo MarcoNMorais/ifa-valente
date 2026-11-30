@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 11:27:57",
+  "atualizado_em": "30/11/2026 11:28:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108597,
-    "total_farmacia": 31844,
-    "total_geral": 140441,
+    "total_farmacia": 31824,
+    "total_geral": 140421,
     "perto_de_terminar": 38,
     "zerados": 15
   },
@@ -12233,19 +12233,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 160,
+      "farmacia": 140,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 160,
+      "total": 140,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-27 10:29:10",
+      "atualizado_em": "2026-11-30 11:28:02",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12253,17 +12253,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 190
+          "quantidade": 170
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 335,
-      "previsao_20_dias": 335,
+      "minimo_alerta": 339,
+      "previsao_20_dias": 339,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 107,
-      "media_diaria_saida": 16.73,
-      "total_saida_historica": 1790,
-      "cobertura_dias": 9.6,
+      "media_diaria_saida": 16.92,
+      "total_saida_historica": 1810,
+      "cobertura_dias": 8.3,
       "alerta_estoque": true
     },
     {
@@ -17729,6 +17729,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7262,
+      "item_id": 238,
+      "produto_nome": "Ondansetrona 2mg/ml 2ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 11:28:02",
+      "item": "Ondansetrona 2mg/ml 2ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7261,
       "item_id": 409,
@@ -25212,21 +25227,6 @@
       "obs": "",
       "criado_em": "2026-11-19 15:49:12",
       "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6762,
-      "item_id": 97,
-      "produto_nome": "Scalp nº 19",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-19 15:49:02",
-      "item": "Scalp nº 19",
       "usuario": "Leiliana"
     }
   ]
