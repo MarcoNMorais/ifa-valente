@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 11:34:36",
+  "atualizado_em": "30/11/2026 11:34:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108593,
-    "total_farmacia": 31194,
-    "total_geral": 139787,
+    "total_farmacia": 31193,
+    "total_geral": 139786,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -10792,19 +10792,19 @@
       "tipo": "Material",
       "unidade": "Caixa",
       "almoxarifado": 36,
-      "farmacia": 10,
+      "farmacia": 9,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 46,
+      "total": 45,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-26 09:14:39",
+      "atualizado_em": "2026-11-30 11:34:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10818,7 +10818,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 11
+          "quantidade": 10
         }
       ],
       "minimo_manual": 0,
@@ -10826,9 +10826,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 78,
-      "media_diaria_saida": 0.13,
-      "total_saida_historica": 10,
-      "cobertura_dias": 358.8,
+      "media_diaria_saida": 0.14,
+      "total_saida_historica": 11,
+      "cobertura_dias": 319.1,
       "alerta_estoque": false
     },
     {
@@ -17722,6 +17722,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7299,
+      "item_id": 398,
+      "produto_nome": "MASCARA DESCARTAVEL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 11:34:39",
+      "item": "MASCARA DESCARTAVEL",
+      "usuario": "Assucena"
+    },
     {
       "id": 7298,
       "item_id": 203,
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:40:40",
       "item": "Luva de látex tam. M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6799,
-      "item_id": 294,
-      "produto_nome": "Glicerina 12%",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:40:29",
-      "item": "Glicerina 12%",
       "usuario": "Leiliana"
     }
   ]
