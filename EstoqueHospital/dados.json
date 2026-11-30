@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 13:32:23",
+  "atualizado_em": "30/11/2026 13:32:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 108593,
-    "total_farmacia": 31106,
-    "total_geral": 139699,
+    "total_farmacia": 31086,
+    "total_geral": 139679,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -3667,19 +3667,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 190,
+      "farmacia": 170,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 190,
+      "total": 170,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-27 10:29:02",
+      "atualizado_em": "2026-11-30 13:32:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3687,17 +3687,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 210
+          "quantidade": 190
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 238,
-      "previsao_20_dias": 238,
+      "minimo_alerta": 242,
+      "previsao_20_dias": 242,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 11.9,
-      "total_saida_historica": 1309,
-      "cobertura_dias": 16.0,
+      "media_diaria_saida": 12.08,
+      "total_saida_historica": 1329,
+      "cobertura_dias": 14.1,
       "alerta_estoque": true
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7309,
+      "item_id": 61,
+      "produto_nome": "Cetoprofeno IM 50mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-11-30",
+      "obs": "",
+      "criado_em": "2026-11-30 13:32:34",
+      "item": "Cetoprofeno IM 50mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7308,
       "item_id": 31,
       "produto_nome": "Omeprazol 20mg comprimido",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 13:42:38",
       "item": "Tira Reagente G-Tech",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6809,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 13:42:30",
-      "item": "Ceftriaxona 1g",
       "usuario": "Leiliana"
     }
   ]
