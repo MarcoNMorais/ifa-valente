@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 16:17:21",
+  "atualizado_em": "01/12/2026 16:17:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29740,
-    "total_geral": 137173,
+    "total_farmacia": 29690,
+    "total_geral": 137123,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -5951,19 +5951,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 600,
-      "farmacia": 75,
+      "farmacia": 25,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 675,
+      "total": 625,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 09:53:23",
+      "atualizado_em": "2026-12-01 16:17:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5977,17 +5977,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 100
+          "quantidade": 50
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1059,
-      "previsao_20_dias": 1059,
+      "minimo_alerta": 1068,
+      "previsao_20_dias": 1068,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 52.93,
-      "total_saida_historica": 5875,
-      "cobertura_dias": 12.8,
+      "media_diaria_saida": 53.38,
+      "total_saida_historica": 5925,
+      "cobertura_dias": 11.7,
       "alerta_estoque": true
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7443,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 16:17:28",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7442,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25204,21 +25219,6 @@
       "data": "2026-11-19",
       "obs": "",
       "criado_em": "2026-11-23 14:44:50",
-      "item": "Fio Nylon nº 5",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6943,
-      "item_id": 284,
-      "produto_nome": "Fio Nylon nº 5",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:44:43",
       "item": "Fio Nylon nº 5",
       "usuario": "Leiliana"
     }
