@@ -466,7 +466,7 @@ $('#pacienteForm').onsubmit=async e=>{
  }
  if(!await save()) return; clearForm(); toast('Cadastro salvo no servidor.'); $('.tab[data-tab="filas"]').click();
 };$('#novoCadastro').onclick=clearForm;
-function excluirPacienteAtual(){
+async function excluirPacienteAtual(){
  let id=String($('#pacienteId').value||'').trim();
  pacientes=normalizePacientes(pacientes);
  let idx=id ? pacientes.findIndex(p=>String(p.id)===id) : -1;
@@ -492,7 +492,7 @@ function excluirPacienteAtual(){
  if(confirm(`Excluir o cadastro de ${alvo?.nome||'paciente'}?`)){
   pacientes.splice(idx,1);
   addLog('Exclusão','Cadastro excluído pelo botão do cadastro.',alvo?.nome||'');
-  save();
+  if(!await save()) return;
   clearForm();
   toast('Cadastro excluído.');
   $('.tab[data-tab="filas"]').click();
@@ -834,3 +834,4 @@ if($('#btnLogCsv')) $('#btnLogCsv').onclick=()=>{if(!isAdmin())return; const row
 function renderAll(){renderDashboard();renderFilas();renderBases();renderUsersAdmin();renderLog()}
 
 // Inicialização em enhancements.js após registrar os controles seguros.
+

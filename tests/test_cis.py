@@ -25,9 +25,10 @@ class CISTest(unittest.TestCase):
     def save(self, auth, data=None, client=None):
         return (client or self.client).post('/api/cis/salvar',json=data or auth['data'],headers={'X-CIS-CSRF':auth['csrf'],'If-Match':auth['revision']})
     def test_access_and_csrf(self):
-        for route in ('dados','backup','backups','status'):
+        for route in ('dados','backup','backups','status','revisao'):
             self.assertEqual(self.client.get('/api/cis/'+route).status_code,401)
         auth=self.login()
+        self.assertEqual(self.client.get('/api/cis/revisao').json['revision'], auth['revision'])
         self.assertNotIn('password_hash',json.dumps(auth))
         self.assertEqual(self.client.post('/api/cis/salvar',json=auth['data']).status_code,403)
         self.assertEqual(self.save(auth).status_code,200)
@@ -61,3 +62,4 @@ class CISTest(unittest.TestCase):
         self.assertEqual(c.get('/api/cis/session').json['user']['role'],'regulador')
 
 if __name__=='__main__':unittest.main()
+

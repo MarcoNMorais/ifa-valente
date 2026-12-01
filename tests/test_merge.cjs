@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const src=fs.readFileSync('CIS/enhancements.js','utf8');
+const code=src.slice(src.indexOf('const cisCopy='),src.indexOf('async function cisRefresh'));
+const ctx={};vm.createContext(ctx);vm.runInContext(code+'\nthis.merge=cisMerge;',ctx);
+const state=p=>({pacientes:p,procedimentos:[],codigos:[],locais:[],users:[],logs:[]});
+const base=state([{id:'1',nome:'A'},{id:'2',nome:'B'}]);
+const local=state([{id:'1',nome:'A1'},{id:'2',nome:'B'}]);
+const remote=state([{id:'1',nome:'A'},{id:'2',nome:'B2'},{id:'3',nome:'C'}]);
+const result=ctx.merge(base,local,remote);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(result.pacientes)),[{id:'1',nome:'A1'},{id:'2',nome:'B2'},{id:'3',nome:'C'}]);
+assert.throws(()=>ctx.merge(base,local,state([{id:'1',nome:'A2'},{id:'2',nome:'B'}])),/mesmo cadastro/);
+assert.throws(()=>ctx.merge(base,state([{id:'2',nome:'B'}]),state([{id:'1',nome:'A2'},{id:'2',nome:'B'}])),/mesmo cadastro/);
+assert.throws(()=>ctx.merge(base,{...base,locais:['local A']},{...base,locais:['local B']}),/Configurações/);
+assert.equal(ctx.merge(base,state([{id:'2',nome:'B'}]),base).pacientes.length,1);
+console.log('Conciliação: inclusões, edições diferentes, exclusão e conflitos verificados.');

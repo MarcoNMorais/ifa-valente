@@ -1,12 +1,50 @@
 /* CIS v15. Dados clínicos no servidor; anexos somente na pasta escolhida. */
-let cisRevision='', cisCsrf='', cisDirty=false, cisSaving=null, cisChange=0, cisConflict=false;
+let cisRevision='', cisCsrf='', cisDirty=false, cisSaving=null, cisChange=0, cisConflict=false, cisBase=null, cisRefreshing=false;
 let attachmentRoot=null;
 const syncPanel=document.createElement('aside');
-syncPanel.className='adminOnly';
+syncPanel.className='cisSyncPanel';
 syncPanel.style.cssText='position:sticky;top:0;z-index:30;padding:10px 18px;background:#edf6ff;color:#173653';
 syncPanel.innerHTML='<span id="cisSync" role="status">Entre para carregar os dados.</span> <button id="cisRetry" type="button">Tentar salvar</button> <button id="cisPending" type="button">Exportar alterações pendentes</button>';
 $('#appShell').prepend(syncPanel);
 function syncMessage(message){$('#cisSync').textContent=message;}
+const cisCopy=value=>JSON.parse(JSON.stringify(value));
+const cisEqual=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function cisSetBase(){cisBase=cisCopy(statePayload());}
+// Une apenas alterações em pacientes diferentes; alterações simultâneas no mesmo
+// cadastro ou nas configurações exigem revisão humana, nunca sobrescrita cega.
+function cisMerge(base,local,remote){
+ const merged=cisCopy(remote);
+ for(const key of ['procedimentos','codigos','locais','users']){
+  const changed=!cisEqual(local[key],base[key]), remoteChanged=!cisEqual(remote[key],base[key]);
+  if(changed&&remoteChanged&&!cisEqual(local[key],remote[key])) throw new Error('Configurações alteradas em dois computadores. Exporte as alterações pendentes e peça revisão.');
+  if(changed) merged[key]=cisCopy(local[key]);
+ }
+ const b=new Map(base.pacientes.map(p=>[p.id,p])), l=new Map(local.pacientes.map(p=>[p.id,p])), r=new Map(remote.pacientes.map(p=>[p.id,p]));
+ for(const id of new Set([...b.keys(),...l.keys()])){
+  const before=b.get(id), mine=l.get(id), theirs=r.get(id);
+  if(cisEqual(before,mine)) continue;
+  if(!cisEqual(before,theirs)&&!cisEqual(mine,theirs)) throw new Error('O mesmo cadastro foi alterado em dois computadores. Exporte as alterações pendentes e peça revisão.');
+  if(mine===undefined) r.delete(id); else r.set(id,cisCopy(mine));
+ }
+ merged.pacientes=[...r.values()];
+ return merged;
+}
+async function cisRefresh(){
+ if(!currentUser||!serverSyncReady||cisDirty||cisSaving||cisRefreshing||!cisCanRefresh()) return;
+ cisRefreshing=true;
+ try{
+  const status=await cisRequest('/revisao');
+  if(cisDirty||cisSaving||!cisCanRefresh()) return;
+  if(status.revision!==cisRevision){
+   const result=await cisRequest('/dados');
+   if(cisDirty||cisSaving||!cisCanRefresh()) return;
+   applyStatePayload(result.data);cisRevision=result.revision;cisSetBase();renderAll();syncMessage('Dados atualizados do servidor.');
+  }
+ }catch(error){syncMessage('Não foi possível atualizar os dados: '+error.message);}
+ finally{cisRefreshing=false;}
+}
+function cisCanRefresh(){return $('#dashboard').classList.contains('active')||$('#filas').classList.contains('active');}
+setInterval(cisRefresh,30000);
 async function cisRequest(path,options={}){
  const response=await fetch(CIS_API_BASE+path,{...options,cache:'no-store',headers:{'Content-Type':'application/json','X-CIS-CSRF':cisCsrf,...options.headers}});
  const result=await response.json();
@@ -20,32 +58,44 @@ scheduleServerSave=function(){if(!serverSyncReady||cisConflict)return;clearTimeo
 saveStateToServer=async function(){
  clearTimeout(serverSaveTimer);
  if(cisSaving)return cisSaving;
- if(!currentUser||!serverSyncReady||cisConflict)return false;
+ if(!currentUser||!serverSyncReady)return false;
  cisSaving=(async()=>{
   try{
+   let retries=0;
    while(cisDirty){
     const change=cisChange; const payload=statePayload();
     syncMessage('Salvando no servidor…');
-    const result=await cisRequest('/salvar',{method:'POST',headers:{'If-Match':cisRevision},body:JSON.stringify(payload)});
+    let result;
+    try{result=await cisRequest('/salvar',{method:'POST',headers:{'If-Match':cisRevision},body:JSON.stringify(payload)});}
+    catch(error){
+     if(error.status!==409||!cisBase||retries++>=3) throw error;
+     const latest=await cisRequest('/dados');
+     const remote={...latest.data,pacientes:normalizePacientes(latest.data.pacientes||[]),users:normalizeUsers(latest.data.users||[])};
+     const merged=cisMerge(cisBase,statePayload(),remote);
+     applyStatePayload(latest.data);cisSetBase();
+     applyStatePayload(merged);cisRevision=latest.revision;cisConflict=false;renderAll();
+     continue;
+    }
     cisRevision=result.revision;
-    if(change===cisChange){users=normalizeUsers(result.users);cisDirty=false;}
+    cisBase=cisCopy(payload);
+    if(change===cisChange){if(currentUser.role==='admin') users=normalizeUsers(result.users);cisDirty=false;cisSetBase();}
    }
    serverStatus='online';syncMessage('Dados salvos no servidor.');return true;
   }catch(error){
-   if(error.status===409)cisConflict=true;
+   if(error.status===409||/alterad[oa]s? em dois computadores/.test(error.message))cisConflict=true;
    syncMessage('NÃO SALVO: '+error.message);toast(error.message);return false;
   }finally{cisSaving=null;}
  })();return cisSaving;
 };
 save=async function(){persistAll();renderAll();return await saveStateToServer();};
-$('#cisRetry').onclick=saveStateToServer;
+$('#cisRetry').onclick=()=>{cisConflict=false;return saveStateToServer();};
 $('#cisPending').onclick=()=>{const data=statePayload();data.users=data.users.map(({pass,...u})=>u);download('cis-alteracoes-pendentes-'+today()+'.json',JSON.stringify(data,null,2));};
 window.addEventListener('beforeunload',e=>{if(cisDirty){e.preventDefault();e.returnValue='';}});
 login=async function(user,pass){
  try{
   const result=await cisRequest('/login',{method:'POST',body:JSON.stringify({user,pass})});
   cisCsrf=result.csrf;cisRevision=result.revision;currentUser=result.user;cisDirty=false;cisConflict=false;
-  applyStatePayload(result.data);serverSyncReady=true;$('#loginPass').value='';applyLogin();syncMessage('Dados carregados do servidor.');
+  applyStatePayload(result.data);cisSetBase();serverSyncReady=true;$('#loginPass').value='';applyLogin();syncMessage('Dados carregados do servidor.');
  }catch(error){toast(error.message);}
 };
 logout=async function(){
@@ -61,7 +111,7 @@ initDataStorage=async function(){
  pacientes=[];users=[];logs=[];currentUser=null;
  try{
   const auth=await cisRequest('/session');cisCsrf=auth.csrf;currentUser=auth.user;
-  const result=await cisRequest('/dados');cisRevision=result.revision;applyStatePayload(result.data);serverSyncReady=true;applyLogin();syncMessage('Dados carregados do servidor.');
+  const result=await cisRequest('/dados');cisRevision=result.revision;applyStatePayload(result.data);cisSetBase();serverSyncReady=true;applyLogin();syncMessage('Dados carregados do servidor.');
  }catch(error){if(error.status!==401)toast(error.message);}
 };
 $('#filaTable').addEventListener('click',e=>{
@@ -172,3 +222,4 @@ $('#cisImportConfirm').onclick=async()=>{
 // O arquivo público contém somente totais agregados.
 $('#btnPublicJson').onclick=()=>{if(isAdmin())download('cis-totais.json',JSON.stringify({total:pacientes.length,status:countBy(pacientes,'status')},null,2));};
 initDataStorage();
+
