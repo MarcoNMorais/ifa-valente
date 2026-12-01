@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 09:55:40",
+  "atualizado_em": "01/12/2026 09:55:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107661,
-    "total_farmacia": 30004,
-    "total_geral": 137665,
+    "total_farmacia": 29964,
+    "total_geral": 137625,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -13303,19 +13303,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4450,
-      "farmacia": 456,
+      "farmacia": 416,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 4906,
+      "total": 4866,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 09:53:02",
+      "atualizado_em": "2026-12-01 09:55:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13329,17 +13329,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 516
+          "quantidade": 476
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1337,
-      "previsao_20_dias": 1337,
+      "minimo_alerta": 1344,
+      "previsao_20_dias": 1344,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 66.83,
-      "total_saida_historica": 7418,
-      "cobertura_dias": 73.4,
+      "media_diaria_saida": 67.19,
+      "total_saida_historica": 7458,
+      "cobertura_dias": 72.4,
       "alerta_estoque": false
     },
     {
@@ -17722,6 +17722,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7415,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 09:55:51",
+      "item": "Seringa 10ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7414,
       "item_id": 276,
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 14:03:41",
       "item": "Ciprofloxacino",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6915,
-      "item_id": 155,
-      "produto_nome": "Bolsa coletora",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:03:31",
-      "item": "Bolsa coletora",
       "usuario": "Leiliana"
     }
   ]
