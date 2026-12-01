@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "01/12/2026 16:15:39",
+  "atualizado_em": "01/12/2026 16:15:52",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 30030,
-    "total_geral": 137463,
-    "perto_de_terminar": 38,
+    "total_farmacia": 30020,
+    "total_geral": 137453,
+    "perto_de_terminar": 39,
     "zerados": 16
   },
   "itens": [
@@ -3548,19 +3548,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 307,
+      "farmacia": 297,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 307,
+      "total": 297,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 10:04:19",
+      "atualizado_em": "2026-12-01 16:15:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3568,18 +3568,18 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 317
+          "quantidade": 307
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 305,
-      "previsao_20_dias": 305,
+      "minimo_alerta": 307,
+      "previsao_20_dias": 307,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 15.23,
-      "total_saida_historica": 1691,
-      "cobertura_dias": 20.2,
-      "alerta_estoque": false
+      "media_diaria_saida": 15.32,
+      "total_saida_historica": 1701,
+      "cobertura_dias": 19.4,
+      "alerta_estoque": true
     },
     {
       "id": 116,
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7433,
+      "item_id": 59,
+      "produto_nome": "Ceftriaxona 1g",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 16:15:50",
+      "item": "Ceftriaxona 1g",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7432,
       "item_id": 60,
       "produto_nome": "Cetoprofeno EV 100mg",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 14:07:14",
       "item": "Paracetamol 500mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6933,
-      "item_id": 28,
-      "produto_nome": "Dipirona 500mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:07:05",
-      "item": "Dipirona 500mg",
       "usuario": "Leiliana"
     }
   ]
