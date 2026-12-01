@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 10:04:46",
+  "atualizado_em": "01/12/2026 10:04:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107661,
-    "total_farmacia": 29902,
-    "total_geral": 137563,
+    "total_farmacia": 29900,
+    "total_geral": 137561,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -9742,19 +9742,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 57,
+      "farmacia": 55,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 57,
+      "total": 55,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 13:32:57",
+      "atualizado_em": "2026-12-01 10:04:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9762,7 +9762,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 57
+          "quantidade": 55
         }
       ],
       "minimo_manual": 0,
@@ -9770,9 +9770,9 @@
       "previsao_20_dias": 7,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 89,
-      "media_diaria_saida": 0.33,
-      "total_saida_historica": 29,
-      "cobertura_dias": 174.9,
+      "media_diaria_saida": 0.35,
+      "total_saida_historica": 31,
+      "cobertura_dias": 157.9,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7423,
+      "item_id": 385,
+      "produto_nome": "LIDOCAINA S/ VASO",
+      "tipo": "Farmácia para Sala Cirúrgica",
+      "origem": "Farmácia",
+      "destino": "Sala Cirúrgica",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 10:04:51",
+      "item": "LIDOCAINA S/ VASO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7422,
       "item_id": 418,
       "produto_nome": "lidocaina c/ vaso",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 14:05:24",
       "item": "Bromoprida 5mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6923,
-      "item_id": 62,
-      "produto_nome": "Cimetidina 150mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:05:00",
-      "item": "Cimetidina 150mg",
       "usuario": "Leiliana"
     }
   ]
