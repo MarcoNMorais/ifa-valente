@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 16:15:14",
+  "atualizado_em": "01/12/2026 16:15:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 30060,
-    "total_geral": 137493,
+    "total_farmacia": 30040,
+    "total_geral": 137473,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -3667,19 +3667,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 120,
+      "farmacia": 100,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 120,
+      "total": 100,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-30 16:14:09",
+      "atualizado_em": "2026-12-01 16:15:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3687,17 +3687,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 140
+          "quantidade": 120
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 249,
-      "previsao_20_dias": 249,
+      "minimo_alerta": 253,
+      "previsao_20_dias": 253,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 12.42,
-      "total_saida_historica": 1379,
-      "cobertura_dias": 9.7,
+      "media_diaria_saida": 12.6,
+      "total_saida_historica": 1399,
+      "cobertura_dias": 7.9,
       "alerta_estoque": true
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7431,
+      "item_id": 61,
+      "produto_nome": "Cetoprofeno IM 50mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 16:15:26",
+      "item": "Cetoprofeno IM 50mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7430,
       "item_id": 55,
       "produto_nome": "Benzilpenicilina 1.200",
@@ -25204,21 +25219,6 @@
       "data": "2026-11-19",
       "obs": "",
       "criado_em": "2026-11-23 14:06:56",
-      "item": "Furosemida 40mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6931,
-      "item_id": 123,
-      "produto_nome": "Furosemida 40mg CPR",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 120,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:06:44",
       "item": "Furosemida 40mg CPR",
       "usuario": "Leiliana"
     }
