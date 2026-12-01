@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 10:04:53",
+  "atualizado_em": "01/12/2026 10:05:05",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107661,
-    "total_farmacia": 29900,
-    "total_geral": 137561,
+    "total_farmacia": 29885,
+    "total_geral": 137546,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -10126,19 +10126,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 405,
-      "farmacia": 31,
+      "farmacia": 16,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 436,
+      "total": 421,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 09:53:50",
+      "atualizado_em": "2026-12-01 10:05:03",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10152,17 +10152,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 36
+          "quantidade": 21
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 60,
-      "previsao_20_dias": 60,
+      "minimo_alerta": 62,
+      "previsao_20_dias": 62,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 2.95,
-      "total_saida_historica": 328,
-      "cobertura_dias": 147.5,
+      "media_diaria_saida": 3.09,
+      "total_saida_historica": 343,
+      "cobertura_dias": 136.2,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7424,
+      "item_id": 185,
+      "produto_nome": "Luva cirúrgica tam. 7,5",
+      "tipo": "Farmácia para Sala Cirúrgica",
+      "origem": "Farmácia",
+      "destino": "Sala Cirúrgica",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 10:05:03",
+      "item": "Luva cirúrgica tam. 7,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7423,
       "item_id": 385,
       "produto_nome": "LIDOCAINA S/ VASO",
@@ -25204,21 +25219,6 @@
       "data": "2026-11-19",
       "obs": "",
       "criado_em": "2026-11-23 14:05:32",
-      "item": "Bromoprida 5mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6924,
-      "item_id": 57,
-      "produto_nome": "Bromoprida 5mg",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 350,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:05:24",
       "item": "Bromoprida 5mg",
       "usuario": "Leiliana"
     }
