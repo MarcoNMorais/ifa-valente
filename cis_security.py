@@ -135,6 +135,10 @@ def install_security(app, root, read_state, write_state):
             state = read_state()
             return jsonify(ok=True, data=public_state(state), revision=revision(state))
 
+    def revisao():
+        with transaction():
+            return jsonify(ok=True, revision=revision(read_state()))
+
     def salvar():
         data = request.get_json(silent=True)
         keys = ('pacientes','procedimentos','codigos','locais','users','logs')
@@ -197,5 +201,6 @@ def install_security(app, root, read_state, write_state):
 
     for endpoint, func in [('api_cis_dados',dados),('api_cis_salvar',salvar)]:
         app.view_functions[endpoint] = func
-    for url, func, methods in [('/login',login,['POST']),('/session',auth_session,['GET']),('/logout',logout,['POST'])]:
+    for url, func, methods in [('/login',login,['POST']),('/session',auth_session,['GET']),('/logout',logout,['POST']),('/revisao',revisao,['GET'])]:
         app.add_url_rule('/api/cis'+url, 'cis_secure'+url, func, methods=methods)
+
