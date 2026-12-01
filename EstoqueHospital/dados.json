@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 09:52:03",
+  "atualizado_em": "01/12/2026 09:52:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107661,
-    "total_farmacia": 30309,
-    "total_geral": 137970,
+    "total_farmacia": 30249,
+    "total_geral": 137910,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -824,19 +824,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 13500,
-      "farmacia": 80,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 13580,
+      "total": 13520,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-11-30 16:15:21",
+      "atualizado_em": "2026-12-01 09:52:09",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -850,17 +850,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 684,
-      "previsao_20_dias": 684,
+      "minimo_alerta": 695,
+      "previsao_20_dias": 695,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 106,
-      "media_diaria_saida": 34.15,
-      "total_saida_historica": 3620,
-      "cobertura_dias": 397.6,
+      "media_diaria_saida": 34.72,
+      "total_saida_historica": 3680,
+      "cobertura_dias": 389.4,
       "alerta_estoque": false
     },
     {
@@ -17723,6 +17723,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7399,
+      "item_id": 331,
+      "produto_nome": "Agulha 30x8",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 09:52:09",
+      "item": "Agulha 30x8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7398,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 14:00:54",
       "item": "Losartana potássica 50mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6899,
-      "item_id": 252,
-      "produto_nome": "Salbutamol spray",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:00:43",
-      "item": "Salbutamol spray",
       "usuario": "Leiliana"
     }
   ]
