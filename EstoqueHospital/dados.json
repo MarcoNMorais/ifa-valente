@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "01/12/2026 10:04:21",
+  "atualizado_em": "01/12/2026 10:04:32",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107661,
-    "total_farmacia": 29906,
-    "total_geral": 137567,
+    "total_farmacia": 29904,
+    "total_geral": 137565,
     "perto_de_terminar": 38,
     "zerados": 16
   },
@@ -13659,19 +13659,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 35,
-      "farmacia": 4,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 39,
+      "total": 37,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-27 10:30:37",
+      "atualizado_em": "2026-12-01 10:04:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13685,7 +13685,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 2
         }
       ],
       "minimo_manual": 0,
@@ -13693,9 +13693,9 @@
       "previsao_20_dias": 20,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 110,
-      "media_diaria_saida": 0.98,
-      "total_saida_historica": 108,
-      "cobertura_dias": 39.7,
+      "media_diaria_saida": 1.0,
+      "total_saida_historica": 110,
+      "cobertura_dias": 37.0,
       "alerta_estoque": false
     },
     {
@@ -17722,6 +17722,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7421,
+      "item_id": 256,
+      "produto_nome": "Simeticona gotas",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-01 10:04:30",
+      "item": "Simeticona gotas",
+      "usuario": "Assucena"
+    },
     {
       "id": 7420,
       "item_id": 59,
@@ -25205,21 +25220,6 @@
       "obs": "",
       "criado_em": "2026-11-23 14:04:50",
       "item": "Dipirona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6921,
-      "item_id": 178,
-      "produto_nome": "Dispositivo intravenoso Gelco nº 20",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 14:04:40",
-      "item": "Dispositivo intravenoso Gelco nº 20",
       "usuario": "Leiliana"
     }
   ]
