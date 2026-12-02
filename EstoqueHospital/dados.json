@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "02/12/2026 11:34:17",
+  "atualizado_em": "02/12/2026 11:34:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29354,
-    "total_geral": 136787,
+    "total_farmacia": 29346,
+    "total_geral": 136779,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -4588,19 +4588,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 100,
-      "farmacia": 55,
+      "farmacia": 47,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 155,
+      "total": 147,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 09:54:00",
+      "atualizado_em": "2026-12-02 11:34:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4614,17 +4614,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 52
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 9,
-      "previsao_20_dias": 9,
+      "minimo_alerta": 10,
+      "previsao_20_dias": 10,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 107,
-      "media_diaria_saida": 0.42,
-      "total_saida_historica": 45,
-      "cobertura_dias": 368.6,
+      "media_diaria_saida": 0.5,
+      "total_saida_historica": 53,
+      "cobertura_dias": 296.8,
       "alerta_estoque": false
     },
     {
@@ -17705,6 +17705,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7472,
+      "item_id": 327,
+      "produto_nome": "Coletor de urina 100ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 8,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-02 11:34:21",
+      "item": "Coletor de urina 100ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7471,
       "item_id": 60,
       "produto_nome": "Cetoprofeno EV 100mg",
@@ -25187,21 +25202,6 @@
       "obs": "",
       "criado_em": "2026-11-23 16:33:56",
       "item": "Propofol 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6972,
-      "item_id": 182,
-      "produto_nome": "Luva de látex tam. G",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-23",
-      "obs": "",
-      "criado_em": "2026-11-23 16:33:42",
-      "item": "Luva de látex tam. G",
       "usuario": "Leiliana"
     }
   ]
