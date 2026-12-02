@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "02/12/2026 11:36:30",
+  "atualizado_em": "02/12/2026 11:36:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29199,
-    "total_geral": 136632,
+    "total_farmacia": 29184,
+    "total_geral": 136617,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -8045,19 +8045,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1239,
-      "farmacia": 293,
+      "farmacia": 278,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1532,
+      "total": 1517,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-02 11:33:06",
+      "atualizado_em": "2026-12-02 11:36:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8071,17 +8071,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 293
+          "quantidade": 278
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 228,
-      "previsao_20_dias": 228,
+      "minimo_alerta": 230,
+      "previsao_20_dias": 230,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 11.37,
-      "total_saida_historica": 1273,
-      "cobertura_dias": 134.8,
+      "media_diaria_saida": 11.5,
+      "total_saida_historica": 1288,
+      "cobertura_dias": 131.9,
       "alerta_estoque": false
     },
     {
@@ -17693,6 +17693,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7481,
+      "item_id": 176,
+      "produto_nome": "Gelco nº 24",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-02 11:36:36",
+      "item": "Gelco nº 24",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7480,
       "item_id": 177,
       "produto_nome": "Gelco nº 22",
@@ -25175,21 +25190,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:30:21",
       "item": "ACIDO ASCORBICO",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 6981,
-      "item_id": 225,
-      "produto_nome": "Meropenem 1g",
-      "tipo": "Farmácia para AJUSTE DE ESTOQUE",
-      "origem": "Farmácia",
-      "destino": "AJUSTE DE ESTOQUE",
-      "quantidade": 200,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "ajuste de estoque ",
-      "criado_em": "2026-11-24 10:27:37",
-      "item": "Meropenem 1g",
       "usuario": "Assucena"
     }
   ]
