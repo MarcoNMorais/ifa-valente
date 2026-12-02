@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "02/12/2026 11:33:15",
+  "atualizado_em": "02/12/2026 11:33:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29413,
-    "total_geral": 136846,
+    "total_farmacia": 29412,
+    "total_geral": 136845,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -3946,19 +3946,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 17,
-      "farmacia": 4,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 21,
+      "total": 20,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-24 16:34:20",
+      "atualizado_em": "2026-12-02 11:33:19",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3972,7 +3972,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 3
         }
       ],
       "minimo_manual": 0,
@@ -3980,9 +3980,9 @@
       "previsao_20_dias": 4,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 0.18,
-      "total_saida_historica": 20,
-      "cobertura_dias": 117.6,
+      "media_diaria_saida": 0.19,
+      "total_saida_historica": 21,
+      "cobertura_dias": 106.7,
       "alerta_estoque": false
     },
     {
@@ -17705,6 +17705,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7465,
+      "item_id": 21,
+      "produto_nome": "Clonazepam gotas 25mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-02 11:33:19",
+      "item": "Clonazepam gotas 25mg/ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7464,
       "item_id": 177,
       "produto_nome": "Gelco nº 22",
@@ -25187,21 +25202,6 @@
       "obs": "",
       "criado_em": "2026-11-23 16:17:17",
       "item": "ABAIXADOR DE LINGUA",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6965,
-      "item_id": 202,
-      "produto_nome": "Soro fisiológico 100ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 16:10:15",
-      "item": "Soro fisiológico 100ml",
       "usuario": "Leiliana"
     }
   ]
