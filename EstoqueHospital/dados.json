@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "02/12/2026 16:12:57",
+  "atualizado_em": "02/12/2026 16:13:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29131,
-    "total_geral": 136564,
+    "total_farmacia": 29128,
+    "total_geral": 136561,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -9525,19 +9525,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 77,
-      "farmacia": 3,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 80,
+      "total": 77,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 16:40:45",
+      "atualizado_em": "2026-12-02 16:13:03",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9546,22 +9546,16 @@
           "validade": "",
           "lote": "",
           "quantidade": 93
-        },
-        {
-          "local": "farmacia",
-          "validade": "",
-          "lote": "",
-          "quantidade": 3
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 27,
-      "previsao_20_dias": 27,
+      "minimo_alerta": 28,
+      "previsao_20_dias": 28,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 99,
-      "media_diaria_saida": 1.33,
-      "total_saida_historica": 132,
-      "cobertura_dias": 60.0,
+      "media_diaria_saida": 1.36,
+      "total_saida_historica": 135,
+      "cobertura_dias": 56.5,
       "alerta_estoque": false
     },
     {
@@ -17693,6 +17687,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7491,
+      "item_id": 376,
+      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Leiliana",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-02 16:13:03",
+      "item": "LENÇOL DESCARTAVEL PAPEL",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7490,
       "item_id": 203,
       "produto_nome": "Soro fisiológico 250ml",
@@ -25175,21 +25184,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:32:41",
       "item": "Agulha 30x7",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 6991,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 100,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:32:33",
-      "item": "AGULHA  40X1,2",
       "usuario": "Assucena"
     }
   ]
