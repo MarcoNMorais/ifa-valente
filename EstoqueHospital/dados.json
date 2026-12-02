@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "02/12/2026 16:15:21",
+  "atualizado_em": "02/12/2026 16:15:38",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 107417,
-    "total_farmacia": 28953,
+    "total_almoxarifado": 107407,
+    "total_farmacia": 28963,
     "total_geral": 136370,
     "perto_de_terminar": 39,
     "zerados": 16
@@ -5898,8 +5898,8 @@
       "nome": "Equipo fotossensível",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 40,
-      "farmacia": 0,
+      "almoxarifado": 30,
+      "farmacia": 10,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5911,7 +5911,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-25 16:16:04",
+      "atualizado_em": "2026-12-02 16:15:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5919,13 +5919,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 30
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 12
         }
       ],
       "minimo_manual": 0,
@@ -17693,6 +17693,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7505,
+      "item_id": 154,
+      "produto_nome": "Equipo fotossensível",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-02 16:15:36",
+      "item": "Equipo fotossensível",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7504,
       "item_id": 385,
       "produto_nome": "LIDOCAINA S/ VASO",
@@ -25175,21 +25190,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:35:06",
       "item": "Equipo macrogotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7005,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:34:39",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
