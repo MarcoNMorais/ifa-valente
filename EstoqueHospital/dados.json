@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "02/12/2026 11:33:22",
+  "atualizado_em": "02/12/2026 11:33:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107433,
-    "total_farmacia": 29412,
-    "total_geral": 136845,
+    "total_farmacia": 29402,
+    "total_geral": 136835,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -12683,19 +12683,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3050,
-      "farmacia": 69,
+      "farmacia": 59,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3119,
+      "total": 3109,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 09:53:41",
+      "atualizado_em": "2026-12-02 11:33:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12709,17 +12709,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 69
+          "quantidade": 59
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 225,
-      "previsao_20_dias": 225,
+      "minimo_alerta": 227,
+      "previsao_20_dias": 227,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 107,
-      "media_diaria_saida": 11.22,
-      "total_saida_historica": 1201,
-      "cobertura_dias": 277.9,
+      "media_diaria_saida": 11.32,
+      "total_saida_historica": 1211,
+      "cobertura_dias": 274.7,
       "alerta_estoque": false
     },
     {
@@ -17704,6 +17704,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7466,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-01",
+      "obs": "",
+      "criado_em": "2026-12-02 11:33:28",
+      "item": "Polifix",
+      "usuario": "Assucena"
+    },
     {
       "id": 7465,
       "item_id": 21,
@@ -25187,21 +25202,6 @@
       "obs": "",
       "criado_em": "2026-11-23 16:33:00",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 6966,
-      "item_id": 419,
-      "produto_nome": "ABAIXADOR DE LINGUA",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 100,
-      "responsavel": "Leiliana",
-      "data": "2026-11-19",
-      "obs": "",
-      "criado_em": "2026-11-23 16:17:17",
-      "item": "ABAIXADOR DE LINGUA",
       "usuario": "Leiliana"
     }
   ]
