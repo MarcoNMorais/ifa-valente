@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 11:57:11",
+  "atualizado_em": "03/12/2026 11:57:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28568,
-    "total_geral": 135975,
+    "total_farmacia": 28563,
+    "total_geral": 135970,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -3343,19 +3343,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 241,
+      "farmacia": 236,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 241,
+      "total": 236,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-25 11:01:40",
+      "atualizado_em": "2026-12-03 11:57:13",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3363,17 +3363,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 241
+          "quantidade": 236
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 20,
-      "previsao_20_dias": 20,
+      "minimo_alerta": 21,
+      "previsao_20_dias": 21,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 108,
-      "media_diaria_saida": 0.96,
-      "total_saida_historica": 104,
-      "cobertura_dias": 250.3,
+      "media_diaria_saida": 1.01,
+      "total_saida_historica": 109,
+      "cobertura_dias": 233.8,
       "alerta_estoque": false
     },
     {
@@ -17693,6 +17693,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7525,
+      "item_id": 291,
+      "produto_nome": "Cateter tipo óculos adulto",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-03 11:57:13",
+      "item": "Cateter tipo óculos adulto",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7524,
       "item_id": 281,
       "produto_nome": "Luva P procedimento",
@@ -25175,21 +25190,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:49:25",
       "item": "Dexametasona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7025,
-      "item_id": 36,
-      "produto_nome": "Prednisona 20mg CPR",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:49:17",
-      "item": "Prednisona 20mg CPR",
       "usuario": "Assucena"
     }
   ]
