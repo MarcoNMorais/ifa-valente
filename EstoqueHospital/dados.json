@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 11:56:17",
+  "atualizado_em": "03/12/2026 11:56:27",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28646,
-    "total_geral": 136053,
+    "total_farmacia": 28606,
+    "total_geral": 136013,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -13463,19 +13463,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6100,
-      "farmacia": 359,
+      "farmacia": 319,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6459,
+      "total": 6419,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-02 16:14:37",
+      "atualizado_em": "2026-12-03 11:56:25",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13489,17 +13489,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 404
+          "quantidade": 364
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1161,
-      "previsao_20_dias": 1161,
+      "minimo_alerta": 1168,
+      "previsao_20_dias": 1168,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 113,
-      "media_diaria_saida": 58.02,
-      "total_saida_historica": 6556,
-      "cobertura_dias": 111.3,
+      "media_diaria_saida": 58.37,
+      "total_saida_historica": 6596,
+      "cobertura_dias": 110.0,
       "alerta_estoque": false
     },
     {
@@ -17692,6 +17692,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7519,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-03 11:56:25",
+      "item": "Seringa 5ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7518,
       "item_id": 103,
@@ -25175,21 +25190,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:48:33",
       "item": "Lanceta de segurança",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7019,
-      "item_id": 98,
-      "produto_nome": "Scalp nº 23",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:48:27",
-      "item": "Scalp nº 23",
       "usuario": "Assucena"
     }
   ]
