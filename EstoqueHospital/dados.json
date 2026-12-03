@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 11:57:31",
+  "atualizado_em": "03/12/2026 11:57:38",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28560,
-    "total_geral": 135967,
+    "total_farmacia": 28559,
+    "total_geral": 135966,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -12070,19 +12070,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 20,
-      "farmacia": 2,
+      "farmacia": 1,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 22,
+      "total": 21,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-11-24 10:22:17",
+      "atualizado_em": "2026-12-03 11:57:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12096,17 +12096,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 1
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 3,
-      "previsao_20_dias": 3,
+      "minimo_alerta": 4,
+      "previsao_20_dias": 4,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 91,
-      "media_diaria_saida": 0.14,
-      "total_saida_historica": 13,
-      "cobertura_dias": 154.0,
+      "media_diaria_saida": 0.15,
+      "total_saida_historica": 14,
+      "cobertura_dias": 136.5,
       "alerta_estoque": false
     },
     {
@@ -17686,6 +17686,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7528,
+      "item_id": 380,
+      "produto_nome": "OLEO MINERAL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-03 11:57:32",
+      "item": "OLEO MINERAL",
+      "usuario": "Assucena"
+    },
     {
       "id": 7527,
       "item_id": 241,
@@ -25169,21 +25184,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:49:49",
       "item": "Ferropurum 20mg/ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7028,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:49:42",
-      "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Assucena"
     }
   ]
