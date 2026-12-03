@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 11:57:38",
+  "atualizado_em": "03/12/2026 11:57:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28559,
-    "total_geral": 135966,
+    "total_farmacia": 28557,
+    "total_geral": 135964,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -13629,19 +13629,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 35,
-      "farmacia": 2,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 37,
+      "total": 35,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-01 10:04:30",
+      "atualizado_em": "2026-12-03 11:57:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13650,12 +13650,6 @@
           "validade": "",
           "lote": "",
           "quantidade": 35
-        },
-        {
-          "local": "farmacia",
-          "validade": "",
-          "lote": "",
-          "quantidade": 2
         }
       ],
       "minimo_manual": 0,
@@ -13663,9 +13657,9 @@
       "previsao_20_dias": 20,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 0.98,
-      "total_saida_historica": 110,
-      "cobertura_dias": 37.7,
+      "media_diaria_saida": 1.0,
+      "total_saida_historica": 112,
+      "cobertura_dias": 35.0,
       "alerta_estoque": false
     },
     {
@@ -17686,6 +17680,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7529,
+      "item_id": 256,
+      "produto_nome": "Simeticona gotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-03 11:57:40",
+      "item": "Simeticona gotas",
+      "usuario": "Assucena"
+    },
     {
       "id": 7528,
       "item_id": 380,
@@ -25169,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:50:00",
       "item": "Ibuprofeno gotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7029,
-      "item_id": 230,
-      "produto_nome": "Ferropurum 20mg/ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 3,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:49:49",
-      "item": "Ferropurum 20mg/ml",
       "usuario": "Assucena"
     }
   ]
