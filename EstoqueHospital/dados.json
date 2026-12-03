@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 11:56:02",
+  "atualizado_em": "03/12/2026 11:56:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28666,
-    "total_geral": 136073,
+    "total_farmacia": 28646,
+    "total_geral": 136053,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -13279,19 +13279,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4450,
-      "farmacia": 326,
+      "farmacia": 306,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 4776,
+      "total": 4756,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-02 16:14:25",
+      "atualizado_em": "2026-12-03 11:56:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13305,17 +13305,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 386
+          "quantidade": 366
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1336,
-      "previsao_20_dias": 1336,
+      "minimo_alerta": 1340,
+      "previsao_20_dias": 1340,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 113,
-      "media_diaria_saida": 66.8,
-      "total_saida_historica": 7548,
-      "cobertura_dias": 71.5,
+      "media_diaria_saida": 66.97,
+      "total_saida_historica": 7568,
+      "cobertura_dias": 71.0,
       "alerta_estoque": false
     },
     {
@@ -17692,6 +17692,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7518,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-02",
+      "obs": "",
+      "criado_em": "2026-12-03 11:56:15",
+      "item": "Seringa 10ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7517,
       "item_id": 177,
@@ -25175,21 +25190,6 @@
       "obs": "",
       "criado_em": "2026-11-24 10:48:27",
       "item": "Scalp nº 23",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7018,
-      "item_id": 281,
-      "produto_nome": "Luva P procedimento",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 10:48:20",
-      "item": "Luva P procedimento",
       "usuario": "Assucena"
     }
   ]
