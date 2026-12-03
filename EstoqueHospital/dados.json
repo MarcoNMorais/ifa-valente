@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "03/12/2026 16:27:47",
+  "atualizado_em": "03/12/2026 16:27:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28272,
-    "total_geral": 135679,
+    "total_farmacia": 28269,
+    "total_geral": 135676,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -9519,19 +9519,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 61,
-      "farmacia": 16,
+      "farmacia": 13,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 77,
+      "total": 74,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-03 16:27:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9545,17 +9545,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 16
+          "quantidade": 13
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 27,
-      "previsao_20_dias": 27,
+      "minimo_alerta": 28,
+      "previsao_20_dias": 28,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 100,
-      "media_diaria_saida": 1.35,
-      "total_saida_historica": 135,
-      "cobertura_dias": 57.0,
+      "media_diaria_saida": 1.38,
+      "total_saida_historica": 138,
+      "cobertura_dias": 53.6,
       "alerta_estoque": false
     },
     {
@@ -17681,6 +17681,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7547,
+      "item_id": 376,
+      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-03 16:27:53",
+      "item": "LENÇOL DESCARTAVEL PAPEL",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7546,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25163,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-24 16:31:59",
       "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7047,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Leiliana",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 16:31:46",
-      "item": "Gelco nº 22",
       "usuario": "Leiliana"
     }
   ]
