@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "04/12/2026 09:45:44",
+  "atualizado_em": "04/12/2026 09:45:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 28103,
-    "total_geral": 135510,
+    "total_farmacia": 28033,
+    "total_geral": 135440,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -560,19 +560,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5300,
-      "farmacia": 145,
+      "farmacia": 75,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5445,
+      "total": 5375,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-04 09:45:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -586,17 +586,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 145
+          "quantidade": 75
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1773,
-      "previsao_20_dias": 1773,
+      "minimo_alerta": 1789,
+      "previsao_20_dias": 1789,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 92,
-      "media_diaria_saida": 88.64,
-      "total_saida_historica": 8155,
-      "cobertura_dias": 61.4,
+      "media_diaria_saida": 89.4,
+      "total_saida_historica": 8225,
+      "cobertura_dias": 60.1,
       "alerta_estoque": false
     },
     {
@@ -17681,6 +17681,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7559,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 70,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:45:53",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7558,
       "item_id": 59,
       "produto_nome": "Ceftriaxona 1g",
@@ -25163,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-24 16:33:54",
       "item": "Sonda Nasogástrica nº 18",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7059,
-      "item_id": 112,
-      "produto_nome": "Sonda Nasogástrica nº 16",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 16:33:44",
-      "item": "Sonda Nasogástrica nº 16",
       "usuario": "Leiliana"
     }
   ]
