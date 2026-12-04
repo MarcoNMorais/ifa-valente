@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "04/12/2026 09:47:24",
+  "atualizado_em": "04/12/2026 09:47:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 107407,
-    "total_farmacia": 27893,
+    "total_almoxarifado": 107232,
+    "total_farmacia": 28068,
     "total_geral": 135300,
     "perto_de_terminar": 39,
     "zerados": 16
@@ -5944,8 +5944,8 @@
       "nome": "Equipo macrogotas",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 600,
-      "farmacia": 0,
+      "almoxarifado": 425,
+      "farmacia": 175,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5957,7 +5957,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:28:03",
+      "atualizado_em": "2026-12-04 09:47:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5965,13 +5965,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 600
+          "quantidade": 425
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 25
+          "quantidade": 200
         }
       ],
       "minimo_manual": 300,
@@ -17681,6 +17681,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7568,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 175,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:47:53",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7567,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25163,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-25 10:57:24",
       "item": "Luva G procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7068,
-      "item_id": 331,
-      "produto_nome": "Agulha 30x8",
-      "tipo": "Farmácia para endoscopia",
-      "origem": "Farmácia",
-      "destino": "endoscopia",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 10:57:15",
-      "item": "Agulha 30x8",
       "usuario": "Assucena"
     }
   ]
