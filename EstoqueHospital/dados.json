@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "04/12/2026 09:47:03",
+  "atualizado_em": "04/12/2026 09:47:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 27943,
-    "total_geral": 135350,
+    "total_farmacia": 27913,
+    "total_geral": 135320,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -13457,19 +13457,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6100,
-      "farmacia": 289,
+      "farmacia": 259,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6389,
+      "total": 6359,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:27:34",
+      "atualizado_em": "2026-12-04 09:47:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13483,17 +13483,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 334
+          "quantidade": 304
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1163,
-      "previsao_20_dias": 1163,
+      "minimo_alerta": 1168,
+      "previsao_20_dias": 1168,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 114,
-      "media_diaria_saida": 58.12,
-      "total_saida_historica": 6626,
-      "cobertura_dias": 109.9,
+      "media_diaria_saida": 58.39,
+      "total_saida_historica": 6656,
+      "cobertura_dias": 108.9,
       "alerta_estoque": false
     },
     {
@@ -17680,6 +17680,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7566,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:47:11",
+      "item": "Seringa 5ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7565,
       "item_id": 103,
@@ -25163,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-25 10:57:04",
       "item": "Scalp nº 23",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7066,
-      "item_id": 104,
-      "produto_nome": "Seringa 3ml",
-      "tipo": "Farmácia para endoscopia",
-      "origem": "Farmácia",
-      "destino": "endoscopia",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 10:56:56",
-      "item": "Seringa 3ml",
       "usuario": "Assucena"
     }
   ]
