@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "04/12/2026 09:46:26",
+  "atualizado_em": "04/12/2026 09:46:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107407,
-    "total_farmacia": 27983,
-    "total_geral": 135390,
+    "total_farmacia": 27973,
+    "total_geral": 135380,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -13101,19 +13101,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 118,
+      "farmacia": 108,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 118,
+      "total": 108,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga inicial Farmácia",
       "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-04 09:46:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13121,17 +13121,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 118
+          "quantidade": 108
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 23,
-      "previsao_20_dias": 23,
+      "minimo_alerta": 25,
+      "previsao_20_dias": 25,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 114,
-      "media_diaria_saida": 1.14,
-      "total_saida_historica": 130,
-      "cobertura_dias": 103.5,
+      "media_diaria_saida": 1.23,
+      "total_saida_historica": 140,
+      "cobertura_dias": 87.9,
       "alerta_estoque": false
     },
     {
@@ -17680,6 +17680,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7563,
+      "item_id": 97,
+      "produto_nome": "Scalp nº 19",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:46:34",
+      "item": "Scalp nº 19",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7562,
       "item_id": 99,
@@ -25163,21 +25178,6 @@
       "obs": "",
       "criado_em": "2026-11-24 16:34:28",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7063,
-      "item_id": 21,
-      "produto_nome": "Clonazepam gotas 25mg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-24 16:34:20",
-      "item": "Clonazepam gotas 25mg/ml",
       "usuario": "Leiliana"
     }
   ]
