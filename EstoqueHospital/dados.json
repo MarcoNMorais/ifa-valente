@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "04/12/2026 09:49:04",
+  "atualizado_em": "04/12/2026 09:49:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 107232,
-    "total_farmacia": 27973,
-    "total_geral": 135205,
+    "total_farmacia": 27958,
+    "total_geral": 135190,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -2175,19 +2175,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 30,
+      "farmacia": 15,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 30,
+      "total": 15,
       "minimo": 0,
       "validade": "2026-09",
       "lote": "",
       "origem": "Carga inicial Farmácia",
       "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-04 09:49:16",
       "validade_mais_proxima": "2026-09",
       "vencimento_mais_proximo": "2026-09",
       "lotes_validade": [
@@ -2195,17 +2195,17 @@
           "local": "farmacia",
           "validade": "2026-09",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 15
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 0,
-      "previsao_20_dias": 0,
+      "minimo_alerta": 3,
+      "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 114,
-      "media_diaria_saida": 0.0,
-      "total_saida_historica": 0,
-      "cobertura_dias": null,
+      "media_diaria_saida": 0.13,
+      "total_saida_historica": 15,
+      "cobertura_dias": 114.0,
       "alerta_estoque": false
     },
     {
@@ -17681,6 +17681,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7575,
+      "item_id": 43,
+      "produto_nome": "Atenolol 50mg CPR",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:49:16",
+      "item": "Atenolol 50mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7574,
       "item_id": 123,
       "produto_nome": "Furosemida 40mg CPR",
@@ -25162,21 +25177,6 @@
       "data": "2026-11-24",
       "obs": "",
       "criado_em": "2026-11-25 10:58:59",
-      "item": "Cefalotina 1000mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7075,
-      "item_id": 58,
-      "produto_nome": "Cefalotina 1000mg",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 80,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 10:58:51",
       "item": "Cefalotina 1000mg",
       "usuario": "Assucena"
     }
