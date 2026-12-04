@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "04/12/2026 09:50:55",
+  "atualizado_em": "04/12/2026 09:51:15",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 107232,
-    "total_farmacia": 27886,
+    "total_almoxarifado": 107216,
+    "total_farmacia": 27902,
     "total_geral": 135118,
     "perto_de_terminar": 39,
     "zerados": 16
@@ -9564,8 +9564,8 @@
       "nome": "Lençol descartável papel",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 90,
-      "farmacia": 0,
+      "almoxarifado": 74,
+      "farmacia": 16,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -9577,7 +9577,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-04 09:51:13",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9585,13 +9585,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 90
+          "quantidade": 74
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 19
         }
       ],
       "minimo_manual": 0,
@@ -17675,6 +17675,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7584,
+      "item_id": 199,
+      "produto_nome": "Lençol descartável papel",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 16,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:51:13",
+      "item": "Lençol descartável papel",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7583,
       "item_id": 115,
       "produto_nome": "Losartana potássica 50mg CPR",
@@ -25157,21 +25172,6 @@
       "obs": "",
       "criado_em": "2026-11-25 11:00:13",
       "item": "Dispositivo intravenoso Gelco nº 20",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7084,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:00:04",
-      "item": "Gelco nº 24",
       "usuario": "Assucena"
     }
   ]
