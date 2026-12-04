@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "04/12/2026 09:51:51",
+  "atualizado_em": "04/12/2026 09:52:01",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 106846,
-    "total_farmacia": 28272,
+    "total_almoxarifado": 106346,
+    "total_farmacia": 28772,
     "total_geral": 135118,
     "perto_de_terminar": 39,
     "zerados": 16
@@ -13450,8 +13450,8 @@
       "nome": "Seringa 5ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 6100,
-      "farmacia": 259,
+      "almoxarifado": 5600,
+      "farmacia": 759,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13463,7 +13463,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:47:11",
+      "atualizado_em": "2026-12-04 09:51:59",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13471,13 +13471,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 6100
+          "quantidade": 5600
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 304
+          "quantidade": 804
         }
       ],
       "minimo_manual": 0,
@@ -17674,6 +17674,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7588,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 500,
+      "responsavel": "Leiliana",
+      "data": "2026-12-03",
+      "obs": "",
+      "criado_em": "2026-12-04 09:51:59",
+      "item": "Seringa 5ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7587,
       "item_id": 103,
@@ -25157,21 +25172,6 @@
       "obs": "",
       "criado_em": "2026-11-25 11:00:52",
       "item": "Scalp nº 23",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7088,
-      "item_id": 331,
-      "produto_nome": "Agulha 30x8",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:00:34",
-      "item": "Agulha 30x8",
       "usuario": "Assucena"
     }
   ]
