@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:35:43",
+  "atualizado_em": "07/12/2026 10:35:56",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38412,
-    "total_geral": 133897,
+    "total_farmacia": 38404,
+    "total_geral": 133889,
     "perto_de_terminar": 40,
     "zerados": 17
   },
@@ -9513,19 +9513,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 61,
-      "farmacia": 10,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 71,
+      "total": 63,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:34:06",
+      "atualizado_em": "2026-12-07 10:35:54",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9539,17 +9539,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 2
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 28,
-      "previsao_20_dias": 28,
+      "minimo_alerta": 29,
+      "previsao_20_dias": 29,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 104,
-      "media_diaria_saida": 1.36,
-      "total_saida_historica": 141,
-      "cobertura_dias": 52.4,
+      "media_diaria_saida": 1.43,
+      "total_saida_historica": 149,
+      "cobertura_dias": 44.0,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7667,
+      "item_id": 376,
+      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 8,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:35:54",
+      "item": "LENÇOL DESCARTAVEL PAPEL",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7666,
       "item_id": 398,
       "produto_nome": "MASCARA DESCARTAVEL",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:12:04",
       "item": "Polifix",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7167,
-      "item_id": 157,
-      "produto_nome": "Seringa 1ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:11:58",
-      "item": "Seringa 1ml",
       "usuario": "Assucena"
     }
   ]
