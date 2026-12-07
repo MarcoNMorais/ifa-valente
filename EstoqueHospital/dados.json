@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:57:33",
+  "atualizado_em": "07/12/2026 10:57:41",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94980,
-    "total_farmacia": 37584,
-    "total_geral": 132564,
+    "total_farmacia": 37579,
+    "total_geral": 132559,
     "perto_de_terminar": 40,
     "zerados": 19
   },
@@ -2460,19 +2460,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 290,
-      "farmacia": 95,
+      "farmacia": 90,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 385,
+      "total": 380,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:50:51",
+      "atualizado_em": "2026-12-07 10:57:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2486,17 +2486,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 95
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 12,
-      "previsao_20_dias": 12,
+      "minimo_alerta": 13,
+      "previsao_20_dias": 13,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 104,
-      "media_diaria_saida": 0.58,
-      "total_saida_historica": 60,
-      "cobertura_dias": 667.3,
+      "media_diaria_saida": 0.62,
+      "total_saida_historica": 65,
+      "cobertura_dias": 608.0,
       "alerta_estoque": false
     },
     {
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7740,
+      "item_id": 361,
+      "produto_nome": "AZITROMICINA COMPRIMIDO",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 10:57:39",
+      "item": "AZITROMICINA COMPRIMIDO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7739,
       "item_id": 281,
       "produto_nome": "Luva P procedimento",
@@ -25142,21 +25157,6 @@
       "data": "2026-11-27",
       "obs": "",
       "criado_em": "2026-11-27 16:14:28",
-      "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7240,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 13,
-      "responsavel": "Leiliana",
-      "data": "2026-11-27",
-      "obs": "",
-      "criado_em": "2026-11-27 16:14:15",
       "item": "Ceftriaxona 1g",
       "usuario": "Leiliana"
     }
