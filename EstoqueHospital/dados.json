@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:24:17",
+  "atualizado_em": "07/12/2026 10:24:33",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 106043,
-    "total_farmacia": 29066,
+    "total_almoxarifado": 106035,
+    "total_farmacia": 29074,
     "total_geral": 135109,
     "perto_de_terminar": 39,
     "zerados": 17
@@ -10325,8 +10325,8 @@
       "nome": "Luva de vinil G",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1309,
-      "farmacia": 0,
+      "almoxarifado": 1301,
+      "farmacia": 8,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10338,7 +10338,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:24:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10346,7 +10346,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1309
+          "quantidade": 1301
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 8
         }
       ],
       "minimo_manual": 0,
@@ -17661,6 +17667,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7599,
+      "item_id": 279,
+      "produto_nome": "Luva de vinil G",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 8,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:24:32",
+      "item": "Luva de vinil G",
+      "usuario": "Assucena"
+    },
     {
       "id": 7598,
       "item_id": 276,
@@ -25144,21 +25165,6 @@
       "obs": "",
       "criado_em": "2026-11-25 11:02:20",
       "item": "Simeticona gotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7099,
-      "item_id": 37,
-      "produto_nome": "Atensina 0,100mg CPR",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:02:14",
-      "item": "Atensina 0,100mg CPR",
       "usuario": "Assucena"
     }
   ]
