@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:25:24",
+  "atualizado_em": "07/12/2026 10:25:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 105785,
-    "total_farmacia": 29214,
+    "total_almoxarifado": 95785,
+    "total_farmacia": 39214,
     "total_geral": 134999,
     "perto_de_terminar": 39,
     "zerados": 17
@@ -823,8 +823,8 @@
       "nome": "Agulha 30x8",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 13500,
-      "farmacia": 0,
+      "almoxarifado": 3500,
+      "farmacia": 10000,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -836,7 +836,7 @@
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:25:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -844,7 +844,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 13500
+          "quantidade": 3500
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 10000
         }
       ],
       "minimo_manual": 0,
@@ -17668,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7603,
+      "item_id": 331,
+      "produto_nome": "Agulha 30x8",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10000,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:25:43",
+      "item": "Agulha 30x8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7602,
       "item_id": 285,
       "produto_nome": "Agulha 30x7",
@@ -25150,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:49:13",
       "item": "Seringa 1ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7103,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 13:49:02",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
