@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:26:54",
+  "atualizado_em": "07/12/2026 10:27:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39289,
-    "total_geral": 134774,
+    "total_farmacia": 39274,
+    "total_geral": 134759,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -12664,19 +12664,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3050,
-      "farmacia": 49,
+      "farmacia": 34,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3099,
+      "total": 3084,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:27:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12690,17 +12690,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 49
+          "quantidade": 34
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 219,
-      "previsao_20_dias": 219,
+      "minimo_alerta": 221,
+      "previsao_20_dias": 221,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 10.9,
-      "total_saida_historica": 1221,
-      "cobertura_dias": 284.3,
+      "media_diaria_saida": 11.04,
+      "total_saida_historica": 1236,
+      "cobertura_dias": 279.5,
       "alerta_estoque": false
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7612,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:27:01",
+      "item": "Polifix",
+      "usuario": "Assucena"
+    },
     {
       "id": 7611,
       "item_id": 220,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:56:16",
       "item": "Acetilcisteína 2mg/ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7112,
-      "item_id": 78,
-      "produto_nome": "Furosemida",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 13:56:04",
-      "item": "Furosemida",
       "usuario": "Assucena"
     }
   ]
