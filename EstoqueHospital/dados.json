@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:30:54",
+  "atualizado_em": "07/12/2026 10:31:15",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38916,
-    "total_geral": 134401,
+    "total_farmacia": 38846,
+    "total_geral": 134331,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -560,19 +560,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5300,
-      "farmacia": 75,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5375,
+      "total": 5305,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:45:53",
+      "atualizado_em": "2026-12-07 10:31:14",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -586,17 +586,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 75
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1732,
-      "previsao_20_dias": 1732,
+      "minimo_alerta": 1747,
+      "previsao_20_dias": 1747,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 95,
-      "media_diaria_saida": 86.58,
-      "total_saida_historica": 8225,
-      "cobertura_dias": 62.1,
+      "media_diaria_saida": 87.32,
+      "total_saida_historica": 8295,
+      "cobertura_dias": 60.8,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7636,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 70,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:31:14",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7635,
       "item_id": 155,
       "produto_nome": "Bolsa coletora",
@@ -25157,21 +25172,6 @@
       "criado_em": "2026-11-26 09:07:27",
       "item": "LENÇOL DESCARTAVEL PAPEL",
       "usuario": "Assucena"
-    },
-    {
-      "id": 7136,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 42,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:50:16",
-      "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
     }
   ]
 }
