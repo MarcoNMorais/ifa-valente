@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:26:19",
+  "atualizado_em": "07/12/2026 10:26:27",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39384,
-    "total_geral": 134869,
+    "total_farmacia": 39369,
+    "total_geral": 134854,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -520,19 +520,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 145,
+      "farmacia": 130,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 145,
+      "total": 130,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:26:25",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -540,17 +540,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 145
+          "quantidade": 130
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 168,
-      "previsao_20_dias": 168,
+      "minimo_alerta": 171,
+      "previsao_20_dias": 171,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 95,
-      "media_diaria_saida": 8.38,
-      "total_saida_historica": 796,
-      "cobertura_dias": 17.3,
+      "media_diaria_saida": 8.54,
+      "total_saida_historica": 811,
+      "cobertura_dias": 15.2,
       "alerta_estoque": true
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7607,
+      "item_id": 382,
+      "produto_nome": "AGUA P/ INJ",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:26:25",
+      "item": "AGUA P/ INJ",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7606,
       "item_id": 289,
       "produto_nome": "Agulha 25x8",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:55:21",
       "item": "Gelco nº 22",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7107,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 13:55:10",
-      "item": "AGULHA  40X1,2",
       "usuario": "Assucena"
     }
   ]
