@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:24:05",
+  "atualizado_em": "07/12/2026 10:24:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 106077,
-    "total_farmacia": 29032,
+    "total_almoxarifado": 106067,
+    "total_farmacia": 29042,
     "total_geral": 135109,
     "perto_de_terminar": 39,
     "zerados": 17
@@ -2884,8 +2884,8 @@
       "nome": "Bolsa coletora",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 87,
-      "farmacia": 30,
+      "almoxarifado": 77,
+      "farmacia": 40,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -2897,7 +2897,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:48:26",
+      "atualizado_em": "2026-12-07 10:24:09",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2905,13 +2905,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 87
+          "quantidade": 77
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 40
         }
       ],
       "minimo_manual": 0,
@@ -17662,6 +17662,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7597,
+      "item_id": 155,
+      "produto_nome": "Bolsa coletora",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:24:09",
+      "item": "Bolsa coletora",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7596,
       "item_id": 200,
       "produto_nome": "Caixa de perfurocortante",
@@ -25143,21 +25158,6 @@
       "data": "2026-11-24",
       "obs": "",
       "criado_em": "2026-11-25 11:02:05",
-      "item": "Epinefrina 1mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7097,
-      "item_id": 73,
-      "produto_nome": "Epinefrina 1mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:01:58",
       "item": "Epinefrina 1mg",
       "usuario": "Assucena"
     }
