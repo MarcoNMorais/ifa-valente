@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:33:49",
+  "atualizado_em": "07/12/2026 10:34:00",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38475,
-    "total_geral": 133960,
+    "total_farmacia": 38445,
+    "total_geral": 133930,
     "perto_de_terminar": 40,
     "zerados": 17
   },
@@ -3137,19 +3137,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 309,
+      "farmacia": 279,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 309,
+      "total": 279,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:33:58",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3157,17 +3157,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 309
+          "quantidade": 279
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 175,
-      "previsao_20_dias": 175,
+      "minimo_alerta": 180,
+      "previsao_20_dias": 180,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 8.73,
-      "total_saida_historica": 1021,
-      "cobertura_dias": 35.4,
+      "media_diaria_saida": 8.98,
+      "total_saida_historica": 1051,
+      "cobertura_dias": 31.1,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7655,
+      "item_id": 57,
+      "produto_nome": "Bromoprida 5mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:33:58",
+      "item": "Bromoprida 5mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7654,
       "item_id": 69,
       "produto_nome": "Diclofenaco 25mg",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:10:24",
       "item": "Decanoato de haloperidol",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7155,
-      "item_id": 195,
-      "produto_nome": "Tira Reagente G-Tech",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:10:16",
-      "item": "Tira Reagente G-Tech",
       "usuario": "Assucena"
     }
   ]
