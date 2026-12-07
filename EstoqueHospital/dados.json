@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:32:04",
+  "atualizado_em": "07/12/2026 10:32:21",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38761,
-    "total_geral": 134246,
+    "total_farmacia": 38701,
+    "total_geral": 134186,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -13450,19 +13450,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5600,
-      "farmacia": 759,
+      "farmacia": 699,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6359,
+      "total": 6299,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:51:59",
+      "atualizado_em": "2026-12-07 10:32:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13476,17 +13476,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 804
+          "quantidade": 744
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1138,
-      "previsao_20_dias": 1138,
+      "minimo_alerta": 1149,
+      "previsao_20_dias": 1149,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 56.89,
-      "total_saida_historica": 6656,
-      "cobertura_dias": 111.8,
+      "media_diaria_saida": 57.4,
+      "total_saida_historica": 6716,
+      "cobertura_dias": 109.7,
       "alerta_estoque": false
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7643,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:32:20",
+      "item": "Seringa 5ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7642,
       "item_id": 203,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:08:37",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7143,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 120,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:08:29",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
