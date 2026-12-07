@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:29:09",
+  "atualizado_em": "07/12/2026 10:29:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39079,
-    "total_geral": 134564,
+    "total_farmacia": 39029,
+    "total_geral": 134514,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -606,19 +606,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1039,
-      "farmacia": 1316,
+      "farmacia": 1266,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2355,
+      "total": 2305,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:29:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -632,17 +632,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1316
+          "quantidade": 1266
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 98,
-      "previsao_20_dias": 98,
+      "minimo_alerta": 107,
+      "previsao_20_dias": 107,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 4.87,
-      "total_saida_historica": 545,
-      "cobertura_dias": 484.0,
+      "media_diaria_saida": 5.31,
+      "total_saida_historica": 595,
+      "cobertura_dias": 433.9,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7625,
+      "item_id": 287,
+      "produto_nome": "Agulha 13x4,5",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:29:15",
+      "item": "Agulha 13x4,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7624,
       "item_id": 319,
       "produto_nome": "Agulha 25x7",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 16:14:42",
       "item": "Lençol descartável papel",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7125,
-      "item_id": 376,
-      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:14:31",
-      "item": "LENÇOL DESCARTAVEL PAPEL",
       "usuario": "Leiliana"
     }
   ]
