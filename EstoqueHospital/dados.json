@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 16:11:30",
+  "atualizado_em": "07/12/2026 16:11:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94924,
-    "total_farmacia": 37506,
-    "total_geral": 132430,
+    "total_farmacia": 37504,
+    "total_geral": 132428,
     "perto_de_terminar": 41,
     "zerados": 19
   },
@@ -9546,19 +9546,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 74,
-      "farmacia": 16,
+      "farmacia": 14,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 90,
+      "total": 88,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:51:13",
+      "atualizado_em": "2026-12-07 16:11:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9572,17 +9572,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 19
+          "quantidade": 17
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 28,
-      "previsao_20_dias": 28,
+      "minimo_alerta": 29,
+      "previsao_20_dias": 29,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 1.38,
-      "total_saida_historica": 162,
-      "cobertura_dias": 65.0,
+      "media_diaria_saida": 1.4,
+      "total_saida_historica": 164,
+      "cobertura_dias": 62.8,
       "alerta_estoque": false
     },
     {
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7749,
+      "item_id": 199,
+      "produto_nome": "Lençol descartável papel",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 16:11:38",
+      "item": "Lençol descartável papel",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7748,
       "item_id": 387,
       "produto_nome": "HIDROCORTIZONA 500MG",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-11-27 16:18:23",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7249,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-11-27",
-      "obs": "",
-      "criado_em": "2026-11-27 16:18:11",
-      "item": "Seringa 10ml",
       "usuario": "Leiliana"
     }
   ]
