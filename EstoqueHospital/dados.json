@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:24:11",
+  "atualizado_em": "07/12/2026 10:24:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 106067,
-    "total_farmacia": 29042,
+    "total_almoxarifado": 106043,
+    "total_farmacia": 29066,
     "total_geral": 135109,
     "perto_de_terminar": 39,
     "zerados": 17
@@ -6202,8 +6202,8 @@
       "nome": "Esparadrapo 10x4,5",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 328,
-      "farmacia": 20,
+      "almoxarifado": 304,
+      "farmacia": 44,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6215,7 +6215,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:48:16",
+      "atualizado_em": "2026-12-07 10:24:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6223,13 +6223,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 328
+          "quantidade": 304
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 22
+          "quantidade": 46
         }
       ],
       "minimo_manual": 0,
@@ -17662,6 +17662,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7598,
+      "item_id": 276,
+      "produto_nome": "Esparadrapo 10x4,5",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:24:16",
+      "item": "Esparadrapo 10x4,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7597,
       "item_id": 155,
       "produto_nome": "Bolsa coletora",
@@ -25144,21 +25159,6 @@
       "obs": "",
       "criado_em": "2026-11-25 11:02:14",
       "item": "Atensina 0,100mg CPR",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7098,
-      "item_id": 73,
-      "produto_nome": "Epinefrina 1mg",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 140,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:02:05",
-      "item": "Epinefrina 1mg",
       "usuario": "Assucena"
     }
   ]
