@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:28:59",
+  "atualizado_em": "07/12/2026 10:29:09",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39109,
-    "total_geral": 134594,
+    "total_farmacia": 39079,
+    "total_geral": 134564,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -692,19 +692,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 230,
+      "farmacia": 200,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 230,
+      "total": 200,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:29:07",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -712,17 +712,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 230
+          "quantidade": 200
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 120,
-      "previsao_20_dias": 120,
+      "minimo_alerta": 125,
+      "previsao_20_dias": 125,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 5.98,
-      "total_saida_historica": 670,
-      "cobertura_dias": 38.4,
+      "media_diaria_saida": 6.25,
+      "total_saida_historica": 700,
+      "cobertura_dias": 32.0,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7624,
+      "item_id": 319,
+      "produto_nome": "Agulha 25x7",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:29:07",
+      "item": "Agulha 25x7",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7623,
       "item_id": 201,
       "produto_nome": "Soro Ringer Lactato 500ml",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 16:14:31",
       "item": "LENÇOL DESCARTAVEL PAPEL",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7124,
-      "item_id": 202,
-      "produto_nome": "Soro fisiológico 100ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:14:19",
-      "item": "Soro fisiológico 100ml",
       "usuario": "Leiliana"
     }
   ]
