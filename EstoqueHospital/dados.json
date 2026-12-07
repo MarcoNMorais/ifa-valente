@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 16:12:19",
+  "atualizado_em": "07/12/2026 16:12:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94924,
-    "total_farmacia": 37439,
-    "total_geral": 132363,
+    "total_farmacia": 37413,
+    "total_geral": 132337,
     "perto_de_terminar": 41,
     "zerados": 19
   },
@@ -15881,19 +15881,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 908,
-      "farmacia": 28,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 936,
+      "total": 910,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:57:24",
+      "atualizado_em": "2026-12-07 16:12:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15907,17 +15907,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 76
+          "quantidade": 50
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 539,
-      "previsao_20_dias": 539,
+      "minimo_alerta": 544,
+      "previsao_20_dias": 544,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 26.93,
-      "total_saida_historica": 3151,
-      "cobertura_dias": 34.8,
+      "media_diaria_saida": 27.15,
+      "total_saida_historica": 3177,
+      "cobertura_dias": 33.5,
       "alerta_estoque": false
     },
     {
@@ -17660,6 +17660,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7754,
+      "item_id": 203,
+      "produto_nome": "Soro fisiológico 250ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 26,
+      "responsavel": "Leiliana",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 16:12:32",
+      "item": "Soro fisiológico 250ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7753,
       "item_id": 204,
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-11-27 16:19:13",
       "item": "Soro fisiológico 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7254,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-11-27",
-      "obs": "",
-      "criado_em": "2026-11-27 16:19:03",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
