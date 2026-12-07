@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:29:17",
+  "atualizado_em": "07/12/2026 10:29:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39029,
-    "total_geral": 134514,
+    "total_farmacia": 39027,
+    "total_geral": 134512,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -9724,19 +9724,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 52,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 52,
+      "total": 50,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:45:06",
+      "atualizado_em": "2026-12-07 10:29:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9744,7 +9744,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 52
+          "quantidade": 50
         }
       ],
       "minimo_manual": 0,
@@ -9752,9 +9752,9 @@
       "previsao_20_dias": 8,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 95,
-      "media_diaria_saida": 0.36,
-      "total_saida_historica": 34,
-      "cobertura_dias": 145.3,
+      "media_diaria_saida": 0.38,
+      "total_saida_historica": 36,
+      "cobertura_dias": 131.9,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7626,
+      "item_id": 385,
+      "produto_nome": "LIDOCAINA S/ VASO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:29:24",
+      "item": "LIDOCAINA S/ VASO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7625,
       "item_id": 287,
       "produto_nome": "Agulha 13x4,5",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 16:14:56",
       "item": "LENÇOL DESCARTAVEL PAPEL",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7126,
-      "item_id": 199,
-      "produto_nome": "Lençol descartável papel",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:14:42",
-      "item": "Lençol descartável papel",
       "usuario": "Leiliana"
     }
   ]
