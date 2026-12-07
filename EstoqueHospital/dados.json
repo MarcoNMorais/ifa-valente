@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:31:48",
+  "atualizado_em": "07/12/2026 10:31:56",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38781,
-    "total_geral": 134266,
+    "total_farmacia": 38766,
+    "total_geral": 134251,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -15940,19 +15940,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 436,
-      "farmacia": 66,
+      "farmacia": 51,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 502,
+      "total": 487,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:26:32",
+      "atualizado_em": "2026-12-07 10:31:55",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15966,17 +15966,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 65
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 205,
-      "previsao_20_dias": 205,
+      "minimo_alerta": 208,
+      "previsao_20_dias": 208,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 10.23,
-      "total_saida_historica": 1197,
-      "cobertura_dias": 49.1,
+      "media_diaria_saida": 10.36,
+      "total_saida_historica": 1212,
+      "cobertura_dias": 47.0,
       "alerta_estoque": false
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7641,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:31:55",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7640,
       "item_id": 220,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:08:05",
       "item": "Seringa 3ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7141,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 250,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:07:57",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
