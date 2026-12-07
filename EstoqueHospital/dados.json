@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:32:37",
+  "atualizado_em": "07/12/2026 10:32:44",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38611,
-    "total_geral": 134096,
+    "total_farmacia": 38587,
+    "total_geral": 134072,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -1693,19 +1693,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 2916,
-      "farmacia": 134,
+      "farmacia": 110,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3050,
+      "total": 3026,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:32:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1719,17 +1719,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 146
+          "quantidade": 122
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 150,
-      "previsao_20_dias": 150,
+      "minimo_alerta": 154,
+      "previsao_20_dias": 154,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 7.47,
-      "total_saida_historica": 874,
-      "cobertura_dias": 408.3,
+      "media_diaria_saida": 7.68,
+      "total_saida_historica": 898,
+      "cobertura_dias": 394.3,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7646,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 24,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:32:43",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7645,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:09:01",
       "item": "Bolsa coletora",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7146,
-      "item_id": 295,
-      "produto_nome": "Ciprofloxacino 100ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:08:51",
-      "item": "Ciprofloxacino 100ml",
       "usuario": "Assucena"
     }
   ]
