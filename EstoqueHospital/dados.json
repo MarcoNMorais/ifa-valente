@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:24:33",
+  "atualizado_em": "07/12/2026 10:24:41",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 106035,
-    "total_farmacia": 29074,
+    "total_almoxarifado": 105785,
+    "total_farmacia": 29324,
     "total_geral": 135109,
     "perto_de_terminar": 39,
     "zerados": 17
@@ -13351,8 +13351,8 @@
       "nome": "Seringa 20ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 6450,
-      "farmacia": 50,
+      "almoxarifado": 6200,
+      "farmacia": 300,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13364,7 +13364,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:46:46",
+      "atualizado_em": "2026-12-07 10:24:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13372,13 +13372,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 6450
+          "quantidade": 6200
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 75
+          "quantidade": 325
         }
       ],
       "minimo_manual": 0,
@@ -17667,6 +17667,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7600,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 250,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:24:39",
+      "item": "Seringa 20ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7599,
       "item_id": 279,
@@ -25150,21 +25165,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:48:44",
       "item": "Ciprofloxacino",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7100,
-      "item_id": 256,
-      "produto_nome": "Simeticona gotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:02:20",
-      "item": "Simeticona gotas",
       "usuario": "Assucena"
     }
   ]
