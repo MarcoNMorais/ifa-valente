@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 16:14:33",
+  "atualizado_em": "07/12/2026 16:50:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 94924,
-    "total_farmacia": 37111,
+    "total_almoxarifado": 94904,
+    "total_farmacia": 37131,
     "total_geral": 132035,
     "perto_de_terminar": 41,
     "zerados": 19
@@ -1903,8 +1903,8 @@
       "nome": "Atadura gessada nº 10",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 320,
-      "farmacia": 30,
+      "almoxarifado": 300,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -1916,7 +1916,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 16:50:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1924,13 +1924,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 320
+          "quantidade": 300
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 50
         }
       ],
       "minimo_manual": 0,
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7766,
+      "item_id": 196,
+      "produto_nome": "Atadura gessada nº 10",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 16:50:26",
+      "item": "Atadura gessada nº 10",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7765,
       "item_id": 195,
       "produto_nome": "Tira Reagente G-Tech",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-11-30 11:28:28",
       "item": "Polifix",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7265,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 11:28:22",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
