@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:22:23",
+  "atualizado_em": "07/12/2026 10:22:41",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 106346,
-    "total_farmacia": 28767,
-    "total_geral": 135113,
+    "total_farmacia": 28765,
+    "total_geral": 135111,
     "perto_de_terminar": 39,
     "zerados": 16
   },
@@ -6765,19 +6765,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 52,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 122,
+      "total": 120,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:22:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6791,7 +6791,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 52
+          "quantidade": 50
         }
       ],
       "minimo_manual": 0,
@@ -6799,9 +6799,9 @@
       "previsao_20_dias": 73,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 116,
-      "media_diaria_saida": 3.6,
-      "total_saida_historica": 418,
-      "cobertura_dias": 33.9,
+      "media_diaria_saida": 3.62,
+      "total_saida_historica": 420,
+      "cobertura_dias": 33.1,
       "alerta_estoque": false
     },
     {
@@ -17675,6 +17675,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7592,
+      "item_id": 230,
+      "produto_nome": "Ferropurum 20mg/ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:22:39",
+      "item": "Ferropurum 20mg/ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7591,
       "item_id": 210,
       "produto_nome": "Ocitocina",
@@ -25157,21 +25172,6 @@
       "obs": "",
       "criado_em": "2026-11-25 11:01:25",
       "item": "Luva P procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7092,
-      "item_id": 327,
-      "produto_nome": "Coletor de urina 100ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 11:01:15",
-      "item": "Coletor de urina 100ml",
       "usuario": "Assucena"
     }
   ]
