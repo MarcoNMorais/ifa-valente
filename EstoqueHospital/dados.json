@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:32:21",
+  "atualizado_em": "07/12/2026 10:32:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38701,
-    "total_geral": 134186,
+    "total_farmacia": 38661,
+    "total_geral": 134146,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -13266,19 +13266,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4200,
-      "farmacia": 456,
+      "farmacia": 416,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 4656,
+      "total": 4616,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:30:05",
+      "atualizado_em": "2026-12-07 10:32:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13292,17 +13292,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 516
+          "quantidade": 476
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1311,
-      "previsao_20_dias": 1311,
+      "minimo_alerta": 1318,
+      "previsao_20_dias": 1318,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 65.54,
-      "total_saida_historica": 7668,
-      "cobertura_dias": 71.0,
+      "media_diaria_saida": 65.88,
+      "total_saida_historica": 7708,
+      "cobertura_dias": 70.1,
       "alerta_estoque": false
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7644,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:32:28",
+      "item": "Seringa 10ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7643,
       "item_id": 102,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:08:44",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7144,
-      "item_id": 276,
-      "produto_nome": "Esparadrapo 10x4,5",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:08:37",
-      "item": "Esparadrapo 10x4,5",
       "usuario": "Assucena"
     }
   ]
