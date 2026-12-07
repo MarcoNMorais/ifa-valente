@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:48:13",
+  "atualizado_em": "07/12/2026 10:48:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94985,
-    "total_farmacia": 38490,
-    "total_geral": 133475,
+    "total_farmacia": 38480,
+    "total_geral": 133465,
     "perto_de_terminar": 40,
     "zerados": 18
   },
@@ -10102,19 +10102,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 405,
-      "farmacia": 16,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 421,
+      "total": 411,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:48:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10128,17 +10128,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 21
+          "quantidade": 11
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 59,
-      "previsao_20_dias": 59,
+      "minimo_alerta": 61,
+      "previsao_20_dias": 61,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 2.93,
-      "total_saida_historica": 343,
-      "cobertura_dias": 143.6,
+      "media_diaria_saida": 3.02,
+      "total_saida_historica": 353,
+      "cobertura_dias": 136.2,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7683,
+      "item_id": 185,
+      "produto_nome": "Luva cirúrgica tam. 7,5",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-06",
+      "obs": "",
+      "criado_em": "2026-12-07 10:48:21",
+      "item": "Luva cirúrgica tam. 7,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7682,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:14:39",
       "item": "MASCARA DESCARTAVEL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7183,
-      "item_id": 295,
-      "produto_nome": "Ciprofloxacino 100ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 4,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:14:30",
-      "item": "Ciprofloxacino 100ml",
       "usuario": "Assucena"
     }
   ]
