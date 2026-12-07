@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:27:32",
+  "atualizado_em": "07/12/2026 10:27:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39209,
-    "total_geral": 134694,
+    "total_farmacia": 39169,
+    "total_geral": 134654,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -5224,19 +5224,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 1010,
+      "farmacia": 970,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1010,
+      "total": 970,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:27:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5244,17 +5244,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1090
+          "quantidade": 1050
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 833,
-      "previsao_20_dias": 833,
+      "minimo_alerta": 840,
+      "previsao_20_dias": 840,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 41.62,
-      "total_saida_historica": 4870,
-      "cobertura_dias": 24.3,
+      "media_diaria_saida": 41.97,
+      "total_saida_historica": 4910,
+      "cobertura_dias": 23.1,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7616,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:27:40",
+      "item": "Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7615,
       "item_id": 238,
       "produto_nome": "Ondansetrona 2mg/ml 2ml",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 16:13:01",
       "item": "Cetoprofeno EV 100mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7116,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:12:47",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Leiliana"
     }
   ]
