@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:35:56",
+  "atualizado_em": "07/12/2026 10:36:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38404,
-    "total_geral": 133889,
+    "total_farmacia": 38380,
+    "total_geral": 133865,
     "perto_de_terminar": 40,
     "zerados": 17
   },
@@ -1693,19 +1693,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 2916,
-      "farmacia": 110,
+      "farmacia": 86,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3026,
+      "total": 3002,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:32:43",
+      "atualizado_em": "2026-12-07 10:36:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1719,17 +1719,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 122
+          "quantidade": 98
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 154,
-      "previsao_20_dias": 154,
+      "minimo_alerta": 158,
+      "previsao_20_dias": 158,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 7.68,
-      "total_saida_historica": 898,
-      "cobertura_dias": 394.3,
+      "media_diaria_saida": 7.88,
+      "total_saida_historica": 922,
+      "cobertura_dias": 380.9,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7668,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 24,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:36:00",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7667,
       "item_id": 376,
       "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:12:11",
       "item": "Luva M procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7168,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:12:04",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
