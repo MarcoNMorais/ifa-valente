@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:28:30",
+  "atualizado_em": "07/12/2026 10:28:44",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39136,
-    "total_geral": 134621,
+    "total_farmacia": 39126,
+    "total_geral": 134611,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -12532,19 +12532,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 210,
-      "farmacia": 360,
+      "farmacia": 350,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 570,
+      "total": 560,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:50:33",
+      "atualizado_em": "2026-12-07 10:28:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12558,17 +12558,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 360
+          "quantidade": 350
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 65,
-      "previsao_20_dias": 65,
+      "minimo_alerta": 67,
+      "previsao_20_dias": 67,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 3.25,
-      "total_saida_historica": 380,
-      "cobertura_dias": 175.5,
+      "media_diaria_saida": 3.33,
+      "total_saida_historica": 390,
+      "cobertura_dias": 168.0,
       "alerta_estoque": false
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7621,
+      "item_id": 27,
+      "produto_nome": "Paracetamol 500mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:28:38",
+      "item": "Paracetamol 500mg",
+      "usuario": "Assucena"
+    },
     {
       "id": 7620,
       "item_id": 130,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 16:14:00",
       "item": "Scalp nº 23",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7121,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-25 16:13:39",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
