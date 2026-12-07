@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:32:44",
+  "atualizado_em": "07/12/2026 10:32:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38587,
-    "total_geral": 134072,
+    "total_farmacia": 38575,
+    "total_geral": 134060,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -1739,19 +1739,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1226,
-      "farmacia": 141,
+      "farmacia": 129,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1367,
+      "total": 1355,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:32:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1765,17 +1765,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 141
+          "quantidade": 129
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 60,
-      "previsao_20_dias": 60,
+      "minimo_alerta": 62,
+      "previsao_20_dias": 62,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 2.98,
-      "total_saida_historica": 349,
-      "cobertura_dias": 458.3,
+      "media_diaria_saida": 3.09,
+      "total_saida_historica": 361,
+      "cobertura_dias": 439.2,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7647,
+      "item_id": 151,
+      "produto_nome": "Atadura crepon nº 15",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 12,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:32:51",
+      "item": "Atadura crepon nº 15",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7646,
       "item_id": 152,
       "produto_nome": "Atadura crepon nº 10",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:09:16",
       "item": "ATADURA ALGODÃO 20CM",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7147,
-      "item_id": 155,
-      "produto_nome": "Bolsa coletora",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:09:01",
-      "item": "Bolsa coletora",
       "usuario": "Assucena"
     }
   ]
