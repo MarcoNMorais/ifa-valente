@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:31:41",
+  "atualizado_em": "07/12/2026 10:31:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38806,
-    "total_geral": 134291,
+    "total_farmacia": 38781,
+    "total_geral": 134266,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -5945,19 +5945,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 275,
-      "farmacia": 250,
+      "farmacia": 225,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 525,
+      "total": 500,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:26:53",
+      "atualizado_em": "2026-12-07 10:31:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5971,17 +5971,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 275
+          "quantidade": 250
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1030,
-      "previsao_20_dias": 1030,
+      "minimo_alerta": 1035,
+      "previsao_20_dias": 1035,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 51.5,
-      "total_saida_historica": 6025,
-      "cobertura_dias": 10.2,
+      "media_diaria_saida": 51.71,
+      "total_saida_historica": 6050,
+      "cobertura_dias": 9.7,
       "alerta_estoque": true
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7640,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:31:46",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7639,
       "item_id": 179,
       "produto_nome": "Dispositivo intravenoso Gelco nº 14",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:07:57",
       "item": "Seringa 20ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7140,
-      "item_id": 202,
-      "produto_nome": "Soro fisiológico 100ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 120,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:07:51",
-      "item": "Soro fisiológico 100ml",
       "usuario": "Assucena"
     }
   ]
