@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:55:39",
+  "atualizado_em": "07/12/2026 10:55:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94980,
-    "total_farmacia": 37684,
-    "total_geral": 132664,
+    "total_farmacia": 37669,
+    "total_geral": 132649,
     "perto_de_terminar": 40,
     "zerados": 19
   },
@@ -2122,19 +2122,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 120,
-      "farmacia": 35,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 155,
+      "total": 140,
       "minimo": 0,
       "validade": "10/27",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:55:52",
       "validade_mais_proxima": "10/27",
       "vencimento_mais_proximo": "10/27",
       "lotes_validade": [
@@ -2148,7 +2148,7 @@
           "local": "farmacia",
           "validade": "12/26",
           "lote": "",
-          "quantidade": 20
+          "quantidade": 5
         },
         {
           "local": "almoxarifado",
@@ -2158,13 +2158,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 23,
-      "previsao_20_dias": 23,
+      "minimo_alerta": 25,
+      "previsao_20_dias": 25,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 1.11,
-      "total_saida_historica": 130,
-      "cobertura_dias": 139.5,
+      "media_diaria_saida": 1.24,
+      "total_saida_historica": 145,
+      "cobertura_dias": 113.0,
       "alerta_estoque": false
     },
     {
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7733,
+      "item_id": 42,
+      "produto_nome": "Atenolol 25mg CPR",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 10:55:52",
+      "item": "Atenolol 25mg CPR",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7732,
       "item_id": 24,
       "produto_nome": "AAS",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-11-27 13:39:55",
       "item": "Paracetamol 500mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7233,
-      "item_id": 28,
-      "produto_nome": "Dipirona 500mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-11-27",
-      "obs": "",
-      "criado_em": "2026-11-27 13:39:33",
-      "item": "Dipirona 500mg",
       "usuario": "Leiliana"
     }
   ]
