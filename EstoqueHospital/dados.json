@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:26:13",
+  "atualizado_em": "07/12/2026 10:26:19",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39454,
-    "total_geral": 134939,
+    "total_farmacia": 39384,
+    "total_geral": 134869,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -732,19 +732,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4395,
-      "farmacia": 315,
+      "farmacia": 245,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 4710,
+      "total": 4640,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:26:11",
+      "atualizado_em": "2026-12-07 10:26:17",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -758,17 +758,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 315
+          "quantidade": 245
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 249,
-      "previsao_20_dias": 249,
+      "minimo_alerta": 261,
+      "previsao_20_dias": 261,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 12.41,
-      "total_saida_historica": 1390,
-      "cobertura_dias": 379.5,
+      "media_diaria_saida": 13.04,
+      "total_saida_historica": 1460,
+      "cobertura_dias": 355.9,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7606,
+      "item_id": 289,
+      "produto_nome": "Agulha 25x8",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 70,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:26:17",
+      "item": "Agulha 25x8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7605,
       "item_id": 289,
       "produto_nome": "Agulha 25x8",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:55:10",
       "item": "AGULHA  40X1,2",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7106,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 13:54:59",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
