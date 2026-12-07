@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:26:40",
+  "atualizado_em": "07/12/2026 10:26:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 39359,
-    "total_geral": 134844,
+    "total_farmacia": 39339,
+    "total_geral": 134824,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -12796,19 +12796,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 40,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 40,
+      "total": 20,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:26:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12816,17 +12816,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 88,
-      "previsao_20_dias": 88,
+      "minimo_alerta": 91,
+      "previsao_20_dias": 91,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 4.37,
-      "total_saida_historica": 489,
-      "cobertura_dias": 9.2,
+      "media_diaria_saida": 4.54,
+      "total_saida_historica": 509,
+      "cobertura_dias": 4.4,
       "alerta_estoque": true
     },
     {
@@ -17673,6 +17673,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7610,
+      "item_id": 233,
+      "produto_nome": "Prometazina 25mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:26:46",
+      "item": "Prometazina 25mg/ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7609,
       "item_id": 203,
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-25 13:55:53",
       "item": "Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7110,
-      "item_id": 233,
-      "produto_nome": "Prometazina 25mg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-24",
-      "obs": "",
-      "criado_em": "2026-11-25 13:55:41",
-      "item": "Prometazina 25mg/ml",
       "usuario": "Assucena"
     }
   ]
