@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:55:06",
+  "atualizado_em": "07/12/2026 10:55:14",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 94980,
-    "total_farmacia": 37729,
-    "total_geral": 132709,
+    "total_farmacia": 37709,
+    "total_geral": 132689,
     "perto_de_terminar": 40,
     "zerados": 19
   },
@@ -16860,19 +16860,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 190,
+      "farmacia": 170,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 190,
+      "total": 170,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:46:13",
+      "atualizado_em": "2026-12-07 10:55:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16886,17 +16886,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 210
+          "quantidade": 190
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 200,
-      "previsao_20_dias": 200,
+      "minimo_alerta": 204,
+      "previsao_20_dias": 204,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 115,
-      "media_diaria_saida": 10.0,
-      "total_saida_historica": 1150,
-      "cobertura_dias": 19.0,
+      "media_diaria_saida": 10.17,
+      "total_saida_historica": 1170,
+      "cobertura_dias": 16.7,
       "alerta_estoque": true
     },
     {
@@ -17660,6 +17660,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7728,
+      "item_id": 239,
+      "produto_nome": "Tramadol 50mg/ml 2ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-07",
+      "obs": "",
+      "criado_em": "2026-12-07 10:55:12",
+      "item": "Tramadol 50mg/ml 2ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7727,
       "item_id": 70,
@@ -25144,21 +25159,6 @@
       "criado_em": "2026-11-27 13:38:35",
       "item": "Levofloxacino 100ml",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 7228,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-11-26",
-      "obs": "",
-      "criado_em": "2026-11-27 10:33:08",
-      "item": "AGULHA  40X1,2",
-      "usuario": "Assucena"
     }
   ]
 }
