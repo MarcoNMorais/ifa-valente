@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "07/12/2026 10:31:32",
+  "atualizado_em": "07/12/2026 10:31:41",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 95485,
-    "total_farmacia": 38821,
-    "total_geral": 134306,
+    "total_farmacia": 38806,
+    "total_geral": 134291,
     "perto_de_terminar": 39,
     "zerados": 17
   },
@@ -5356,19 +5356,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 52,
+      "farmacia": 37,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 52,
+      "total": 37,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga inicial Farmácia",
       "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:31:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5376,17 +5376,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 52
+          "quantidade": 37
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 12,
-      "previsao_20_dias": 12,
+      "minimo_alerta": 15,
+      "previsao_20_dias": 15,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 0.6,
-      "total_saida_historica": 70,
-      "cobertura_dias": 86.9,
+      "media_diaria_saida": 0.73,
+      "total_saida_historica": 85,
+      "cobertura_dias": 50.9,
       "alerta_estoque": false
     },
     {
@@ -17674,6 +17674,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7639,
+      "item_id": 179,
+      "produto_nome": "Dispositivo intravenoso Gelco nº 14",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-05",
+      "obs": "",
+      "criado_em": "2026-12-07 10:31:39",
+      "item": "Dispositivo intravenoso Gelco nº 14",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7638,
       "item_id": 178,
       "produto_nome": "Dispositivo intravenoso Gelco nº 20",
@@ -25156,21 +25171,6 @@
       "obs": "",
       "criado_em": "2026-11-26 09:07:51",
       "item": "Soro fisiológico 100ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7139,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Assucena",
-      "data": "2026-11-25",
-      "obs": "",
-      "criado_em": "2026-11-26 09:07:44",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Assucena"
     }
   ]
