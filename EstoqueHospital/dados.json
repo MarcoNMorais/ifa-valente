@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "07/12/2026 10:52:58",
+  "atualizado_em": "07/12/2026 10:53:19",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 94985,
-    "total_farmacia": 37946,
+    "total_almoxarifado": 94980,
+    "total_farmacia": 37951,
     "total_geral": 132931,
     "perto_de_terminar": 40,
     "zerados": 19
@@ -9413,8 +9413,8 @@
       "nome": "Lactulose solução",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 85,
-      "farmacia": 0,
+      "almoxarifado": 80,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -9426,7 +9426,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-07 10:53:17",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9434,7 +9434,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 85
+          "quantidade": 80
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
@@ -18786,6 +18792,21 @@
       "usuario": "Assucena"
     },
     {
+      "id": 7712,
+      "item_id": 241,
+      "produto_nome": "Lactulose solução",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-04",
+      "obs": "",
+      "criado_em": "2026-12-07 10:53:17",
+      "item": "Lactulose solução",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7676,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25143,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-11-27 10:30:37",
       "item": "Simeticona gotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7212,
-      "item_id": 252,
-      "produto_nome": "Salbutamol spray",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-26",
-      "obs": "",
-      "criado_em": "2026-11-27 10:30:30",
-      "item": "Salbutamol spray",
       "usuario": "Assucena"
     }
   ]
