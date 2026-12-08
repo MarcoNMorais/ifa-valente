@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "08/12/2026 10:35:37",
+  "atualizado_em": "08/12/2026 10:35:58",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92724,
-    "total_farmacia": 38914,
-    "total_geral": 131638,
+    "total_farmacia": 38889,
+    "total_geral": 131613,
     "perto_de_terminar": 42,
-    "zerados": 19
+    "zerados": 20
   },
   "itens": [
     {
@@ -12130,37 +12130,30 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 25,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 25,
+      "total": 0,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:50:28",
+      "atualizado_em": "2026-12-08 10:35:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
-      "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "",
-          "lote": "",
-          "quantidade": 25
-        }
-      ],
+      "lotes_validade": [],
       "minimo_manual": 0,
-      "minimo_alerta": 92,
-      "previsao_20_dias": 92,
+      "minimo_alerta": 97,
+      "previsao_20_dias": 97,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 117,
-      "media_diaria_saida": 4.59,
-      "total_saida_historica": 537,
-      "cobertura_dias": 5.4,
+      "media_diaria_saida": 4.8,
+      "total_saida_historica": 562,
+      "cobertura_dias": 0.0,
       "alerta_estoque": true
     },
     {
@@ -17654,6 +17647,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7795,
+      "item_id": 228,
+      "produto_nome": "Omeprazol sódico 40mg AMP",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-08",
+      "obs": "AJUSTE DE ESTOQUE - ZERADO",
+      "criado_em": "2026-12-08 10:35:57",
+      "item": "Omeprazol sódico 40mg AMP",
+      "usuario": "Assucena"
+    },
     {
       "id": 7794,
       "item_id": 157,
@@ -25137,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 11:34:18",
       "item": "Atadura crepon nº 15",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7295,
-      "item_id": 152,
-      "produto_nome": "Atadura crepon nº 10",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 12,
-      "responsavel": "Assucena",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 11:34:13",
-      "item": "Atadura crepon nº 10",
       "usuario": "Assucena"
     }
   ]
