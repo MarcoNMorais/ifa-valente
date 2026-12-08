@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 10:36:30",
+  "atualizado_em": "08/12/2026 10:36:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92304,
-    "total_farmacia": 39230,
-    "total_geral": 131534,
+    "total_farmacia": 39227,
+    "total_geral": 131531,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -5874,19 +5874,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 5,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 35,
+      "total": 32,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 16:11:57",
+      "atualizado_em": "2026-12-08 10:36:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5900,7 +5900,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 7
+          "quantidade": 4
         }
       ],
       "minimo_manual": 0,
@@ -5908,9 +5908,9 @@
       "previsao_20_dias": 19,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 0.92,
-      "total_saida_historica": 108,
-      "cobertura_dias": 38.2,
+      "media_diaria_saida": 0.94,
+      "total_saida_historica": 111,
+      "cobertura_dias": 34.0,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7800,
+      "item_id": 154,
+      "produto_nome": "Equipo fotossensível",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Assucena",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 10:36:34",
+      "item": "Equipo fotossensível",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7799,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 11:34:51",
       "item": "Luva cirúrgica tam. 7",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7300,
-      "item_id": 200,
-      "produto_nome": "Caixa de perfurocortante",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 11:34:45",
-      "item": "Caixa de perfurocortante",
       "usuario": "Assucena"
     }
   ]
