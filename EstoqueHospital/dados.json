@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 11:00:13",
+  "atualizado_em": "08/12/2026 11:00:21",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92224,
-    "total_farmacia": 38998,
-    "total_geral": 131222,
+    "total_farmacia": 38968,
+    "total_geral": 131192,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -2838,19 +2838,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 300,
-      "farmacia": 275,
+      "farmacia": 245,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 575,
+      "total": 545,
       "minimo": 100,
       "validade": "2028-03",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:23:58",
+      "atualizado_em": "2026-12-08 11:00:19",
       "validade_mais_proxima": "2028-03",
       "vencimento_mais_proximo": "2028-03",
       "lotes_validade": [
@@ -2864,17 +2864,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 275
+          "quantidade": 245
         }
       ],
       "minimo_manual": 100,
-      "minimo_alerta": 5,
-      "previsao_20_dias": 5,
+      "minimo_alerta": 10,
+      "previsao_20_dias": 10,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 113,
-      "media_diaria_saida": 0.22,
-      "total_saida_historica": 25,
-      "cobertura_dias": 2599.0,
+      "media_diaria_saida": 0.49,
+      "total_saida_historica": 55,
+      "cobertura_dias": 1119.7,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7825,
+      "item_id": 335,
+      "produto_nome": "Bisturi nº 23",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 11:00:19",
+      "item": "Bisturi nº 23",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7824,
       "item_id": 334,
       "produto_nome": "Bisturi nº 15",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 13:36:53",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7325,
-      "item_id": 290,
-      "produto_nome": "Metronidazol 100ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 13:36:40",
-      "item": "Metronidazol 100ml",
       "usuario": "Leiliana"
     }
   ]
