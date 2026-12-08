@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 14:41:45",
+  "atualizado_em": "08/12/2026 15:58:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92224,
-    "total_farmacia": 38791,
-    "total_geral": 131015,
+    "total_farmacia": 38785,
+    "total_geral": 131009,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -2546,19 +2546,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 34,
+      "farmacia": 28,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 104,
+      "total": 98,
       "minimo": 0,
       "validade": "2027-05",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-03 16:26:16",
+      "atualizado_em": "2026-12-08 15:58:21",
       "validade_mais_proxima": "2027-05",
       "vencimento_mais_proximo": "2027-05",
       "lotes_validade": [
@@ -2566,7 +2566,7 @@
           "local": "farmacia",
           "validade": "2027-05",
           "lote": "",
-          "quantidade": 34
+          "quantidade": 28
         },
         {
           "local": "almoxarifado",
@@ -2576,13 +2576,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 20,
-      "previsao_20_dias": 20,
+      "minimo_alerta": 21,
+      "previsao_20_dias": 21,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 0.96,
-      "total_saida_historica": 113,
-      "cobertura_dias": 108.6,
+      "media_diaria_saida": 1.01,
+      "total_saida_historica": 119,
+      "cobertura_dias": 97.2,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7835,
+      "item_id": 56,
+      "produto_nome": "Benzilpenicilina 600 UI",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 15:58:21",
+      "item": "Benzilpenicilina 600 UI",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7834,
       "item_id": 163,
       "produto_nome": "Eletrodo ECG descartável",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 13:39:25",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7335,
-      "item_id": 181,
-      "produto_nome": "Luva de látex tam. M",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 13:39:15",
-      "item": "Luva de látex tam. M",
       "usuario": "Leiliana"
     }
   ]
