@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 13:40:30",
+  "atualizado_em": "08/12/2026 13:40:49",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92224,
-    "total_farmacia": 38932,
-    "total_geral": 131156,
+    "total_farmacia": 38902,
+    "total_geral": 131126,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -9957,19 +9957,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 95,
+      "farmacia": 65,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 95,
+      "total": 65,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-04 09:50:53",
+      "atualizado_em": "2026-12-08 13:40:47",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9977,17 +9977,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 95
+          "quantidade": 65
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 28,
-      "previsao_20_dias": 28,
+      "minimo_alerta": 33,
+      "previsao_20_dias": 33,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 1.36,
-      "total_saida_historica": 160,
-      "cobertura_dias": 70.1,
+      "media_diaria_saida": 1.61,
+      "total_saida_historica": 190,
+      "cobertura_dias": 40.4,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7829,
+      "item_id": 115,
+      "produto_nome": "Losartana potássica 50mg CPR",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 13:40:47",
+      "item": "Losartana potássica 50mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7828,
       "item_id": 290,
       "produto_nome": "Metronidazol 100ml",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 13:38:17",
       "item": "Gelco nº 22",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7329,
-      "item_id": 376,
-      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 13:37:48",
-      "item": "LENÇOL DESCARTAVEL PAPEL",
       "usuario": "Leiliana"
     }
   ]
