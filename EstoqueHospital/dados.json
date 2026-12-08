@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 10:36:17",
+  "atualizado_em": "08/12/2026 10:36:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92304,
-    "total_farmacia": 39281,
-    "total_geral": 131585,
+    "total_farmacia": 39280,
+    "total_geral": 131584,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -4907,19 +4907,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 10,
+      "farmacia": 9,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 10,
+      "total": 9,
       "minimo": 0,
       "validade": "04/28",
       "lote": "",
       "origem": "Carga Farmácia 227-288",
       "obs": "Importação Farmácia 227-288",
-      "atualizado_em": "2026-12-07 10:55:30",
+      "atualizado_em": "2026-12-08 10:36:22",
       "validade_mais_proxima": "04/28",
       "vencimento_mais_proximo": "04/28",
       "lotes_validade": [
@@ -4927,7 +4927,7 @@
           "local": "farmacia",
           "validade": "04/28",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 9
         }
       ],
       "minimo_manual": 0,
@@ -4935,9 +4935,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 113,
-      "media_diaria_saida": 0.11,
-      "total_saida_historica": 12,
-      "cobertura_dias": 94.2,
+      "media_diaria_saida": 0.12,
+      "total_saida_historica": 13,
+      "cobertura_dias": 78.2,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7798,
+      "item_id": 244,
+      "produto_nome": "Dexclorfeniramina 0,4mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 10:36:22",
+      "item": "Dexclorfeniramina 0,4mg/ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7797,
       "item_id": 31,
       "produto_nome": "Omeprazol 20mg comprimido",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 11:34:39",
       "item": "MASCARA DESCARTAVEL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7298,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 11:34:33",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Assucena"
     }
   ]
