@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 16:00:16",
+  "atualizado_em": "08/12/2026 16:00:32",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92174,
-    "total_farmacia": 38707,
-    "total_geral": 130881,
+    "total_farmacia": 38672,
+    "total_geral": 130846,
     "perto_de_terminar": 43,
     "zerados": 20
   },
@@ -13332,19 +13332,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6200,
-      "farmacia": 140,
+      "farmacia": 105,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6340,
+      "total": 6305,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-08 10:35:13",
+      "atualizado_em": "2026-12-08 16:00:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13358,17 +13358,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 165
+          "quantidade": 130
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 763,
-      "previsao_20_dias": 763,
+      "minimo_alerta": 770,
+      "previsao_20_dias": 770,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 113,
-      "media_diaria_saida": 38.14,
-      "total_saida_historica": 4310,
-      "cobertura_dias": 166.2,
+      "media_diaria_saida": 38.45,
+      "total_saida_historica": 4345,
+      "cobertura_dias": 164.0,
       "alerta_estoque": false
     },
     {
@@ -17653,6 +17653,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7846,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 35,
+      "responsavel": "Leiliana",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 16:00:30",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7845,
       "item_id": 177,
@@ -25135,21 +25150,6 @@
       "data": "2026-11-30",
       "obs": "",
       "criado_em": "2026-11-30 13:42:39",
-      "item": "Equipo macrogotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7346,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 13:42:17",
       "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
