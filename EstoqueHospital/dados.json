@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "08/12/2026 10:36:24",
+  "atualizado_em": "08/12/2026 10:36:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92304,
-    "total_farmacia": 39280,
-    "total_geral": 131584,
+    "total_farmacia": 39230,
+    "total_geral": 131534,
     "perto_de_terminar": 42,
     "zerados": 20
   },
@@ -5920,19 +5920,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 275,
-      "farmacia": 175,
+      "farmacia": 125,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 450,
+      "total": 400,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 16:11:49",
+      "atualizado_em": "2026-12-08 10:36:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5946,17 +5946,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 200
+          "quantidade": 150
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1034,
-      "previsao_20_dias": 1034,
+      "minimo_alerta": 1043,
+      "previsao_20_dias": 1043,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 51.69,
-      "total_saida_historica": 6100,
-      "cobertura_dias": 8.7,
+      "media_diaria_saida": 52.12,
+      "total_saida_historica": 6150,
+      "cobertura_dias": 7.7,
       "alerta_estoque": true
     },
     {
@@ -17648,6 +17648,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7799,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-08",
+      "obs": "",
+      "criado_em": "2026-12-08 10:36:28",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7798,
       "item_id": 244,
       "produto_nome": "Dexclorfeniramina 0,4mg/ml",
@@ -25130,21 +25145,6 @@
       "obs": "",
       "criado_em": "2026-11-30 11:34:45",
       "item": "Caixa de perfurocortante",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7299,
-      "item_id": 398,
-      "produto_nome": "MASCARA DESCARTAVEL",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 11:34:39",
-      "item": "MASCARA DESCARTAVEL",
       "usuario": "Assucena"
     }
   ]
