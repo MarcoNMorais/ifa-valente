@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "09/12/2026 10:56:05",
+  "atualizado_em": "09/12/2026 10:56:15",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 38555,
-    "total_geral": 130569,
+    "total_farmacia": 38553,
+    "total_geral": 130567,
     "perto_de_terminar": 43,
     "zerados": 20
   },
@@ -10530,19 +10530,19 @@
       "tipo": "Material",
       "unidade": "Caixa",
       "almoxarifado": 40,
-      "farmacia": 8,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 48,
+      "total": 46,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-07 10:57:31",
+      "atualizado_em": "2026-12-09 10:56:13",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10556,17 +10556,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 8
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 204,
-      "previsao_20_dias": 204,
+      "minimo_alerta": 205,
+      "previsao_20_dias": 205,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 114,
-      "media_diaria_saida": 10.19,
-      "total_saida_historica": 1162,
-      "cobertura_dias": 4.7,
+      "media_diaria_saida": 10.21,
+      "total_saida_historica": 1164,
+      "cobertura_dias": 4.5,
       "alerta_estoque": true
     },
     {
@@ -17659,6 +17659,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7865,
+      "item_id": 281,
+      "produto_nome": "Luva P procedimento",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-09 10:56:13",
+      "item": "Luva P procedimento",
+      "usuario": "Assucena"
+    },
     {
       "id": 7864,
       "item_id": 390,
@@ -25142,21 +25157,6 @@
       "obs": "",
       "criado_em": "2026-11-30 13:46:50",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7365,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-11-30",
-      "obs": "",
-      "criado_em": "2026-11-30 13:46:39",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
