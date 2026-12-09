@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "09/12/2026 16:46:43",
+  "atualizado_em": "09/12/2026 16:46:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 38397,
-    "total_geral": 130411,
+    "total_farmacia": 38377,
+    "total_geral": 130391,
     "perto_de_terminar": 43,
     "zerados": 19
   },
@@ -5125,19 +5125,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 160,
+      "farmacia": 140,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 160,
+      "total": 140,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-09 16:46:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5145,17 +5145,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 160
+          "quantidade": 140
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 224,
-      "previsao_20_dias": 224,
+      "minimo_alerta": 227,
+      "previsao_20_dias": 227,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 11.18,
-      "total_saida_historica": 1330,
-      "cobertura_dias": 14.3,
+      "media_diaria_saida": 11.34,
+      "total_saida_historica": 1350,
+      "cobertura_dias": 12.3,
       "alerta_estoque": true
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7902,
+      "item_id": 69,
+      "produto_nome": "Diclofenaco 25mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-09 16:46:51",
+      "item": "Diclofenaco 25mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7901,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 09:52:29",
       "item": "Gelco nº 22",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7400,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 09:52:17",
-      "item": "Gelco nº 24",
       "usuario": "Assucena"
     }
   ]
