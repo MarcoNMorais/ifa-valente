@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "09/12/2026 16:49:32",
+  "atualizado_em": "09/12/2026 16:49:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 38126,
-    "total_geral": 130140,
+    "total_farmacia": 38123,
+    "total_geral": 130137,
     "perto_de_terminar": 43,
     "zerados": 19
   },
@@ -4735,19 +4735,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 55,
-      "farmacia": 10,
+      "farmacia": 7,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 65,
+      "total": 62,
       "minimo": 0,
       "validade": "2028-02",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-09 16:49:37",
       "validade_mais_proxima": "2028-02",
       "vencimento_mais_proximo": "2028-02",
       "lotes_validade": [
@@ -4755,7 +4755,7 @@
           "local": "farmacia",
           "validade": "2028-02",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 7
         },
         {
           "local": "almoxarifado",
@@ -4769,9 +4769,9 @@
       "previsao_20_dias": 6,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.25,
-      "total_saida_historica": 30,
-      "cobertura_dias": 257.8,
+      "media_diaria_saida": 0.28,
+      "total_saida_historica": 33,
+      "cobertura_dias": 223.6,
       "alerta_estoque": false
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7916,
+      "item_id": 4,
+      "produto_nome": "Decanoato de haloperidol",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Leiliana",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-09 16:49:37",
+      "item": "Decanoato de haloperidol",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7915,
       "item_id": 8,
       "produto_nome": "Haloperidol 5mg/ml",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 09:55:51",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7414,
-      "item_id": 276,
-      "produto_nome": "Esparadrapo 10x4,5",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 09:55:38",
-      "item": "Esparadrapo 10x4,5",
       "usuario": "Assucena"
     }
   ]
