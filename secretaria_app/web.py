@@ -2,6 +2,7 @@
 import io
 import json
 import os
+from pathlib import Path
 from http import HTTPStatus
 from email.message import Message
 from urllib.parse import urlsplit
@@ -39,6 +40,18 @@ class RequestHandler(core.Handler):
 
     def end_headers(self):
         pass
+
+    def send_path(self,status,path,kind='application/octet-stream',headers=None):
+        self.stream_path=Path(path)
+        self.send_response(status)
+        self.send_header('Content-Type',kind)
+        self.send_header('Content-Length',str(self.stream_path.stat().st_size))
+        self.send_header('Cache-Control','no-store')
+        self.send_header('X-Content-Type-Options','nosniff')
+        self.send_header('X-Frame-Options','DENY')
+        self.send_header('Referrer-Policy','no-referrer')
+        for key,value in (headers or {}).items(): self.send_header(key,value)
+        self.end_headers()
 
 
 class SecretariaMiddleware:
@@ -96,7 +109,16 @@ class SecretariaMiddleware:
             else:
                 handler.handle_request(method=='POST')
         start_response(f'{handler.status} {HTTPStatus(handler.status).phrase}',handler.response_headers)
-        return [] if method=='HEAD' else [handler.wfile.getvalue()]
+        if method=='HEAD': return []
+        if getattr(handler,'stream_path',None):
+            def stream_file():
+                with handler.stream_path.open('rb') as source:
+                    while True:
+                        chunk=source.read(1024*1024)
+                        if not chunk: break
+                        yield chunk
+            return stream_file()
+        return [handler.wfile.getvalue()]
 
     @staticmethod
     def import_presentation(handler):

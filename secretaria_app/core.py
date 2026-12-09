@@ -3,7 +3,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs, unquote
 from http.cookies import SimpleCookie
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from collections import defaultdict
 from contextlib import contextmanager, closing
@@ -18,6 +18,9 @@ LABELS = dict(zip(FIELDS, ['Nome','CPF','Data de nascimento','Idade','RG','Cart�
 SESSIONS = {}
 FAILURES = defaultdict(list)
 LOCK = threading.RLock()
+BACKUP_JOBS = {}
+BACKUP_JOBS_LOCK = threading.Lock()
+BACKUP_SCHEDULER_STARTED = False
 
 def norm(value):
     return ''.join(c for c in unicodedata.normalize('NFKD',str(value).casefold()) if not unicodedata.combining(c)).strip()
@@ -78,13 +81,77 @@ def initialize():
             db.execute('INSERT INTO users(name,username,password,role) VALUES(?,?,?,?)',('Administrador','Admin',stored,'ADM'))
         for name in ['Farmácia Cuidar Mais','Farmácia Mais Saúde','Laboratório','CLIMEV']:
             db.execute('INSERT OR IGNORE INTO suppliers(name,search) VALUES(?,?)',(name,norm(name)))
-    backup_database()
+    start_daily_backups()
 
-def backup_database():
-    target=DATA/'backups'/('banco-'+date.today().isoformat()+'.sqlite')
-    if not target.exists():
-        with LOCK, connect() as src, closing(sqlite3.connect(target)) as dst:
-            src.backup(dst)
+def _local_now():
+    return datetime.now(timezone(timedelta(hours=-3)))
+
+def _prune_full_backups():
+    folder=DATA/'backups'
+    archives=sorted([*folder.glob('backup-diario-*.zip'),*folder.glob('backup-completo-*.zip')],key=lambda p:p.stat().st_mtime,reverse=True)
+    for old in archives[2:]:
+        old.unlink(missing_ok=True)
+
+def _make_full_backup(name):
+    folder=DATA/'backups'; folder.mkdir(parents=True,exist_ok=True)
+    target=folder/name; temp=folder/('.'+name+'.'+secrets.token_hex(4)+'.tmp')
+    snapshot=folder/('snapshot-'+secrets.token_hex(6)+'.sqlite')
+    with LOCK, connect() as src, closing(sqlite3.connect(snapshot)) as dst:
+        src.backup(dst)
+        files=[r['path'] for r in src.execute('SELECT path FROM files ORDER BY id')]
+    try:
+        with zipfile.ZipFile(temp,'w',zipfile.ZIP_DEFLATED,allowZip64=True) as archive:
+            archive.write(snapshot,'atendimento.sqlite')
+            for relative in files:
+                path=(DATA/relative).resolve()
+                if path.is_relative_to(DATA/'pacientes') and path.is_file():
+                    archive.write(path,str(path.relative_to(DATA)))
+        os.replace(temp,target)
+        _prune_full_backups()
+    finally:
+        snapshot.unlink(missing_ok=True)
+        temp.unlink(missing_ok=True)
+    return target.name
+
+def _run_backup(job,name):
+    try:
+        result=_make_full_backup(name)
+        with BACKUP_JOBS_LOCK:
+            BACKUP_JOBS[job]={'state':'done','name':result}
+    except Exception:
+        with BACKUP_JOBS_LOCK:
+            BACKUP_JOBS[job]={'state':'error','message':'Não foi possível criar o backup. Confira o espaço do disco.'}
+
+def _queue_backup(daily=False):
+    now=_local_now()
+    name=('backup-diario-'+now.strftime('%Y%m%d')+'.zip' if daily else 'backup-completo-'+now.strftime('%Y%m%d-%H%M%S')+'.zip')
+    job=('daily-'+now.strftime('%Y%m%d') if daily else secrets.token_urlsafe(12))
+    if (DATA/'backups'/name).is_file():
+        with BACKUP_JOBS_LOCK: BACKUP_JOBS[job]={'state':'done','name':name}
+        return job
+    with BACKUP_JOBS_LOCK: BACKUP_JOBS[job]={'state':'running'}
+    threading.Thread(target=_run_backup,args=(job,name),daemon=True).start()
+    return job
+
+def _daily_backup_scheduler():
+    while True:
+        now=_local_now()
+        target=now.replace(hour=3,minute=0,second=0,microsecond=0)
+        if target<=now: target+=timedelta(days=1)
+        time.sleep(max(1,(target-now).total_seconds()))
+        today=_local_now().strftime('%Y%m%d')
+        if not (DATA/'backups'/f'backup-diario-{today}.zip').is_file():
+            _queue_backup(daily=True)
+
+def start_daily_backups():
+    global BACKUP_SCHEDULER_STARTED
+    with BACKUP_JOBS_LOCK:
+        if BACKUP_SCHEDULER_STARTED: return
+        BACKUP_SCHEDULER_STARTED=True
+    # Make sure today's full copy exists even if the service restarts after 03:00.
+    _queue_backup(daily=True)
+    threading.Thread(target=_daily_backup_scheduler,daemon=True).start()
+
 
 def audit(db,user,action,entity):
     db.execute('INSERT INTO audit(actor,action,entity,created_at) VALUES(?,?,?,?)',(user['id'],action,str(entity),datetime.now().isoformat(timespec='seconds')))
@@ -196,6 +263,31 @@ def history_data(db,q):
     files=[dict(f) for f in db.execute('SELECT id,visit_id,name,created_at FROM files WHERE patient_id=? ORDER BY id DESC',(p['id'],)) if not f['visit_id'] or f['visit_id'] in ids]
     return {'patient':patient_obj(p),'visits':visits,'files':files,'period':{'from':start,'to':end}}
 
+def history_summary(db,q):
+    p=db.execute('SELECT * FROM patients WHERE id=?',(q.get('patient'),)).fetchone()
+    if not p: raise Problem('Paciente não encontrado.',404)
+    start,end=period_bounds(q)
+    clauses=['v.patient_id=?'];args=[p['id']]
+    if start: clauses.append('v.date>=?');args.append(start)
+    if end: clauses.append('v.date<=?');args.append(end)
+    where=' AND '.join(clauses)
+    totals=db.execute('SELECT substr(v.date,1,7) month,COUNT(DISTINCT v.id) visits,COALESCE(SUM(i.cents),0) cents FROM visits v LEFT JOIN items i ON i.visit_id=v.id WHERE '+where+' GROUP BY substr(v.date,1,7) ORDER BY month DESC',args).fetchall()
+    items=db.execute('SELECT substr(v.date,1,7) month,pr.id product_id,pr.name product,pr.unit,SUM(i.quantity) quantity,SUM(i.cents) cents FROM items i JOIN visits v ON v.id=i.visit_id JOIN products pr ON pr.id=i.product_id WHERE '+where+' GROUP BY month,pr.id ORDER BY month DESC,pr.name',args).fetchall()
+    item_files=db.execute('SELECT substr(v.date,1,7) month,i.product_id,COUNT(DISTINCT f.id) attachments FROM items i JOIN visits v ON v.id=i.visit_id JOIN files f ON f.visit_id=v.id WHERE '+where+' GROUP BY month,i.product_id',args).fetchall()
+    fq=[p['id']]+([start] if start else [])+([end] if end else [])
+    file_sql='SELECT substr(v.date,1,7) month,COUNT(DISTINCT f.id) attachments FROM files f JOIN visits v ON v.id=f.visit_id WHERE v.patient_id=?'
+    if start: file_sql+=' AND v.date>=?'
+    if end: file_sql+=' AND v.date<=?'
+    file_totals=db.execute(file_sql+' GROUP BY substr(v.date,1,7)',fq).fetchall()
+    month_map={r['month']:{'month':r['month'],'visits':r['visits'],'cents':r['cents'],'attachments':0,'items':[]} for r in totals}
+    for r in file_totals:
+        if r['month'] in month_map: month_map[r['month']]['attachments']=r['attachments']
+    attachment_map={(r['month'],r['product_id']):r['attachments'] for r in item_files}
+    for r in items:
+        month_map[r['month']]['items'].append({'product_id':r['product_id'],'name':r['product'],'unit':r['unit'],'quantity':r['quantity'],'cents':r['cents'],'attachments':attachment_map.get((r['month'],r['product_id']),0)})
+    months=list(month_map.values())
+    return {'patient':patient_obj(p),'months':months,'visits':sum(m['visits'] for m in months),'cents':sum(m['cents'] for m in months),'period':{'from':start,'to':end}}
+
 def daily_report(db,q):
     raw=q.get('day','')
     start,end=period_bounds({'from':raw,'to':raw})
@@ -244,13 +336,27 @@ def printable(db,pid,visit=None,period=None):
             body=''
             for v,it in chunk:
                 desc=f"{it['quantity']:g} {it['unit']} — {it['product']}"+(f" · {it['description']}" if it['description'] else '')
-                body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td>{money(it["cents"])}</td><td></td></tr>'
+                body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td></td><td></td></tr>'
             pages.append(f'<section class="sheet"><header><img src="/secretaria/static/logo.png"><h1>FORMULÁRIO DE ATENDIMENTO</h1></header>{head}<table class="month"><tr><th>MÊS</th><td>{months[int(key[5:])-1]} / {key[:4]}</td></tr></table><table class="items"><thead><tr><th>DATA</th><th>DESCRIÇÃO/ITEM</th><th>FORNECEDOR</th><th>VALOR R$</th><th>ASSINATURA</th></tr></thead><tbody>{body}</tbody></table><footer>{esc(patient["name"])} · Atendimento Especial · {start//5+1}</footer></section>')
     return '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Formulário de atendimento</title><link rel="stylesheet" href="/secretaria/static/print.css"><div class="toolbar"><button id="print">Imprimir / salvar PDF</button><span>A4 paisagem · escala 100% · desative cabeçalhos e rodapés do navegador</span></div>'+''.join(pages)+'<script src="/secretaria/static/print.js"></script></html>'
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AtendimentoLocal/1.0'
     def log_message(self,*args): pass
+    def send_path(self,status,path,kind='application/octet-stream',headers=None):
+        path=Path(path)
+        if not path.is_file(): raise Problem('Arquivo não encontrado.',404)
+        self.send_response(status)
+        self.send_header('Content-Type',kind); self.send_header('Content-Length',str(path.stat().st_size))
+        self.send_header('Cache-Control','no-store'); self.send_header('X-Content-Type-Options','nosniff')
+        self.send_header('X-Frame-Options','DENY'); self.send_header('Referrer-Policy','no-referrer')
+        for k,v in (headers or {}).items(): self.send_header(k,v)
+        self.end_headers()
+        with path.open('rb') as source:
+            while True:
+                chunk=source.read(1024*1024)
+                if not chunk: break
+                self.wfile.write(chunk)
     def send(self,status,data,kind='application/json; charset=utf-8',headers=None):
         if status<400 and self.command=='POST' and getattr(self,'active_db',None):
             self.active_db.commit()
@@ -365,6 +471,8 @@ class Handler(BaseHTTPRequestHandler):
                     db.executemany('INSERT INTO items(visit_id,product_id,supplier_id,quantity,cents,description) VALUES(?,?,?,?,?,?)',[(vid,*it) for it in checked])
                     audit(db,user,'registrar atendimento',vid)
                     return self.send(200,{'id':vid,'patient_id':pid})
+                if path=='/api/history-summary' and not post:
+                    return self.send(200,history_summary(db,q))
                 if path=='/api/history' and not post:
                     return self.send(200,history_data(db,q))
                 if path=='/api/upload' and post:
@@ -396,7 +504,7 @@ class Handler(BaseHTTPRequestHandler):
                     if not row: raise Problem('Arquivo não encontrado.',404)
                     target=(DATA/row['path']).resolve()
                     if not target.is_relative_to(DATA/'pacientes') or not target.is_file(): raise Problem('Arquivo não encontrado na pasta local.',404)
-                    return self.send(200,target.read_bytes(),row['mime'],{'Content-Disposition':'inline'})
+                    return self.send_path(200,target,row['mime'],{'Content-Disposition':'inline'})
                 if path=='/print' and not post: return self.send(200,printable(db,q.get('patient'),q.get('visit'),q),'text/html; charset=utf-8')
                 if path=='/report-print' and not post:
                     from .report_layout import render
@@ -435,23 +543,17 @@ class Handler(BaseHTTPRequestHandler):
                         if s['uid']==uid and token!=self.token: SESSIONS.pop(token,None)
                     return self.send(200,{'ok':True})
                 if path=='/api/backup' and post:
-                    self.admin(user); name='backup-completo-'+datetime.now().strftime('%Y%m%d-%H%M%S')+'.zip'; target=DATA/'backups'/name
-                    mem=sqlite3.connect(':memory:'); db.backup(mem)
-                    tmp=DATA/'backups'/('snapshot-'+secrets.token_hex(5)+'.sqlite')
-                    with closing(sqlite3.connect(tmp)) as dest: mem.backup(dest)
-                    mem.close()
-                    try:
-                        with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED) as z:
-                            z.write(tmp,'atendimento.sqlite')
-                            for f in (DATA/'pacientes').rglob('*'):
-                                if f.is_file(): z.write(f,str(f.relative_to(DATA)))
-                    finally: tmp.unlink(missing_ok=True)
-                    audit(db,user,'backup completo',name)
-                    return self.send(200,{'name':name,'path':str(target)})
+                    self.admin(user); job=_queue_backup(); audit(db,user,'solicitar backup completo',job)
+                    return self.send(202,{'job':job})
+                if path=='/api/backup-status' and not post:
+                    self.admin(user); job=q.get('job','')
+                    with BACKUP_JOBS_LOCK: status=BACKUP_JOBS.get(job)
+                    if not status: raise Problem('Solicitação de backup não encontrada.',404)
+                    return self.send(200,status)
                 if path.startswith('/backup/') and not post:
                     self.admin(user); name=path.split('/')[-1]; target=DATA/'backups'/name
-                    if not re.fullmatch(r'backup-completo-\d{8}-\d{6}\.zip',name) or not target.is_file(): raise Problem('Backup não encontrado.',404)
-                    return self.send(200,target.read_bytes(),'application/zip',{'Content-Disposition':f'attachment; filename="{name}"'})
+                    if not re.fullmatch(r'backup-(?:completo-\d{8}-\d{6}|diario-\d{8})\.zip',name) or not target.is_file(): raise Problem('Backup não encontrado.',404)
+                    return self.send_path(200,target,'application/zip',{'Content-Disposition':f'attachment; filename="{name}"'})
                 raise Problem('Página não encontrada.',404)
         except Problem as e: self.send(e.status,{'error':e.message,**e.extra})
         except sqlite3.IntegrityError: self.send(409,{'error':'CPF ou nome de usuário já cadastrado. Pesquise e selecione o registro existente.'})
