@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "09/12/2026 16:45:48",
+  "atualizado_em": "09/12/2026 16:46:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 38462,
-    "total_geral": 130476,
+    "total_farmacia": 38442,
+    "total_geral": 130456,
     "perto_de_terminar": 43,
     "zerados": 19
   },
@@ -3654,19 +3654,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 40,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 40,
+      "total": 20,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-09 16:46:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3674,17 +3674,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 40
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 246,
-      "previsao_20_dias": 246,
+      "minimo_alerta": 249,
+      "previsao_20_dias": 249,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 12.26,
-      "total_saida_historica": 1459,
-      "cobertura_dias": 3.3,
+      "media_diaria_saida": 12.43,
+      "total_saida_historica": 1479,
+      "cobertura_dias": 1.6,
       "alerta_estoque": true
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7898,
+      "item_id": 61,
+      "produto_nome": "Cetoprofeno IM 50mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-09 16:46:00",
+      "item": "Cetoprofeno IM 50mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7897,
       "item_id": 55,
       "produto_nome": "Benzilpenicilina 1.200",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 09:51:50",
       "item": "Cetoprofeno EV 100mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7396,
-      "item_id": 393,
-      "produto_nome": "NYLON N°3",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 09:49:38",
-      "item": "NYLON N°3",
       "usuario": "Assucena"
     }
   ]
