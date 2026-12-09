@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "09/12/2026 11:51:31",
+  "atualizado_em": "09/12/2026 11:51:54",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 38499,
-    "total_geral": 130513,
+    "total_farmacia": 38479,
+    "total_geral": 130493,
     "perto_de_terminar": 43,
     "zerados": 19
   },
@@ -12136,19 +12136,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 300,
+      "farmacia": 280,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 300,
+      "total": 280,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 11:51:29",
+      "atualizado_em": "2026-12-09 11:51:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12156,17 +12156,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 300
+          "quantidade": 280
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 96,
-      "previsao_20_dias": 96,
+      "minimo_alerta": 99,
+      "previsao_20_dias": 99,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 4.76,
-      "total_saida_historica": 562,
-      "cobertura_dias": 63.0,
+      "media_diaria_saida": 4.93,
+      "total_saida_historica": 582,
+      "cobertura_dias": 56.8,
       "alerta_estoque": false
     },
     {
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7895,
+      "item_id": 228,
+      "produto_nome": "Omeprazol sódico 40mg AMP",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-09 11:51:52",
+      "item": "Omeprazol sódico 40mg AMP",
+      "usuario": "Assucena"
+    },
     {
       "id": 7892,
       "item_id": 185,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 09:47:26",
       "item": "Escopolamina + Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7392,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 09:47:17",
-      "item": "Dipirona",
       "usuario": "Assucena"
     }
   ]
