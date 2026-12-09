@@ -12,6 +12,8 @@ services:
         generateValue: true
       - key: IFA_DATA_DIR
         value: /var/data
+      - key: SECRETARIA_DATA_DIR
+        value: /var/data/secretaria
     disk:
       name: ifa-valente-data
       mountPath: /var/data
