@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:43:43",
+  "atualizado_em": "10/12/2026 10:43:58",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90941,
-    "total_farmacia": 38140,
+    "total_almoxarifado": 90861,
+    "total_farmacia": 38220,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -12644,8 +12644,8 @@
       "nome": "Polifix",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 2970,
-      "farmacia": 38,
+      "almoxarifado": 2890,
+      "farmacia": 118,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -12657,7 +12657,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:39:52",
+      "atualizado_em": "2026-12-10 10:43:56",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12665,13 +12665,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2970
+          "quantidade": 2890
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 38
+          "quantidade": 118
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7976,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 80,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:43:56",
+      "item": "Polifix",
+      "usuario": "Assucena"
+    },
     {
       "id": 7975,
       "item_id": 201,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:36:02",
       "item": "AGULHA  40X1,2",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7476,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:35:54",
-      "item": "Seringa 5ml",
       "usuario": "Assucena"
     }
   ]
