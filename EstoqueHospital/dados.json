@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 16:03:48",
+  "atualizado_em": "10/12/2026 16:03:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90742,
-    "total_farmacia": 37993,
-    "total_geral": 128735,
+    "total_farmacia": 37992,
+    "total_geral": 128734,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -16682,19 +16682,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 6,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 76,
+      "total": 75,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:36:30",
+      "atualizado_em": "2026-12-10 16:03:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16708,7 +16708,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
@@ -16717,8 +16717,8 @@
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
       "media_diaria_saida": 9.12,
-      "total_saida_historica": 1094,
-      "cobertura_dias": 8.3,
+      "total_saida_historica": 1095,
+      "cobertura_dias": 8.2,
       "alerta_estoque": true
     },
     {
@@ -17660,6 +17660,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8000,
+      "item_id": 195,
+      "produto_nome": "Tira Reagente G-Tech",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-10",
+      "obs": "",
+      "criado_em": "2026-12-10 16:03:57",
+      "item": "Tira Reagente G-Tech",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7999,
       "item_id": 203,
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 16:14:46",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7500,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-02 16:14:37",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
