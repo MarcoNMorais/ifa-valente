@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:38:27",
+  "atualizado_em": "10/12/2026 10:38:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 37510,
-    "total_geral": 129524,
+    "total_farmacia": 37485,
+    "total_geral": 129499,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -5926,19 +5926,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 275,
-      "farmacia": 50,
+      "farmacia": 25,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 325,
+      "total": 300,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:48:31",
+      "atualizado_em": "2026-12-10 10:38:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5952,17 +5952,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 75
+          "quantidade": 50
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1038,
-      "previsao_20_dias": 1038,
+      "minimo_alerta": 1042,
+      "previsao_20_dias": 1042,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 51.88,
-      "total_saida_historica": 6225,
-      "cobertura_dias": 6.3,
+      "media_diaria_saida": 52.08,
+      "total_saida_historica": 6250,
+      "cobertura_dias": 5.8,
       "alerta_estoque": true
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7939,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:38:30",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7938,
       "item_id": 151,
       "produto_nome": "Atadura crepon nº 15",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 16:17:03",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7439,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 35,
-      "responsavel": "Leiliana",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 16:16:50",
-      "item": "Seringa 20ml",
       "usuario": "Leiliana"
     }
   ]
