@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:43:33",
+  "atualizado_em": "10/12/2026 10:43:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90989,
-    "total_farmacia": 38092,
+    "total_almoxarifado": 90941,
+    "total_farmacia": 38140,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -16110,8 +16110,8 @@
       "nome": "Soro Ringer Lactato 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 124,
-      "farmacia": 5,
+      "almoxarifado": 76,
+      "farmacia": 53,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16123,7 +16123,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:37:44",
+      "atualizado_em": "2026-12-10 10:43:41",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16131,13 +16131,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 124
+          "quantidade": 76
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 5
+          "quantidade": 53
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7975,
+      "item_id": 201,
+      "produto_nome": "Soro Ringer Lactato 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:43:41",
+      "item": "Soro Ringer Lactato 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7974,
       "item_id": 202,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:35:54",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7475,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:34:46",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
