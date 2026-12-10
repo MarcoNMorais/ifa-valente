@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 11:26:19",
+  "atualizado_em": "10/12/2026 11:26:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90806,
-    "total_farmacia": 38230,
+    "total_almoxarifado": 90786,
+    "total_farmacia": 38250,
     "total_geral": 129036,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -5628,8 +5628,8 @@
       "nome": "Eletrodo ECG descartável",
       "tipo": "Material",
       "unidade": "Pacote",
-      "almoxarifado": 1720,
-      "farmacia": 1,
+      "almoxarifado": 1700,
+      "farmacia": 21,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5641,7 +5641,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 11:26:27",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5649,13 +5649,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1720
+          "quantidade": 1700
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1
+          "quantidade": 21
         }
       ],
       "minimo_manual": 0,
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7980,
+      "item_id": 163,
+      "produto_nome": "Eletrodo ECG descartável",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 11:26:27",
+      "item": "Eletrodo ECG descartável",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7979,
       "item_id": 4,
       "produto_nome": "Decanoato de haloperidol",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:36:36",
       "item": "Gelco nº 24",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7480,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:36:29",
-      "item": "Gelco nº 22",
       "usuario": "Assucena"
     }
   ]
