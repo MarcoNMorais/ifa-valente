@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 11:25:10",
+  "atualizado_em": "10/12/2026 11:25:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90806,
-    "total_farmacia": 38265,
-    "total_geral": 129071,
+    "total_farmacia": 38230,
+    "total_geral": 129036,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -4735,43 +4735,37 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 62,
+      "farmacia": 27,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 62,
+      "total": 27,
       "minimo": 0,
-      "validade": "2028-02",
+      "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 11:25:08",
-      "validade_mais_proxima": "2028-02",
-      "vencimento_mais_proximo": "2028-02",
+      "atualizado_em": "2026-12-10 11:25:28",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
       "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "2028-02",
-          "lote": "",
-          "quantidade": 7
-        },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 55
+          "quantidade": 27
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 6,
-      "previsao_20_dias": 6,
+      "minimo_alerta": 12,
+      "previsao_20_dias": 12,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 0.28,
-      "total_saida_historica": 33,
-      "cobertura_dias": 225.5,
+      "media_diaria_saida": 0.57,
+      "total_saida_historica": 68,
+      "cobertura_dias": 47.6,
       "alerta_estoque": false
     },
     {
@@ -17667,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7979,
+      "item_id": 4,
+      "produto_nome": "Decanoato de haloperidol",
+      "tipo": "Farmácia para CAPS - MITZE",
+      "origem": "Farmácia",
+      "destino": "CAPS - MITZE",
+      "quantidade": 35,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 11:25:28",
+      "item": "Decanoato de haloperidol",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7978,
       "item_id": 4,
       "produto_nome": "Decanoato de haloperidol",
@@ -25149,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:36:29",
       "item": "Gelco nº 22",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7479,
-      "item_id": 194,
-      "produto_nome": "Lanceta de segurança",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:36:17",
-      "item": "Lanceta de segurança",
       "usuario": "Assucena"
     }
   ]
