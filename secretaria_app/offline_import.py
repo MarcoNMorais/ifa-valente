@@ -33,7 +33,7 @@ def handle_import(db,user,body):
             target_path(entry['path'],job)
             if entry['path'] in unique:raise core.Problem('Arquivo repetido no manifesto.')
             unique.add(entry['path'])
-            if type(entry['size']) is not int or not 0<entry['size']<=25*1024*1024 or not re.fullmatch('[a-f0-9]{64}',entry['sha256']):raise core.Problem('Metadados inválidos.')
+            if type(entry['size']) is not int or not 0<=entry['size']<=25*1024*1024 or not re.fullmatch('[a-f0-9]{64}',entry['sha256']):raise core.Problem('Metadados inválidos.')
         if not re.fullmatch('[a-f0-9]{64}',manifest.get('database_sha256','')) or not 0<manifest.get('database_size',0)<=100*1024*1024:raise core.Problem('Banco inválido.')
         if manifest_path.exists():
             if json.loads(manifest_path.read_text())!=manifest:raise core.Problem('Importação existente possui outro manifesto.',409)
