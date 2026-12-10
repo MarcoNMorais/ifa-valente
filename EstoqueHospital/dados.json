@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:39:03",
+  "atualizado_em": "10/12/2026 10:39:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 37464,
-    "total_geral": 129478,
+    "total_farmacia": 37453,
+    "total_geral": 129467,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -3210,19 +3210,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 30,
+      "farmacia": 29,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 30,
+      "total": 29,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 10:39:13",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3230,17 +3230,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 29
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 13,
-      "previsao_20_dias": 13,
+      "minimo_alerta": 14,
+      "previsao_20_dias": 14,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 0.65,
-      "total_saida_historica": 78,
-      "cobertura_dias": 46.2,
+      "media_diaria_saida": 0.66,
+      "total_saida_historica": 79,
+      "cobertura_dias": 44.1,
       "alerta_estoque": false
     },
     {
@@ -15881,19 +15881,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 808,
-      "farmacia": 62,
+      "farmacia": 52,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 870,
+      "total": 860,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:49:09",
+      "atualizado_em": "2026-12-10 10:39:07",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15907,17 +15907,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 100
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 537,
-      "previsao_20_dias": 537,
+      "minimo_alerta": 538,
+      "previsao_20_dias": 538,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 26.81,
-      "total_saida_historica": 3217,
-      "cobertura_dias": 32.5,
+      "media_diaria_saida": 26.89,
+      "total_saida_historica": 3227,
+      "cobertura_dias": 32.0,
       "alerta_estoque": false
     },
     {
@@ -17666,6 +17666,36 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7944,
+      "item_id": 200,
+      "produto_nome": "Caixa de perfurocortante",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:39:13",
+      "item": "Caixa de perfurocortante",
+      "usuario": "Assucena"
+    },
+    {
+      "id": 7943,
+      "item_id": 203,
+      "produto_nome": "Soro fisiológico 250ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:39:07",
+      "item": "Soro fisiológico 250ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7942,
       "item_id": 204,
@@ -25134,36 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 16:17:50",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7444,
-      "item_id": 155,
-      "produto_nome": "Bolsa coletora",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 16:17:36",
-      "item": "Bolsa coletora",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7443,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 16:17:28",
-      "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
   ]
