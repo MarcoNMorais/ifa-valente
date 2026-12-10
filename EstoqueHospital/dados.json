@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "10/12/2026 16:00:42",
+  "atualizado_em": "10/12/2026 16:00:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90766,
-    "total_farmacia": 38244,
-    "total_geral": 129010,
+    "total_farmacia": 38224,
+    "total_geral": 128990,
     "perto_de_terminar": 44,
-    "zerados": 19
+    "zerados": 20
   },
   "itens": [
     {
@@ -3654,19 +3654,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 20,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 20,
+      "total": 0,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:46:00",
+      "atualizado_em": "2026-12-10 16:00:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3674,17 +3674,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 247,
-      "previsao_20_dias": 247,
+      "minimo_alerta": 250,
+      "previsao_20_dias": 250,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 12.32,
-      "total_saida_historica": 1479,
-      "cobertura_dias": 1.6,
+      "media_diaria_saida": 12.49,
+      "total_saida_historica": 1499,
+      "cobertura_dias": 0.0,
       "alerta_estoque": true
     },
     {
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7984,
+      "item_id": 61,
+      "produto_nome": "Cetoprofeno IM 50mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-10",
+      "obs": "",
+      "criado_em": "2026-12-10 16:00:52",
+      "item": "Cetoprofeno IM 50mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7983,
       "item_id": 14,
       "produto_nome": "Adenosina 3mg/ml 2ml",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:37:09",
       "item": "Metronidazol 100ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7484,
-      "item_id": 281,
-      "produto_nome": "Luva P procedimento",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:36:59",
-      "item": "Luva P procedimento",
       "usuario": "Assucena"
     }
   ]
