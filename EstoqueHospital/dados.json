@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 11:28:04",
+  "atualizado_em": "10/12/2026 16:00:33",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90786,
-    "total_farmacia": 38230,
+    "total_almoxarifado": 90766,
+    "total_farmacia": 38250,
     "total_geral": 129016,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -432,8 +432,8 @@
       "nome": "Adenosina 3mg/ml 2ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 20,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -445,12 +445,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 16:00:31",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 20
@@ -17661,6 +17661,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7982,
+      "item_id": 14,
+      "produto_nome": "Adenosina 3mg/ml 2ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-10",
+      "obs": "",
+      "criado_em": "2026-12-10 16:00:31",
+      "item": "Adenosina 3mg/ml 2ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 7981,
       "item_id": 163,
       "produto_nome": "Eletrodo ECG descartável",
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:36:51",
       "item": "Luva M procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7482,
-      "item_id": 178,
-      "produto_nome": "Dispositivo intravenoso Gelco nº 20",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:36:43",
-      "item": "Dispositivo intravenoso Gelco nº 20",
       "usuario": "Assucena"
     }
   ]
