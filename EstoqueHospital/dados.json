@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:43:23",
+  "atualizado_em": "10/12/2026 10:43:33",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 91109,
-    "total_farmacia": 37972,
+    "total_almoxarifado": 90989,
+    "total_farmacia": 38092,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -15834,8 +15834,8 @@
       "nome": "Soro fisiológico 100ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 1040,
-      "farmacia": 180,
+      "almoxarifado": 920,
+      "farmacia": 300,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -15847,7 +15847,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:47:42",
+      "atualizado_em": "2026-12-10 10:43:31",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15855,13 +15855,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1160
+          "quantidade": 1040
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 240
+          "quantidade": 360
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7974,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 120,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:43:31",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7973,
       "item_id": 104,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:34:46",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7474,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:34:38",
-      "item": "Dipirona",
       "usuario": "Assucena"
     }
   ]
