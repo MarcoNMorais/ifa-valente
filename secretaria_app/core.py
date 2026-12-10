@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
 DATA = Path(os.environ.get('SECRETARIA_DATA_DIR', Path(os.environ.get('IFA_DATA_DIR', ROOT.parent / 'data')) / 'secretaria')).resolve()
 PORT = int(os.environ.get('ATENDIMENTO_PORT', '5088'))
-FIELDS = ['name','cpf','birth','age','rg','sus','address','district','responsible','kinship','phone','diagnosis','cras','psf','acs']
-LABELS = dict(zip(FIELDS, ['Nome','CPF','Data de nascimento','Idade','RG','Cartão do SUS','Endereço','Bairro','Responsável','Parentesco','Contato','Diagnóstico','CRAS','PSF','ACS']))
+FIELDS = ['name','cpf','birth','age','rg','sus','address','district','responsible','kinship','phone','diagnosis','cras','psf','acs','special_group']
+LABELS = dict(zip(FIELDS, ['Nome','CPF','Data de nascimento','Idade','RG','Cartão do SUS','Endereço','Bairro','Responsável','Parentesco','Contato','Diagnóstico','CRAS','PSF','ACS','Grupo de acompanhamento']))
 SESSIONS = {}
 FAILURES = defaultdict(list)
 LOCK = threading.RLock()
@@ -81,6 +81,8 @@ def initialize():
             db.execute('INSERT INTO users(name,username,password,role) VALUES(?,?,?,?)',('Administrador','Admin',stored,'ADM'))
         for name in ['Farmácia Cuidar Mais','Farmácia Mais Saúde','Laboratório','CLIMEV']:
             db.execute('INSERT OR IGNORE INTO suppliers(name,search) VALUES(?,?)',(name,norm(name)))
+    from .pending_files import SCHEMA
+    with connect() as db: db.executescript(SCHEMA)
     start_daily_backups()
 
 def _local_now():
@@ -98,7 +100,7 @@ def _make_full_backup(name):
     snapshot=folder/('snapshot-'+secrets.token_hex(6)+'.sqlite')
     with LOCK, connect() as src, closing(sqlite3.connect(snapshot)) as dst:
         src.backup(dst)
-        files=[r['path'] for r in src.execute('SELECT path FROM files ORDER BY id')]
+        files=[r['path'] for r in src.execute('SELECT path FROM files UNION SELECT path FROM pending_files')]
     try:
         with zipfile.ZipFile(temp,'w',zipfile.ZIP_DEFLATED,allowZip64=True) as archive:
             archive.write(snapshot,'atendimento.sqlite')
@@ -172,26 +174,37 @@ def valid_date(value,birth=False):
     elif not 2000<=d.year<=date.today().year+10: raise Problem('Informe uma data de atendimento entre 2000 e os próximos 10 anos.')
     return d.isoformat()
 
-def patient_values(payload):
+def patient_values(payload, original=None):
     if not isinstance(payload,dict): raise Problem('Cadastro de paciente inválido.')
     values={f:textval(payload.get(f,''),1000 if f=='diagnosis' else 250) for f in FIELDS}
+    original=original or {}
+    source=original.get('_word_original_fields',{})
+    def unchanged(field):
+        return field in source and values[field]==original.get(field)==source[field]
     if not values['name']: raise Problem('Informe o nome do paciente.')
+    if values['special_group'] not in ('','Acamados','Ministério Público','Acamados e Ministério Público'):
+        raise Problem('Escolha um grupo de acompanhamento válido.')
     cpf=re.sub(r'\D','',values['cpf'])
-    if cpf:
+    if cpf and not unchanged('cpf'):
         if len(cpf)!=11 or len(set(cpf))==1: raise Problem('CPF inválido. Corrija ou deixe em branco.')
         for n in (9,10):
             dig=(sum(int(cpf[i])*(n+1-i) for i in range(n))*10)%11%10
             if dig!=int(cpf[n]): raise Problem('CPF inválido. Corrija ou deixe em branco.')
-    values['cpf']=cpf
-    if values['birth']:
+    if not unchanged('cpf'): values['cpf']=cpf
+    if values['birth'] and not unchanged('birth'):
         valid_date(values['birth'],True)
         b=datetime.strptime(values['birth'],'%d/%m/%Y').date(); now=date.today()
-        values['age']=str(now.year-b.year-((now.month,now.day)<(b.month,b.day)))
-    if values['age'] and (not values['age'].isdigit() or not 0<=int(values['age'])<=130): raise Problem('Idade inválida.')
+        if not unchanged('age'): values['age']=str(now.year-b.year-((now.month,now.day)<(b.month,b.day)))
+    if values['age'] and not unchanged('age') and (not values['age'].isdigit() or not 0<=int(values['age'])<=130): raise Problem('Idade inválida.')
+    for key in ('_word_original_fields','_word_source'):
+        if key in original: values[key]=original[key]
     return values
 
 def save_patient(db,payload,user,confirmed=False):
-    values=patient_values(payload); pid=payload.get('id')
+    if not isinstance(payload,dict): raise Problem('Cadastro de paciente inválido.')
+    pid=payload.get('id')
+    old=db.execute('SELECT * FROM patients WHERE id=?',(pid,)).fetchone() if pid else None
+    values=patient_values(payload,json.loads(old['details']) if old else None)
     if pid:
         old=db.execute('SELECT * FROM patients WHERE id=?',(pid,)).fetchone()
         if not old: raise Problem('Paciente não encontrado.',404)
@@ -199,7 +212,9 @@ def save_patient(db,payload,user,confirmed=False):
         before=json.loads(old['details']); changes=[{'field':LABELS[f],'before':before.get(f,''),'after':values[f]} for f in FIELDS if before.get(f,'')!=values[f]]
         if changes and not confirmed: raise Problem('Confirme as alterações dos dados pessoais.',409,changes=changes)
         if changes:
-            db.execute('UPDATE patients SET name=?,search=?,cpf=?,details=?,version=version+1 WHERE id=?',(values['name'],norm(values['name']),values['cpf'] or None,json.dumps(values,ensure_ascii=False),pid))
+            cpf_index=old['cpf'] if values['cpf']==before.get('cpf') else re.sub(r'\D','',values['cpf']) or None
+            search=norm(values['name']+' '+values['cpf']+' '+re.sub(r'\D','',values['cpf']))
+            db.execute('UPDATE patients SET name=?,search=?,cpf=?,details=?,version=version+1 WHERE id=?',(values['name'],search,cpf_index,json.dumps(values,ensure_ascii=False),pid))
             audit(db,user,'alterar paciente',json.dumps({'id':pid,'changes':changes},ensure_ascii=False))
     else:
         pid=db.execute('INSERT INTO patients(name,search,cpf,details) VALUES(?,?,?,?)',(values['name'],norm(values['name']),values['cpf'] or None,json.dumps(values,ensure_ascii=False))).lastrowid
@@ -219,20 +234,24 @@ def report(db,q):
     clauses=['v.date>=?','v.date<?']; args=[shift_month(month,-11)+'-01',shift_month(month,1)+'-01']
     for key,column in [('product','i.product_id'),('supplier','i.supplier_id')]:
         if q.get(key): clauses.append(column+'=?'); args.append(q[key])
-    rows=db.execute('''SELECT v.id visit_id,v.date,v.patient_id,p.name patient,pr.id product_id,pr.name product,pr.unit,s.name supplier,i.quantity,i.cents FROM items i JOIN visits v ON v.id=i.visit_id JOIN patients p ON p.id=v.patient_id JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE '''+' AND '.join(clauses)+' ORDER BY v.date DESC,v.id DESC',args).fetchall()
+    rows=db.execute('''SELECT v.id visit_id,v.date,v.patient_id,p.name patient,pr.id product_id,pr.name product,pr.unit,s.name supplier,i.quantity,i.cents,i.description FROM items i JOIN visits v ON v.id=i.visit_id JOIN patients p ON p.id=v.patient_id JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE '''+' AND '.join(clauses)+' ORDER BY v.date DESC,v.id DESC',args).fetchall()
+    include_empty=not q.get('product') and not q.get('supplier')
+    visit_rows=db.execute('SELECT v.id,v.date,v.patient_id FROM visits v WHERE v.date>=? AND v.date<? ORDER BY v.date DESC',(args[0],args[1])).fetchall() if include_empty else []
     months=[]
     for delta in range(-11,1):
         key=shift_month(month,delta); subset=[r for r in rows if r['date'][:7]==key]
-        months.append({'month':key,'cents':sum(r['cents'] for r in subset),'quantity':sum(r['quantity'] for r in subset),'people':len({r['patient_id'] for r in subset})})
+        month_visits=[v for v in visit_rows if v['date'][:7]==key]
+        item_visit_ids={r['visit_id'] for r in subset}
+        months.append({'month':key,'cents':sum(r['cents'] for r in subset),'quantity':sum(r['quantity'] for r in subset),'people':len({v['patient_id'] for v in month_visits}) if include_empty else len({r['patient_id'] for r in subset}),'visits':len(month_visits) if include_empty else len(item_visit_ids),'pending':sum(1 for v in month_visits if v['id'] not in item_visit_ids) if include_empty else 0,'missing_values':sum('Valor em branco no Word' in r['description'] or 'Valor não interpretável no Word' in r['description'] for r in subset)})
     current=[dict(r) for r in rows if r['date'][:7]==month]
     products=[]
     for pid in dict.fromkeys(r['product_id'] for r in current):
         subset=[r for r in current if r['product_id']==pid]
         prior=[r for r in rows if r['product_id']==pid and shift_month(month,-6)<=r['date'][:7]<month]
         qty=sum(r['quantity'] for r in subset); avg=sum(r['quantity'] for r in prior)/6
-        products.append({'id':pid,'name':subset[0]['product'],'unit':subset[0]['unit'],'quantity':qty,'cents':sum(r['cents'] for r in subset),'people':len({r['patient_id'] for r in subset}),'average':avg,'growth':round((qty/avg-1)*100,1) if avg else None})
+        products.append({'id':pid,'name':subset[0]['product'],'unit':subset[0]['unit'],'quantity':qty,'cents':sum(r['cents'] for r in subset),'people':len({r['patient_id'] for r in subset}),'average':avg,'growth':round((qty/avg-1)*100,1) if avg else None,'missing_values':sum('Valor em branco no Word' in r['description'] or 'Valor não interpretável no Word' in r['description'] for r in subset)})
     total=months[-1]; previous=months[-2]['cents']
-    return {'month':month,'summary':{**total,'visits':len({r['visit_id'] for r in current}),'variation':round((total['cents']/previous-1)*100,1) if previous else None},'months':months,'products':sorted(products,key=lambda x:x['quantity'],reverse=True),'rows':current}
+    return {'month':month,'summary':{**total,'variation':round((total['cents']/previous-1)*100,1) if previous else None},'months':months,'products':sorted(products,key=lambda x:x['quantity'],reverse=True),'rows':current}
 
 def money(cents):
     return 'R$ '+f'{cents/100:,.2f}'.replace(',','X').replace('.',',').replace('X','.')
@@ -256,12 +275,14 @@ def history_data(db,q):
     if start: sql+=' AND date>=?';args.append(start)
     if end: sql+=' AND date<=?';args.append(end)
     visits=[]
-    for v in db.execute(sql+' ORDER BY date DESC,id DESC',args):
+    total=db.execute('SELECT COUNT(*) FROM ('+sql+')',args).fetchone()[0]
+    page=max(0,int(q.get('page',0))); suffix=' LIMIT 10 OFFSET '+str(page*10) if 'page' in q else ''
+    for v in db.execute(sql+' ORDER BY date DESC,id DESC'+suffix,args):
         items=[dict(it) for it in db.execute('SELECT i.*,pr.name product,pr.unit,s.name supplier FROM items i JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE visit_id=?',(v['id'],))]
         visits.append({**dict(v),'items':items,'cents':sum(it['cents'] for it in items)})
     ids={v['id'] for v in visits}
-    files=[dict(f) for f in db.execute('SELECT id,visit_id,name,created_at FROM files WHERE patient_id=? ORDER BY id DESC',(p['id'],)) if not f['visit_id'] or f['visit_id'] in ids]
-    return {'patient':patient_obj(p),'visits':visits,'files':files,'period':{'from':start,'to':end}}
+    files=[dict(f) for f in db.execute('SELECT id,visit_id,name,created_at FROM files WHERE patient_id=? ORDER BY id DESC',(p['id'],)) if (not f['visit_id'] and 'page' not in q) or f['visit_id'] in ids]
+    return {'patient':patient_obj(p),'visits':visits,'files':files,'total':total,'page':page,'period':{'from':start,'to':end}}
 
 def history_summary(db,q):
     p=db.execute('SELECT * FROM patients WHERE id=?',(q.get('patient'),)).fetchone()
@@ -286,7 +307,9 @@ def history_summary(db,q):
     for r in items:
         month_map[r['month']]['items'].append({'product_id':r['product_id'],'name':r['product'],'unit':r['unit'],'quantity':r['quantity'],'cents':r['cents'],'attachments':attachment_map.get((r['month'],r['product_id']),0)})
     months=list(month_map.values())
-    return {'patient':patient_obj(p),'months':months,'visits':sum(m['visits'] for m in months),'cents':sum(m['cents'] for m in months),'period':{'from':start,'to':end}}
+    recipes=db.execute("SELECT COUNT(*) FROM files WHERE patient_id=? AND lower(name) LIKE '%receita%'",(p['id'],)).fetchone()[0]
+    orphans=db.execute("SELECT COUNT(*) FROM files WHERE patient_id=? AND visit_id IS NULL AND lower(name) NOT LIKE '%receita%'",(p['id'],)).fetchone()[0]
+    return {'patient':patient_obj(p),'recipes':recipes,'orphans':orphans,'months':months,'visits':sum(m['visits'] for m in months),'cents':sum(m['cents'] for m in months),'period':{'from':start,'to':end}}
 
 def daily_report(db,q):
     raw=q.get('day','')
@@ -296,7 +319,7 @@ def daily_report(db,q):
     where=['v.date IN (?,?)'];args=[previous,start]
     for key,column in [('product','i.product_id'),('supplier','i.supplier_id')]:
         if q.get(key): where.append(column+'=?');args.append(q[key])
-    rows=[dict(r) for r in db.execute('SELECT v.id visit_id,v.date,v.patient_id,p.name patient,pr.id product_id,pr.name product,pr.unit,s.name supplier,i.quantity,i.cents FROM items i JOIN visits v ON v.id=i.visit_id JOIN patients p ON p.id=v.patient_id JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE '+' AND '.join(where)+' ORDER BY v.id DESC,i.id',args)]
+    rows=[dict(r) for r in db.execute('SELECT v.id visit_id,v.date,v.patient_id,p.name patient,pr.id product_id,pr.name product,pr.unit,s.name supplier,i.quantity,i.cents,i.description FROM items i JOIN visits v ON v.id=i.visit_id JOIN patients p ON p.id=v.patient_id JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE '+' AND '.join(where)+' ORDER BY v.id DESC,i.id',args)]
     current=[r for r in rows if r['date']==start];prior=sum(r['cents'] for r in rows if r['date']==previous)
     cents=sum(r['cents'] for r in current)
     groups={}
@@ -306,7 +329,10 @@ def daily_report(db,q):
     products=[]
     for group in groups.values():
         group['people']=len(group.pop('patients'));products.append(group)
-    return {'day':start,'summary':{'cents':cents,'visits':len({r['visit_id'] for r in current}),'people':len({r['patient_id'] for r in current}),'variation':round((cents/prior-1)*100,1) if prior else None},'rows':current,'products':products,'months':[]}
+    include_empty=not q.get('product') and not q.get('supplier')
+    day_visits=db.execute('SELECT v.id,v.patient_id FROM visits v WHERE v.date=?',(start,)).fetchall() if include_empty else []
+    item_visit_ids={r['visit_id'] for r in current}
+    return {'day':start,'summary':{'cents':cents,'visits':len(day_visits) if include_empty else len(item_visit_ids),'people':len({v['patient_id'] for v in day_visits}) if include_empty else len({r['patient_id'] for r in current}),'pending':sum(1 for v in day_visits if v['id'] not in item_visit_ids) if include_empty else 0,'missing_values':sum('Valor em branco no Word' in r['description'] or 'Valor não interpretável no Word' in r['description'] for r in current),'variation':round((cents/prior-1)*100,1) if prior else None},'rows':current,'products':products,'months':[]}
 
 def printable(db,pid,visit=None,period=None):
     patient=db.execute('SELECT * FROM patients WHERE id=?',(pid,)).fetchone()
@@ -326,15 +352,20 @@ def printable(db,pid,visit=None,period=None):
     for key,vs in groups.items():
         rows=[]
         for v in vs:
-            for it in db.execute('SELECT i.*,p.name product,p.unit,s.name supplier FROM items i JOIN products p ON p.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE visit_id=? ORDER BY i.id',(v['id'],)):
+            visit_items=db.execute('SELECT i.*,p.name product,p.unit,s.name supplier FROM items i JOIN products p ON p.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE visit_id=? ORDER BY i.id',(v['id'],)).fetchall()
+            if not visit_items: rows.append((v,None))
+            for it in visit_items:
                 rows.append((v,it))
         for start in range(0,len(rows),5):
             chunk=rows[start:start+5]
             p=json.loads(chunk[-1][0]['snapshot']) if visit else json.loads(patient['details'])
             def cell(label,key,span=1): return f'<td colspan="{span}"><b>{label}:</b> {esc(p.get(key))}</td>'
-            head='<table class="personal"><tr>'+cell('Nome','name',6)+cell('Idade','age')+cell('Data de nascimento','birth',3)+'</tr><tr>'+cell('CPF','cpf',3)+cell('RG','rg',3)+cell('Cartão do SUS','sus',4)+'</tr><tr>'+cell('Endereço','address',7)+cell('Bairro','district',3)+'</tr><tr>'+cell('Responsável','responsible',5)+cell('Parentesco','kinship',2)+cell('Contato','phone',3)+'</tr><tr>'+cell('Diagnóstico','diagnosis',10)+'</tr><tr>'+cell('CRAS','cras',3)+cell('PSF','psf',3)+cell('ACS','acs',4)+'</tr></table>'
+            head='<table class="personal"><tr>'+cell('Nome','name',6)+cell('Idade','age')+cell('Data de nascimento','birth',3)+'</tr><tr>'+cell('CPF','cpf',3)+cell('RG','rg',3)+cell('Cartão do SUS','sus',4)+'</tr><tr>'+cell('Endereço','address',7)+cell('Bairro','district',3)+'</tr><tr>'+cell('Responsável','responsible',5)+cell('Parentesco','kinship',2)+cell('Contato','phone',3)+'</tr><tr>'+cell('Diagnóstico','diagnosis',10)+'</tr><tr>'+cell('CRAS','cras',3)+cell('PSF','psf',3)+cell('ACS','acs',4)+'</tr><tr>'+cell('Grupo de acompanhamento','special_group',10)+'</tr></table>'
             body=''
             for v,it in chunk:
+                if it is None:
+                    body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>Formulário histórico anexado — item e valor pendentes de conferência</td><td>—</td><td>—</td><td></td></tr>'
+                    continue
                 desc=f"{it['quantity']:g} {it['unit']} — {it['product']}"+(f" · {it['description']}" if it['description'] else '')
                 body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td></td><td></td></tr>'
             pages.append(f'<section class="sheet"><header><img src="/secretaria/static/logo.png"><h1>FORMULÁRIO DE ATENDIMENTO</h1></header>{head}<table class="month"><tr><th>MÊS</th><td>{months[int(key[5:])-1]} / {key[:4]}</td></tr></table><table class="items"><thead><tr><th>DATA</th><th>DESCRIÇÃO/ITEM</th><th>FORNECEDOR</th><th>VALOR R$</th><th>ASSINATURA</th></tr></thead><tbody>{body}</tbody></table><footer>{esc(patient["name"])} · Atendimento Especial · {start//5+1}</footer></section>')
@@ -420,6 +451,16 @@ class Handler(BaseHTTPRequestHandler):
                 user=self.identity(db)
                 if post and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),self.csrf): raise Problem('Sessão expirada. Recarregue a página.',403)
                 if path=='/api/me' and not post: return self.send(200,{'user':user,'csrf':self.csrf})
+                from .pending_files import handle as pending_handle
+                if pending_handle(self,db,user,path,q,body,post,DATA,Problem,audit): return
+                if path=='/api/offline-import' and post:
+                    self.admin(user)
+                    from .offline_import import handle_import
+                    return self.send(200,handle_import(db,user,body))
+                if path=='/api/patient-documents' and not post:
+                    pid=q.get('patient'); recipe=q.get('kind')=='recipe'
+                    condition="lower(name) LIKE '%receita%'" if recipe else "visit_id IS NULL AND lower(name) NOT LIKE '%receita%'"
+                    return self.send(200,[dict(r) for r in db.execute('SELECT id,name,visit_id,created_at FROM files WHERE patient_id=? AND '+condition+' ORDER BY id DESC',(pid,))])
                 if path=='/api/logout' and post:
                     SESSIONS.pop(self.token,None); return self.send(200,{'ok':True},headers={'Set-Cookie':'secretaria_atendimento=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'})
                 if path=='/api/search' and not post:
@@ -568,3 +609,4 @@ if __name__=='__main__':
     initialize()
     print(f'Atendimento Especial: http://127.0.0.1:{PORT}',flush=True)
     ThreadingHTTPServer(('127.0.0.1',PORT),Handler).serve_forever()
+

@@ -31,11 +31,12 @@ def render(data,q):
         subtitle=(day(from_date) if from_date else 'Início do histórico')+' a '+(day(to_date) if to_date else 'data mais recente') if from_date or to_date else 'Todo o histórico'
         groups={}
         for v in data['visits']:
-            key=v['date'][:7];g=groups.setdefault(key,{'visits':0,'cents':0,'items':{}});g['visits']+=1;g['cents']+=v['cents']
+            key=v['date'][:7];g=groups.setdefault(key,{'visits':0,'pending':0,'cents':0,'items':{}});g['visits']+=1;g['cents']+=v['cents']
+            if not v['items']: g['pending']+=1
             for it in v['items']:
                 k=(it['product'],it['unit']);g['items'][k]=g['items'].get(k,0)+it['quantity']
                 rows.append({'date':v['date'],'patient':patient['name'],'product':it['product'],'unit':it['unit'],'quantity':it['quantity'],'supplier':it['supplier'],'cents':it['cents']})
-        summary_rows=[[month(m),' · '.join(f'{n}: {number(qty)} {unit}' for (n,unit),qty in g['items'].items()),g['visits'],money(g['cents'])] for m,g in groups.items()]
+        summary_rows=[[month(m),' · '.join(f'{n}: {number(qty)} {unit}' for (n,unit),qty in g['items'].items()) or (f'{g["pending"]} formulário(s) com itens pendentes' if g['pending'] else '—'),g['visits'],money(g['cents'])] for m,g in groups.items()]
         intro='<div class="patient"><h2>'+esc(patient['name'])+'</h2>'+('<p>CPF: '+esc(patient['cpf'])+'</p>' if patient.get('cpf') else '')+'</div>'
         intro+=metrics([('Total no período',money(sum(v['cents'] for v in data['visits'])),'Itens cedidos'),('Atendimentos',len(data['visits']),'No período selecionado'),('Meses com registros',len(groups),'Histórico consolidado')])
         batches=chunks(summary_rows,4) or [[]]
@@ -50,6 +51,8 @@ def render(data,q):
         comparison='dia anterior' if daily else 'mês anterior'
         change='Sem base no '+comparison if s['variation'] is None else f'{s["variation"]:+.1f}% em relação ao {comparison}'.replace('.',',')
         intro=metrics([('Valor no dia' if daily else 'Valor no mês',money(s['cents']),change),('Pessoas diferentes',s['people'],'No período selecionado'),('Atendimentos',s['visits'],'No período selecionado')])
+        if s.get('missing_values'): intro+=f'<p class="note">{s["missing_values"]} item(ns) da fonte Word estão sem valor ou com valor ilegível e aparecem como R$ 0,00. O total não inclui valores que não constam claramente no documento.</p>'
+        if s.get('pending'): intro+='<p class="note">'+str(s['pending'])+' formulário(s) histórico(s) aguardam conferência de itens e valores. O total considera somente itens cadastrados.</p>'
         if not daily: intro+=section('Evolução nos últimos 12 meses',graph(data['months'],'quantity' if selected else 'cents')+'<p class="note">'+('Quantidade cedida do item selecionado.' if selected else 'Valor total cedido por mês.')+'</p>')
         suppliers=defaultdict(lambda:{'cents':0,'patients':set()})
         for r in rows:
@@ -75,4 +78,4 @@ def render(data,q):
         sheet_html.append(f'<article class="report-sheet"><img class="watermark" src="/secretaria/static/brasao.png" alt=""><div class="page-content"><header><img class="brand-logo" src="/secretaria/static/logo.png" alt="Prefeitura de Valente — Secretaria da Saúde"><div class="brand-label">ATENDIMENTO<br><strong>ESPECIAL</strong></div></header><div class="report-heading"><span>SECRETARIA MUNICIPAL DE SAÚDE</span><h1>{esc(title)}</h1><p>{esc(subtitle)}</p></div>{content}<footer><span>Saúde Valente · Emitido em {stamp}</span><span>Página {i+1} de {len(pages)}</span></footer></div></article>')
     inputs=''.join(f'<input type="hidden" name="{esc(k)}" value="{esc(v)}">' for k,v in q.items() if k in ('patient','from','to','day','month','product','supplier'))
     toggle=f'<form method="get" action="/secretaria/report-print">{inputs}<label><input type="checkbox" name="details" value="1" {"checked" if detailed else ""}> Incluir lançamentos detalhados</label><button type="submit" class="secondary">Atualizar prévia</button></form>'
-    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Saúde Valente</title><link rel="stylesheet" href="/secretaria/static/report-print.css"></head><body><div class="print-toolbar"><div><button id="print">Imprimir / salvar PDF</button><small>A4 retrato · desative os cabeçalhos e rodapés do navegador</small></div>'+toggle+'</div><main>'+''.join(sheet_html)+'</main><script src="/secretaria/static/print.js"></script></body></html>'
+    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Saúde Valente</title><link rel="stylesheet" href="/secretaria/static/secretaria/report-print.css"></head><body><div class="print-toolbar"><div><button id="print">Imprimir / salvar PDF</button><small>A4 retrato · desative os cabeçalhos e rodapés do navegador</small></div>'+toggle+'</div><main>'+''.join(sheet_html)+'</main><script src="/secretaria/static/print.js"></script></body></html>'
