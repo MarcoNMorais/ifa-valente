@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:41:32",
+  "atualizado_em": "10/12/2026 10:41:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 92014,
-    "total_farmacia": 37160,
+    "total_almoxarifado": 91874,
+    "total_farmacia": 37300,
     "total_geral": 129174,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -7659,8 +7659,8 @@
       "nome": "Fosfato de Clindamicina 150mg",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 140,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 140,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -7672,12 +7672,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 10:41:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 140
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7963,
+      "item_id": 64,
+      "produto_nome": "Fosfato de Clindamicina 150mg",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 140,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:41:43",
+      "item": "Fosfato de Clindamicina 150mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7962,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:33:13",
       "item": "Gelco nº 22",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7463,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:33:06",
-      "item": "Gelco nº 24",
       "usuario": "Assucena"
     }
   ]
