@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:42:47",
+  "atualizado_em": "10/12/2026 10:43:01",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 91874,
-    "total_farmacia": 37207,
+    "total_almoxarifado": 91859,
+    "total_farmacia": 37222,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -10753,8 +10753,8 @@
       "nome": "MASCARA DESCARTAVEL",
       "tipo": "Material",
       "unidade": "Caixa",
-      "almoxarifado": 36,
-      "farmacia": 4,
+      "almoxarifado": 21,
+      "farmacia": 19,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10766,7 +10766,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:41:13",
+      "atualizado_em": "2026-12-10 10:42:59",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10774,13 +10774,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 36
+          "quantidade": 21
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 5
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7971,
+      "item_id": 398,
+      "produto_nome": "MASCARA DESCARTAVEL",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:42:59",
+      "item": "MASCARA DESCARTAVEL",
+      "usuario": "Assucena"
+    },
     {
       "id": 7970,
       "item_id": 138,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:34:21",
       "item": "Coletor de urina 100ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7471,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:34:15",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Assucena"
     }
   ]
