@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:36:11",
+  "atualizado_em": "10/12/2026 10:36:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 37888,
-    "total_geral": 129902,
+    "total_farmacia": 37868,
+    "total_geral": 129882,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -6104,19 +6104,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 50,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 50,
+      "total": 30,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 10:36:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6124,17 +6124,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 194,
-      "previsao_20_dias": 194,
+      "minimo_alerta": 197,
+      "previsao_20_dias": 197,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 9.68,
-      "total_saida_historica": 1161,
-      "cobertura_dias": 5.2,
+      "media_diaria_saida": 9.84,
+      "total_saida_historica": 1181,
+      "cobertura_dias": 3.0,
       "alerta_estoque": true
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7923,
+      "item_id": 76,
+      "produto_nome": "Escopolamina + Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:36:15",
+      "item": "Escopolamina + Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7922,
       "item_id": 409,
       "produto_nome": "acido tranexamico inj",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 10:04:45",
       "item": "lidocaina c/ vaso",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7421,
-      "item_id": 256,
-      "produto_nome": "Simeticona gotas",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 10:04:30",
-      "item": "Simeticona gotas",
       "usuario": "Assucena"
     }
   ]
