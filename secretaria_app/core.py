@@ -8,6 +8,7 @@ from decimal import Decimal, InvalidOperation
 from collections import defaultdict
 from contextlib import contextmanager, closing
 import base64, csv, hashlib, hmac, html, io, json, mimetypes, os, re, secrets, sqlite3, sys, threading, time, unicodedata, zipfile
+import shutil
 
 ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
@@ -20,6 +21,7 @@ FAILURES = defaultdict(list)
 LOCK = threading.RLock()
 BACKUP_JOBS = {}
 BACKUP_JOBS_LOCK = threading.Lock()
+BACKUP_BUILD_LOCK = threading.Lock()
 BACKUP_SCHEDULER_STARTED = False
 
 def norm(value):
@@ -95,6 +97,10 @@ def _prune_full_backups():
         old.unlink(missing_ok=True)
 
 def _make_full_backup(name):
+    with BACKUP_BUILD_LOCK:
+        return _make_full_backup_unlocked(name)
+
+def _make_full_backup_unlocked(name):
     folder=DATA/'backups'; folder.mkdir(parents=True,exist_ok=True)
     target=folder/name; temp=folder/('.'+name+'.'+secrets.token_hex(4)+'.tmp')
     snapshot=folder/('snapshot-'+secrets.token_hex(6)+'.sqlite')
@@ -102,6 +108,13 @@ def _make_full_backup(name):
         src.backup(dst)
         files=[r['path'] for r in src.execute('SELECT path FROM files UNION SELECT path FROM pending_files')]
     try:
+        needed=sum((DATA/p).stat().st_size for p in files if (DATA/p).is_file())+snapshot.stat().st_size+32*1024*1024
+        archives=sorted([*folder.glob('backup-diario-*.zip'),*folder.glob('backup-completo-*.zip')],key=lambda p:p.stat().st_mtime)
+        # Retain a completed backup while reserving room for the next one.
+        while len(archives)>1 and shutil.disk_usage(DATA).free<needed:
+            archives.pop(0).unlink(missing_ok=True)
+        if shutil.disk_usage(DATA).free<needed:
+            raise RuntimeError('Espaço insuficiente para gerar outra cópia com segurança.')
         with zipfile.ZipFile(temp,'w',zipfile.ZIP_DEFLATED,allowZip64=True) as archive:
             archive.write(snapshot,'atendimento.sqlite')
             for relative in files:
@@ -450,7 +463,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(200,{'ok':True},headers={'Set-Cookie':f'secretaria_atendimento={token}; HttpOnly; SameSite=Strict; Path=/; Max-Age=43200'})
                 user=self.identity(db)
                 if post and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),self.csrf): raise Problem('Sessão expirada. Recarregue a página.',403)
-                if path=='/api/me' and not post: return self.send(200,{'user':user,'csrf':self.csrf})
+                if path=='/api/me' and not post: return self.send(200,{'user':user,'csrf':self.csrf,'release':'secretaria-20261210-final'})
                 from .pending_files import handle as pending_handle
                 if pending_handle(self,db,user,path,q,body,post,DATA,Problem,audit): return
                 if path=='/api/offline-import' and post:
