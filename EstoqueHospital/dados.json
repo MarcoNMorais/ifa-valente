@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:36:17",
+  "atualizado_em": "10/12/2026 10:36:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 37868,
-    "total_geral": 129882,
+    "total_farmacia": 37865,
+    "total_geral": 129879,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -9705,19 +9705,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 50,
+      "farmacia": 47,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 50,
+      "total": 47,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 10:36:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9725,7 +9725,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 47
         }
       ],
       "minimo_manual": 0,
@@ -9733,9 +9733,9 @@
       "previsao_20_dias": 8,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 98,
-      "media_diaria_saida": 0.37,
-      "total_saida_historica": 36,
-      "cobertura_dias": 136.1,
+      "media_diaria_saida": 0.4,
+      "total_saida_historica": 39,
+      "cobertura_dias": 118.1,
       "alerta_estoque": false
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7924,
+      "item_id": 385,
+      "produto_nome": "LIDOCAINA S/ VASO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:36:24",
+      "item": "LIDOCAINA S/ VASO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7923,
       "item_id": 76,
       "produto_nome": "Escopolamina + Dipirona",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-01 10:04:51",
       "item": "LIDOCAINA S/ VASO",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7422,
-      "item_id": 418,
-      "produto_nome": "lidocaina c/ vaso",
-      "tipo": "Farmácia para Sala Cirúrgica",
-      "origem": "Farmácia",
-      "destino": "Sala Cirúrgica",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 10:04:45",
-      "item": "lidocaina c/ vaso",
       "usuario": "Assucena"
     }
   ]
