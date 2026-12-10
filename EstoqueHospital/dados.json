@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:43:17",
+  "atualizado_em": "10/12/2026 10:43:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 91609,
-    "total_farmacia": 37472,
+    "total_almoxarifado": 91109,
+    "total_farmacia": 37972,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -13384,8 +13384,8 @@
       "nome": "Seringa 3ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4600,
-      "farmacia": 2543,
+      "almoxarifado": 4100,
+      "farmacia": 3043,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13397,7 +13397,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:39:27",
+      "atualizado_em": "2026-12-10 10:43:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13405,13 +13405,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4600
+          "quantidade": 4100
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2593
+          "quantidade": 3093
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7973,
+      "item_id": 104,
+      "produto_nome": "Seringa 3ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 500,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:43:21",
+      "item": "Seringa 3ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7972,
       "item_id": 103,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:34:38",
       "item": "Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7473,
-      "item_id": 31,
-      "produto_nome": "Omeprazol 20mg comprimido",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 16,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:34:28",
-      "item": "Omeprazol 20mg comprimido",
       "usuario": "Assucena"
     }
   ]
