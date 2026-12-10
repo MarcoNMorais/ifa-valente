@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:43:01",
+  "atualizado_em": "10/12/2026 10:43:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 91859,
-    "total_farmacia": 37222,
+    "total_almoxarifado": 91609,
+    "total_farmacia": 37472,
     "total_geral": 129081,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -13246,8 +13246,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4200,
-      "farmacia": 126,
+      "almoxarifado": 3950,
+      "farmacia": 376,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13259,7 +13259,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:39:43",
+      "atualizado_em": "2026-12-10 10:43:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13267,13 +13267,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4200
+          "quantidade": 3950
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 186
+          "quantidade": 436
         }
       ],
       "minimo_manual": 0,
@@ -17666,6 +17666,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7972,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 250,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:43:15",
+      "item": "Seringa 10ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 7971,
       "item_id": 398,
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:34:28",
       "item": "Omeprazol 20mg comprimido",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7472,
-      "item_id": 327,
-      "produto_nome": "Coletor de urina 100ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 8,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:34:21",
-      "item": "Coletor de urina 100ml",
       "usuario": "Assucena"
     }
   ]
