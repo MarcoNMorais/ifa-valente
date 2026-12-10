@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 10:59:40",
+  "atualizado_em": "10/12/2026 11:25:10",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90861,
-    "total_farmacia": 38210,
+    "total_almoxarifado": 90806,
+    "total_farmacia": 38265,
     "total_geral": 129071,
     "perto_de_terminar": 44,
     "zerados": 19
@@ -4734,8 +4734,8 @@
       "nome": "Decanoato de haloperidol",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 55,
-      "farmacia": 7,
+      "almoxarifado": 0,
+      "farmacia": 62,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -4747,7 +4747,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:49:37",
+      "atualizado_em": "2026-12-10 11:25:08",
       "validade_mais_proxima": "2028-02",
       "vencimento_mais_proximo": "2028-02",
       "lotes_validade": [
@@ -4758,7 +4758,7 @@
           "quantidade": 7
         },
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 55
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7978,
+      "item_id": 4,
+      "produto_nome": "Decanoato de haloperidol",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 55,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 11:25:08",
+      "item": "Decanoato de haloperidol",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7977,
       "item_id": 27,
       "produto_nome": "Paracetamol 500mg",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:36:17",
       "item": "Lanceta de segurança",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7478,
-      "item_id": 98,
-      "produto_nome": "Scalp nº 23",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:36:09",
-      "item": "Scalp nº 23",
       "usuario": "Assucena"
     }
   ]
