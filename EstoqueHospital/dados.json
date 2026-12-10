@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:42:07",
+  "atualizado_em": "10/12/2026 10:42:20",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 91874,
-    "total_farmacia": 37260,
-    "total_geral": 129134,
+    "total_farmacia": 37258,
+    "total_geral": 129132,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -6746,19 +6746,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 46,
+      "farmacia": 44,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 116,
+      "total": 114,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-10 10:42:18",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6772,7 +6772,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 46
+          "quantidade": 44
         }
       ],
       "minimo_manual": 0,
@@ -6780,9 +6780,9 @@
       "previsao_20_dias": 72,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 3.56,
-      "total_saida_historica": 424,
-      "cobertura_dias": 32.6,
+      "media_diaria_saida": 3.58,
+      "total_saida_historica": 426,
+      "cobertura_dias": 31.8,
       "alerta_estoque": false
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7966,
+      "item_id": 230,
+      "produto_nome": "Ferropurum 20mg/ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:42:18",
+      "item": "Ferropurum 20mg/ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7965,
       "item_id": 75,
       "produto_nome": "Escopolamina 20mg",
@@ -25149,21 +25164,6 @@
       "obs": "",
       "criado_em": "2026-12-02 11:33:38",
       "item": "Luva M procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7466,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-02 11:33:28",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
