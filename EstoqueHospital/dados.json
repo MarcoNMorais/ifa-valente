@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "10/12/2026 10:40:37",
+  "atualizado_em": "10/12/2026 10:40:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 92014,
-    "total_farmacia": 37257,
-    "total_geral": 129271,
+    "total_farmacia": 37245,
+    "total_geral": 129259,
     "perto_de_terminar": 44,
     "zerados": 19
   },
@@ -1732,19 +1732,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1106,
-      "farmacia": 201,
+      "farmacia": 189,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1307,
+      "total": 1295,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:38:25",
+      "atualizado_em": "2026-12-10 10:40:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1758,17 +1758,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 201
+          "quantidade": 189
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 69,
-      "previsao_20_dias": 69,
+      "minimo_alerta": 71,
+      "previsao_20_dias": 71,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 3.41,
-      "total_saida_historica": 409,
-      "cobertura_dias": 383.5,
+      "media_diaria_saida": 3.51,
+      "total_saida_historica": 421,
+      "cobertura_dias": 369.1,
       "alerta_estoque": false
     },
     {
@@ -17667,6 +17667,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 7956,
+      "item_id": 151,
+      "produto_nome": "Atadura crepon nº 15",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 12,
+      "responsavel": "Assucena",
+      "data": "2026-12-09",
+      "obs": "",
+      "criado_em": "2026-12-10 10:40:40",
+      "item": "Atadura crepon nº 15",
+      "usuario": "Assucena"
+    },
+    {
       "id": 7955,
       "item_id": 152,
       "produto_nome": "Atadura crepon nº 10",
@@ -25150,21 +25165,6 @@
       "criado_em": "2026-12-02 11:29:05",
       "item": "SULFATO DE MAGNÉSIO 50% AMP 10ML",
       "usuario": "Assucena"
-    },
-    {
-      "id": 7456,
-      "item_id": 376,
-      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-01",
-      "obs": "",
-      "criado_em": "2026-12-01 16:40:45",
-      "item": "LENÇOL DESCARTAVEL PAPEL",
-      "usuario": "Leiliana"
     }
   ]
 }
