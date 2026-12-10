@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "10/12/2026 16:02:40",
+  "atualizado_em": "10/12/2026 16:03:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
-    "total_almoxarifado": 90766,
-    "total_farmacia": 38013,
+    "total_almoxarifado": 90742,
+    "total_farmacia": 38037,
     "total_geral": 128779,
     "perto_de_terminar": 44,
     "zerados": 20
@@ -15920,8 +15920,8 @@
       "nome": "Soro fisiológico 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 436,
-      "farmacia": 4,
+      "almoxarifado": 412,
+      "farmacia": 28,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -15933,7 +15933,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:39:01",
+      "atualizado_em": "2026-12-10 16:03:02",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15941,13 +15941,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 484
+          "quantidade": 460
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 18
+          "quantidade": 42
         }
       ],
       "minimo_manual": 0,
@@ -17660,6 +17660,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 7996,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-10",
+      "obs": "",
+      "criado_em": "2026-12-10 16:03:02",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 7995,
       "item_id": 276,
@@ -25143,21 +25158,6 @@
       "obs": "",
       "criado_em": "2026-12-02 16:14:02",
       "item": "HIDROCORTIZONA 500MG",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7496,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-02 16:13:51",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
