@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:44:59",
+  "atualizado_em": "11/12/2026 10:45:15",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37493,
-    "total_geral": 128198,
+    "total_farmacia": 37485,
+    "total_geral": 128190,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -8594,28 +8594,22 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 75,
-      "farmacia": 8,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 83,
+      "total": 75,
       "minimo": 0,
-      "validade": "2027-07",
+      "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
-      "validade_mais_proxima": "2027-07",
-      "vencimento_mais_proximo": "2027-07",
+      "atualizado_em": "2026-12-11 10:45:13",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
       "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "2027-07",
-          "lote": "",
-          "quantidade": 8
-        },
         {
           "local": "almoxarifado",
           "validade": "",
@@ -8624,13 +8618,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 20,
-      "previsao_20_dias": 20,
+      "minimo_alerta": 21,
+      "previsao_20_dias": 21,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 0.97,
-      "total_saida_historica": 117,
-      "cobertura_dias": 85.8,
+      "media_diaria_saida": 1.03,
+      "total_saida_historica": 125,
+      "cobertura_dias": 72.6,
       "alerta_estoque": false
     },
     {
@@ -17648,6 +17642,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8036,
+      "item_id": 80,
+      "produto_nome": "Hidralazina 20mg",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 8,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:45:13",
+      "item": "Hidralazina 20mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8035,
       "item_id": 27,
       "produto_nome": "Paracetamol 500mg",
@@ -25130,21 +25139,6 @@
       "obs": "",
       "criado_em": "2026-12-03 16:26:16",
       "item": "Benzilpenicilina 600 UI",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7536,
-      "item_id": 55,
-      "produto_nome": "Benzilpenicilina 1.200",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-03 16:26:09",
-      "item": "Benzilpenicilina 1.200",
       "usuario": "Leiliana"
     }
   ]
