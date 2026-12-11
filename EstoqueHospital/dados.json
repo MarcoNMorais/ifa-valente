@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:44:19",
+  "atualizado_em": "11/12/2026 10:44:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37533,
-    "total_geral": 128238,
+    "total_farmacia": 37523,
+    "total_geral": 128228,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -6098,19 +6098,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 30,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 30,
+      "total": 20,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:36:15",
+      "atualizado_em": "2026-12-11 10:44:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6118,17 +6118,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 196,
-      "previsao_20_dias": 196,
+      "minimo_alerta": 197,
+      "previsao_20_dias": 197,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 9.76,
-      "total_saida_historica": 1181,
-      "cobertura_dias": 3.1,
+      "media_diaria_saida": 9.84,
+      "total_saida_historica": 1191,
+      "cobertura_dias": 2.0,
       "alerta_estoque": true
     },
     {
@@ -17654,6 +17654,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8031,
+      "item_id": 76,
+      "produto_nome": "Escopolamina + Dipirona",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:44:24",
+      "item": "Escopolamina + Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8030,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25137,21 +25152,6 @@
       "criado_em": "2026-12-03 16:25:32",
       "item": "Paracetamol 500mg",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 7531,
-      "item_id": 202,
-      "produto_nome": "Soro fisiológico 100ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:57:51",
-      "item": "Soro fisiológico 100ml",
-      "usuario": "Assucena"
     }
   ]
 }
