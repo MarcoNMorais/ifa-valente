@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:39:43",
+  "atualizado_em": "11/12/2026 10:40:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37777,
-    "total_geral": 128482,
+    "total_farmacia": 37767,
+    "total_geral": 128472,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -5239,19 +5239,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 210,
-      "farmacia": 220,
+      "farmacia": 210,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 430,
+      "total": 420,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-11 10:40:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5265,17 +5265,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 240
+          "quantidade": 230
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 93,
-      "previsao_20_dias": 93,
+      "minimo_alerta": 95,
+      "previsao_20_dias": 95,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 4.63,
-      "total_saida_historica": 560,
-      "cobertura_dias": 92.9,
+      "media_diaria_saida": 4.71,
+      "total_saida_historica": 570,
+      "cobertura_dias": 89.2,
       "alerta_estoque": false
     },
     {
@@ -17654,6 +17654,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8017,
+      "item_id": 28,
+      "produto_nome": "Dipirona 500mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:40:01",
+      "item": "Dipirona 500mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8016,
       "item_id": 252,
       "produto_nome": "Salbutamol spray",
@@ -25136,21 +25151,6 @@
       "obs": "",
       "criado_em": "2026-12-03 11:56:15",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7517,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:56:01",
-      "item": "Gelco nº 22",
       "usuario": "Assucena"
     }
   ]
