@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:43:29",
+  "atualizado_em": "11/12/2026 10:43:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37565,
-    "total_geral": 128270,
+    "total_farmacia": 37563,
+    "total_geral": 128268,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -5874,19 +5874,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 2,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 32,
+      "total": 30,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-09 16:42:56",
+      "atualizado_em": "2026-12-11 10:43:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5900,7 +5900,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 2
         }
       ],
       "minimo_manual": 0,
@@ -5908,9 +5908,9 @@
       "previsao_20_dias": 19,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 0.92,
-      "total_saida_historica": 111,
-      "cobertura_dias": 34.9,
+      "media_diaria_saida": 0.93,
+      "total_saida_historica": 113,
+      "cobertura_dias": 32.1,
       "alerta_estoque": false
     },
     {
@@ -17654,6 +17654,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8027,
+      "item_id": 154,
+      "produto_nome": "Equipo fotossensível",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:43:38",
+      "item": "Equipo fotossensível",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8026,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25136,21 +25151,6 @@
       "obs": "",
       "criado_em": "2026-12-03 11:57:32",
       "item": "OLEO MINERAL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7527,
-      "item_id": 241,
-      "produto_nome": "Lactulose solução",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:57:25",
-      "item": "Lactulose solução",
       "usuario": "Assucena"
     }
   ]
