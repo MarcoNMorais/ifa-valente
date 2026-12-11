@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:43:21",
+  "atualizado_em": "11/12/2026 10:43:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37590,
-    "total_geral": 128295,
+    "total_farmacia": 37565,
+    "total_geral": 128270,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -5920,19 +5920,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 275,
-      "farmacia": 25,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 300,
+      "total": 275,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:38:30",
+      "atualizado_em": "2026-12-11 10:43:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5946,17 +5946,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 25
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1034,
-      "previsao_20_dias": 1034,
+      "minimo_alerta": 1038,
+      "previsao_20_dias": 1038,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 51.65,
-      "total_saida_historica": 6250,
-      "cobertura_dias": 5.8,
+      "media_diaria_saida": 51.86,
+      "total_saida_historica": 6275,
+      "cobertura_dias": 5.3,
       "alerta_estoque": true
     },
     {
@@ -17654,6 +17654,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8026,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:43:28",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8025,
       "item_id": 329,
       "produto_nome": "Polifix",
@@ -25136,21 +25151,6 @@
       "obs": "",
       "criado_em": "2026-12-03 11:57:25",
       "item": "Lactulose solução",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7526,
-      "item_id": 249,
-      "produto_nome": "Prednisolona 3mg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:57:19",
-      "item": "Prednisolona 3mg/ml",
       "usuario": "Assucena"
     }
   ]
