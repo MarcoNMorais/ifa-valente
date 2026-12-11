@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:40:03",
+  "atualizado_em": "11/12/2026 10:42:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90705,
-    "total_farmacia": 37767,
-    "total_geral": 128472,
+    "total_farmacia": 37757,
+    "total_geral": 128462,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -12507,19 +12507,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 210,
-      "farmacia": 340,
+      "farmacia": 330,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 550,
+      "total": 540,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-10 10:59:38",
+      "atualizado_em": "2026-12-11 10:42:29",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12533,17 +12533,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 340
+          "quantidade": 330
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 67,
-      "previsao_20_dias": 67,
+      "minimo_alerta": 68,
+      "previsao_20_dias": 68,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 3.31,
-      "total_saida_historica": 400,
-      "cobertura_dias": 166.4,
+      "media_diaria_saida": 3.39,
+      "total_saida_historica": 410,
+      "cobertura_dias": 159.4,
       "alerta_estoque": false
     },
     {
@@ -17653,6 +17653,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8018,
+      "item_id": 27,
+      "produto_nome": "Paracetamol 500mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:42:29",
+      "item": "Paracetamol 500mg",
+      "usuario": "Assucena"
+    },
     {
       "id": 8017,
       "item_id": 28,
@@ -25136,21 +25151,6 @@
       "obs": "",
       "criado_em": "2026-12-03 11:56:25",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7518,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:56:15",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
