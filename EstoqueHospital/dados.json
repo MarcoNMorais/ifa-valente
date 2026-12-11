@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:38:48",
+  "atualizado_em": "11/12/2026 10:38:56",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90742,
-    "total_farmacia": 37873,
-    "total_geral": 128615,
+    "total_farmacia": 37803,
+    "total_geral": 128545,
     "perto_de_terminar": 44,
     "zerados": 21
   },
@@ -817,19 +817,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3500,
-      "farmacia": 9755,
+      "farmacia": 9685,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 13255,
+      "total": 13185,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-10 16:46:20",
+      "atualizado_em": "2026-12-11 10:38:54",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -843,17 +843,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 9755
+          "quantidade": 9685
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 681,
-      "previsao_20_dias": 681,
+      "minimo_alerta": 693,
+      "previsao_20_dias": 693,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 116,
-      "media_diaria_saida": 34.01,
-      "total_saida_historica": 3945,
-      "cobertura_dias": 389.8,
+      "media_diaria_saida": 34.61,
+      "total_saida_historica": 4015,
+      "cobertura_dias": 380.9,
       "alerta_estoque": false
     },
     {
@@ -17654,6 +17654,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8010,
+      "item_id": 331,
+      "produto_nome": "Agulha 30x8",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 70,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:38:54",
+      "item": "Agulha 30x8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8009,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25136,21 +25151,6 @@
       "obs": "",
       "criado_em": "2026-12-03 11:55:10",
       "item": "ACIDO ASCORBICO",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7510,
-      "item_id": 68,
-      "produto_nome": "Dexametasona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-02",
-      "obs": "",
-      "criado_em": "2026-12-03 11:55:03",
-      "item": "Dexametasona",
       "usuario": "Assucena"
     }
   ]
