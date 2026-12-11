@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "11/12/2026 10:45:32",
+  "atualizado_em": "11/12/2026 10:45:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 419,
     "total_almoxarifado": 90630,
-    "total_farmacia": 37540,
-    "total_geral": 128170,
+    "total_farmacia": 37480,
+    "total_geral": 128110,
     "perto_de_terminar": 45,
     "zerados": 21
   },
@@ -15810,19 +15810,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 920,
-      "farmacia": 240,
+      "farmacia": 180,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1160,
+      "total": 1100,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-11 10:42:35",
+      "atualizado_em": "2026-12-11 10:45:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -15836,17 +15836,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 300
+          "quantidade": 240
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 824,
-      "previsao_20_dias": 824,
+      "minimo_alerta": 834,
+      "previsao_20_dias": 834,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 121,
-      "media_diaria_saida": 41.16,
-      "total_saida_historica": 4980,
-      "cobertura_dias": 28.2,
+      "media_diaria_saida": 41.65,
+      "total_saida_historica": 5040,
+      "cobertura_dias": 26.4,
       "alerta_estoque": false
     },
     {
@@ -17641,6 +17641,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8039,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-11",
+      "obs": "",
+      "criado_em": "2026-12-11 10:45:38",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8038,
       "item_id": 409,
@@ -25124,21 +25139,6 @@
       "obs": "",
       "criado_em": "2026-12-03 16:26:41",
       "item": "Dexametasona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7539,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-03 16:26:33",
-      "item": "Ceftriaxona 1g",
       "usuario": "Leiliana"
     }
   ]
