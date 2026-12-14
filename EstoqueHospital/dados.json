@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:47:36",
+  "atualizado_em": "14/12/2026 15:47:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37522,
-    "total_geral": 153896,
+    "total_farmacia": 37507,
+    "total_geral": 153881,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -2228,31 +2228,25 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 160,
-      "farmacia": 20,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 180,
+      "total": 165,
       "minimo": 0,
       "validade": "10/27",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:03:45",
+      "atualizado_em": "2026-12-14 15:47:45",
       "validade_mais_proxima": "10/27",
       "vencimento_mais_proximo": "10/27",
       "lotes_validade": [
         {
           "local": "farmacia",
           "validade": "10/27",
-          "lote": "",
-          "quantidade": 15
-        },
-        {
-          "local": "farmacia",
-          "validade": "12/26",
           "lote": "",
           "quantidade": 5
         },
@@ -2264,13 +2258,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 24,
-      "previsao_20_dias": 24,
+      "minimo_alerta": 26,
+      "previsao_20_dias": 26,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 1.17,
-      "total_saida_historica": 145,
-      "cobertura_dias": 153.9,
+      "media_diaria_saida": 1.29,
+      "total_saida_historica": 160,
+      "cobertura_dias": 127.9,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8358,
+      "item_id": 42,
+      "produto_nome": "Atenolol 25mg CPR",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:47:45",
+      "item": "Atenolol 25mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8357,
       "item_id": 31,
       "produto_nome": "Omeprazol 20mg comprimido",
@@ -25629,21 +25638,6 @@
       "data": "2026-12-08",
       "obs": "",
       "criado_em": "2026-12-09 11:51:29",
-      "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7893,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 300,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-09 11:51:20",
       "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Assucena"
     }
