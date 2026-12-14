@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 16:39:36",
+  "atualizado_em": "14/12/2026 16:39:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37232,
-    "total_geral": 153606,
+    "total_farmacia": 37226,
+    "total_geral": 153600,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -2612,19 +2612,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 230,
-      "farmacia": 114,
+      "farmacia": 108,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 344,
+      "total": 338,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:07:18",
+      "atualizado_em": "2026-12-14 16:39:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2638,17 +2638,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 114
+          "quantidade": 108
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 146,
-      "previsao_20_dias": 146,
+      "minimo_alerta": 147,
+      "previsao_20_dias": 147,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 7.26,
-      "total_saida_historica": 900,
-      "cobertura_dias": 47.4,
+      "media_diaria_saida": 7.31,
+      "total_saida_historica": 906,
+      "cobertura_dias": 46.3,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8382,
+      "item_id": 55,
+      "produto_nome": "Benzilpenicilina 1.200",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:39:43",
+      "item": "Benzilpenicilina 1.200",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8381,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:58:52",
       "item": "Caixa de perfurocortante",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7880,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 12,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:58:44",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Assucena"
     }
   ]
