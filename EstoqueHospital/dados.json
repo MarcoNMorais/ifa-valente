@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:27:16",
+  "atualizado_em": "14/12/2026 14:27:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 424,
-    "total_almoxarifado": 98396,
+    "total_almoxarifado": 98456,
     "total_farmacia": 37293,
-    "total_geral": 135689,
+    "total_geral": 135749,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -8077,23 +8077,29 @@
       "nome": "Furosemida",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 0,
+      "almoxarifado": 60,
       "farmacia": 190,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 190,
+      "total": 250,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:27:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 60
+        },
         {
           "local": "farmacia",
           "validade": "",
@@ -8108,7 +8114,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 2.74,
       "total_saida_historica": 340,
-      "cobertura_dias": 69.3,
+      "cobertura_dias": 91.2,
       "alerta_estoque": false
     },
     {
@@ -18013,6 +18019,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8109,
+      "item_id": 78,
+      "produto_nome": "Furosemida",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:27:28",
+      "item": "Furosemida",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8108,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25495,21 +25516,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:26:46",
       "item": "Prometazina 25mg/ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7609,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-04",
-      "obs": "",
-      "criado_em": "2026-12-07 10:26:38",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Assucena"
     }
   ]
