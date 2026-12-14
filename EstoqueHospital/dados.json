@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:07:02",
+  "atualizado_em": "14/12/2026 14:07:21",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 422,
-    "total_almoxarifado": 91160,
+    "total_almoxarifado": 91190,
     "total_farmacia": 37293,
-    "total_geral": 128453,
+    "total_geral": 128483,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -9328,20 +9328,20 @@
       "nome": "isossorbida 5mg",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 60,
+      "almoxarifado": 90,
       "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 60,
+      "total": 90,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:07:19",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9349,7 +9349,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
@@ -17781,6 +17781,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8064,
+      "item_id": 406,
+      "produto_nome": "isossorbida 5mg",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:07:19",
+      "item": "isossorbida 5mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8063,
       "item_id": 256,
       "produto_nome": "Simeticona gotas",
@@ -25263,21 +25278,6 @@
       "obs": "",
       "criado_em": "2026-12-04 09:47:01",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7564,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-04 09:46:46",
-      "item": "Seringa 20ml",
       "usuario": "Leiliana"
     }
   ]
