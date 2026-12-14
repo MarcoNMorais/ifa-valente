@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:48:54",
+  "atualizado_em": "14/12/2026 15:49:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37371,
-    "total_geral": 153745,
+    "total_farmacia": 37351,
+    "total_geral": 153725,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -13796,19 +13796,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 7200,
-      "farmacia": 125,
+      "farmacia": 105,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7325,
+      "total": 7305,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:44:04",
+      "atualizado_em": "2026-12-14 15:49:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13822,17 +13822,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 150
+          "quantidade": 130
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 769,
-      "previsao_20_dias": 769,
+      "minimo_alerta": 773,
+      "previsao_20_dias": 773,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 38.45,
-      "total_saida_historica": 4575,
-      "cobertura_dias": 190.5,
+      "media_diaria_saida": 38.61,
+      "total_saida_historica": 4595,
+      "cobertura_dias": 189.2,
       "alerta_estoque": false
     },
     {
@@ -18141,6 +18141,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8366,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:49:00",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8365,
       "item_id": 103,
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:56:13",
       "item": "Luva P procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7864,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 50,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:56:03",
-      "item": "AGULHA  40X1,2",
       "usuario": "Assucena"
     }
   ]
