@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:49:42",
+  "atualizado_em": "14/12/2026 15:49:52",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37328,
-    "total_geral": 153702,
+    "total_farmacia": 37326,
+    "total_geral": 153700,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -10602,19 +10602,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 148,
-      "farmacia": 4,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 152,
+      "total": 150,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:28:18",
+      "atualizado_em": "2026-12-14 15:49:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10628,7 +10628,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 7
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
@@ -10636,9 +10636,9 @@
       "previsao_20_dias": 321,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 16.03,
-      "total_saida_historica": 1988,
-      "cobertura_dias": 9.5,
+      "media_diaria_saida": 16.05,
+      "total_saida_historica": 1990,
+      "cobertura_dias": 9.3,
       "alerta_estoque": true
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8371,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:49:50",
+      "item": "Luva de látex tam. M",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8370,
       "item_id": 175,
       "produto_nome": "Fita cirúrgica microporosa",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:57:13",
       "item": "Dexametasona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7869,
-      "item_id": 52,
-      "produto_nome": "Ácido Ascórbico 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:57:05",
-      "item": "Ácido Ascórbico 100mg",
       "usuario": "Assucena"
     }
   ]
