@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:42:27",
+  "atualizado_em": "14/12/2026 15:42:50",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 116878,
-    "total_farmacia": 37219,
+    "total_almoxarifado": 116849,
+    "total_farmacia": 37248,
     "total_geral": 154097,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -4139,8 +4139,8 @@
       "nome": "Clonazepam gotas 25mg/ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 29,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 29,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -4152,12 +4152,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:32:48",
+      "atualizado_em": "2026-12-14 15:42:48",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 29
@@ -18154,6 +18154,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8332,
+      "item_id": 21,
+      "produto_nome": "Clonazepam gotas 25mg/ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 29,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:42:48",
+      "item": "Clonazepam gotas 25mg/ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8331,
       "item_id": 255,
       "produto_nome": "Ibuprofeno gotas",
@@ -25636,21 +25651,6 @@
       "obs": "",
       "criado_em": "2026-12-08 13:41:51",
       "item": "Enoxaparina sódica 40mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7832,
-      "item_id": 158,
-      "produto_nome": "Equipo para transfusão",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 13:41:28",
-      "item": "Equipo para transfusão",
       "usuario": "Leiliana"
     }
   ]
