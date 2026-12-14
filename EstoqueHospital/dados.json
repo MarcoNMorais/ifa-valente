@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:38:55",
+  "atualizado_em": "14/12/2026 15:39:06",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117297,
-    "total_farmacia": 37088,
-    "total_geral": 154385,
+    "total_farmacia": 37048,
+    "total_geral": 154345,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -13912,19 +13912,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 7600,
-      "farmacia": 129,
+      "farmacia": 89,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7729,
+      "total": 7689,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:28:39",
+      "atualizado_em": "2026-12-14 15:39:04",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13938,17 +13938,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 174
+          "quantidade": 134
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1176,
-      "previsao_20_dias": 1176,
+      "minimo_alerta": 1182,
+      "previsao_20_dias": 1182,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 58.76,
-      "total_saida_historica": 7286,
-      "cobertura_dias": 131.5,
+      "media_diaria_saida": 59.08,
+      "total_saida_historica": 7326,
+      "cobertura_dias": 130.1,
       "alerta_estoque": false
     },
     {
@@ -18165,6 +18165,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8313,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:39:04",
+      "item": "Seringa 5ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8312,
       "item_id": 220,
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:38:27",
       "item": "Seringa 3ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7813,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 10:38:20",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
