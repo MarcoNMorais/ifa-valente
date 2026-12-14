@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:15:51",
+  "atualizado_em": "14/12/2026 15:16:01",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117693,
-    "total_farmacia": 38136,
-    "total_geral": 155829,
+    "total_farmacia": 38116,
+    "total_geral": 155809,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -5372,19 +5372,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 300,
-      "farmacia": 120,
+      "farmacia": 100,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 420,
+      "total": 400,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:01:17",
+      "atualizado_em": "2026-12-14 15:15:59",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5398,17 +5398,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 120
+          "quantidade": 100
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 221,
-      "previsao_20_dias": 221,
+      "minimo_alerta": 225,
+      "previsao_20_dias": 225,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 11.05,
-      "total_saida_historica": 1370,
-      "cobertura_dias": 38.0,
+      "media_diaria_saida": 11.21,
+      "total_saida_historica": 1390,
+      "cobertura_dias": 35.7,
       "alerta_estoque": false
     },
     {
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8253,
+      "item_id": 69,
+      "produto_nome": "Diclofenaco 25mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:15:59",
+      "item": "Diclofenaco 25mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8252,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:12:32",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7753,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:12:17",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Leiliana"
     }
   ]
