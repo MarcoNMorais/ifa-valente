@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:10:29",
+  "atualizado_em": "14/12/2026 15:10:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 118141,
-    "total_farmacia": 38016,
-    "total_geral": 156157,
+    "total_farmacia": 37916,
+    "total_geral": 156057,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -619,19 +619,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5000,
-      "farmacia": 785,
+      "farmacia": 685,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5785,
+      "total": 5685,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:37:41",
+      "atualizado_em": "2026-12-14 15:10:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -645,17 +645,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 785
+          "quantidade": 685
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1768,
-      "previsao_20_dias": 1768,
+      "minimo_alerta": 1788,
+      "previsao_20_dias": 1788,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 88.38,
-      "total_saida_historica": 9015,
-      "cobertura_dias": 65.5,
+      "media_diaria_saida": 89.36,
+      "total_saida_historica": 9115,
+      "cobertura_dias": 63.6,
       "alerta_estoque": false
     },
     {
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8238,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 100,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:10:40",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8237,
       "item_id": 178,
       "produto_nome": "Dispositivo intravenoso Gelco nº 20",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:57:24",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7737,
-      "item_id": 155,
-      "produto_nome": "Bolsa coletora",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:56:27",
-      "item": "Bolsa coletora",
       "usuario": "Assucena"
     }
   ]
