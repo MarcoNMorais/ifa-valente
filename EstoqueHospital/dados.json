@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:02:59",
+  "atualizado_em": "14/12/2026 14:03:05",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
-    "itens": 419,
-    "total_almoxarifado": 90675,
+    "itens": 420,
+    "total_almoxarifado": 90676,
     "total_farmacia": 37293,
-    "total_geral": 127968,
+    "total_geral": 127969,
     "perto_de_terminar": 45,
     "zerados": 21
   },
@@ -351,6 +351,46 @@
       "media_diaria_saida": 0.48,
       "total_saida_historica": 60,
       "cobertura_dias": 155.0,
+      "alerta_estoque": false
+    },
+    {
+      "id": 420,
+      "produto_id": 420,
+      "nome": "aciclovir cr",
+      "tipo": "Medicamento",
+      "unidade": "Unidade",
+      "almoxarifado": 1,
+      "farmacia": 0,
+      "sala_medicacoes": 0,
+      "internamento": 0,
+      "sala_cirurgica": 0,
+      "baixa": 0,
+      "outro": 0,
+      "total": 1,
+      "minimo": 0,
+      "validade": "",
+      "lote": "",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:03:02",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
+      "lotes_validade": [
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 1
+        }
+      ],
+      "minimo_manual": 0,
+      "minimo_alerta": 0,
+      "previsao_20_dias": 0,
+      "criterio_alerta": "estoque_minimo_manual_inicio",
+      "dias_historico": 1,
+      "media_diaria_saida": 0.0,
+      "total_saida_historica": 0,
+      "cobertura_dias": null,
       "alerta_estoque": false
     },
     {
@@ -17642,6 +17682,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8050,
+      "item_id": 420,
+      "produto_nome": "aciclovir cr",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:03:02",
+      "item": "aciclovir cr",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8049,
       "item_id": 32,
       "produto_nome": "Aciclovir 200mg comprimido",
@@ -25124,21 +25179,6 @@
       "obs": "",
       "criado_em": "2026-12-03 16:28:38",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7550,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 8,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-03 16:28:26",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Leiliana"
     }
   ]
