@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:40:46",
+  "atualizado_em": "14/12/2026 14:41:00",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 110427,
+    "total_almoxarifado": 110457,
     "total_farmacia": 37293,
-    "total_geral": 147720,
+    "total_geral": 147750,
     "perto_de_terminar": 25,
     "zerados": 15
   },
@@ -6128,20 +6128,20 @@
       "nome": "Equipo fotossensível",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 30,
+      "almoxarifado": 60,
       "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 30,
+      "total": 60,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:40:58",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6149,7 +6149,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 60
         },
         {
           "local": "farmacia",
@@ -6165,7 +6165,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 0.91,
       "total_saida_historica": 113,
-      "cobertura_dias": 32.9,
+      "cobertura_dias": 65.8,
       "alerta_estoque": false
     },
     {
@@ -18138,6 +18138,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8158,
+      "item_id": 154,
+      "produto_nome": "Equipo fotossensível",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:40:58",
+      "item": "Equipo fotossensível",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8157,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25620,21 +25635,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:34:06",
       "item": "LENÇOL DESCARTAVEL PAPEL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7655,
-      "item_id": 57,
-      "produto_nome": "Bromoprida 5mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:33:58",
-      "item": "Bromoprida 5mg",
       "usuario": "Assucena"
     }
   ]
