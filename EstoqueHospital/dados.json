@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:48:49",
+  "atualizado_em": "14/12/2026 14:49:01",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 113193,
+    "total_almoxarifado": 114193,
     "total_farmacia": 37293,
-    "total_geral": 150486,
+    "total_geral": 151486,
     "perto_de_terminar": 25,
     "zerados": 15
   },
@@ -13855,20 +13855,20 @@
       "nome": "Seringa 3ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4100,
+      "almoxarifado": 5100,
       "farmacia": 3003,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7103,
+      "total": 8103,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:49:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13876,7 +13876,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4100
+          "quantidade": 5100
         },
         {
           "local": "farmacia",
@@ -13892,7 +13892,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 38.51,
       "total_saida_historica": 4775,
-      "cobertura_dias": 184.5,
+      "cobertura_dias": 210.4,
       "alerta_estoque": false
     },
     {
@@ -18149,6 +18149,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8179,
+      "item_id": 104,
+      "produto_nome": "Seringa 3ml",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 1000,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:49:00",
+      "item": "Seringa 3ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8178,
       "item_id": 157,
@@ -25632,21 +25647,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:47:40",
       "item": "Agulha 30x8",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7677,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 80,
-      "responsavel": "Assucena",
-      "data": "2026-12-06",
-      "obs": "",
-      "criado_em": "2026-12-07 10:47:31",
-      "item": "AGULHA  40X1,2",
       "usuario": "Assucena"
     }
   ]
