@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:06:40",
+  "atualizado_em": "14/12/2026 14:06:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
-    "itens": 421,
-    "total_almoxarifado": 91124,
+    "itens": 422,
+    "total_almoxarifado": 91130,
     "total_farmacia": 37293,
-    "total_geral": 128417,
+    "total_geral": 128423,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -4499,6 +4499,46 @@
       "media_diaria_saida": 0.27,
       "total_saida_historica": 33,
       "cobertura_dias": 172.8,
+      "alerta_estoque": false
+    },
+    {
+      "id": 422,
+      "produto_id": 422,
+      "nome": "colagenase+clorafenocol",
+      "tipo": "Medicamento",
+      "unidade": "Unidade",
+      "almoxarifado": 6,
+      "farmacia": 0,
+      "sala_medicacoes": 0,
+      "internamento": 0,
+      "sala_cirurgica": 0,
+      "baixa": 0,
+      "outro": 0,
+      "total": 6,
+      "minimo": 0,
+      "validade": "",
+      "lote": "",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:06:44",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
+      "lotes_validade": [
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 6
+        }
+      ],
+      "minimo_manual": 0,
+      "minimo_alerta": 0,
+      "previsao_20_dias": 0,
+      "criterio_alerta": "estoque_minimo_manual_inicio",
+      "dias_historico": 1,
+      "media_diaria_saida": 0.0,
+      "total_saida_historica": 0,
+      "cobertura_dias": null,
       "alerta_estoque": false
     },
     {
@@ -17741,6 +17781,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8062,
+      "item_id": 422,
+      "produto_nome": "colagenase+clorafenocol",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:06:44",
+      "item": "colagenase+clorafenocol",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8061,
       "item_id": 261,
       "produto_nome": "Amiodarona 200mg CPR",
@@ -25223,21 +25278,6 @@
       "obs": "",
       "criado_em": "2026-12-04 09:46:34",
       "item": "Scalp nº 19",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7562,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-04 09:46:25",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
