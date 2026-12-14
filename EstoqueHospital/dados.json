@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:03:49",
+  "atualizado_em": "14/12/2026 15:04:05",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 119406,
-    "total_farmacia": 37227,
-    "total_geral": 156633,
+    "total_farmacia": 37207,
+    "total_geral": 156613,
     "perto_de_terminar": 24,
     "zerados": 15
   },
@@ -2578,19 +2578,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 350,
-      "farmacia": 90,
+      "farmacia": 70,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 440,
+      "total": 420,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:04:44",
+      "atualizado_em": "2026-12-14 15:04:02",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2604,17 +2604,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 90
+          "quantidade": 70
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 12,
-      "previsao_20_dias": 12,
+      "minimo_alerta": 16,
+      "previsao_20_dias": 16,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 0.59,
-      "total_saida_historica": 65,
-      "cobertura_dias": 751.4,
+      "media_diaria_saida": 0.77,
+      "total_saida_historica": 85,
+      "cobertura_dias": 548.5,
       "alerta_estoque": false
     },
     {
@@ -18196,6 +18196,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8211,
+      "item_id": 361,
+      "produto_nome": "AZITROMICINA COMPRIMIDO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:04:02",
+      "item": "AZITROMICINA COMPRIMIDO",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8210,
       "item_id": 276,
       "produto_nome": "Esparadrapo 10x4,5",
@@ -25678,21 +25693,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:52:49",
       "item": "Dipirona gotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7709,
-      "item_id": 24,
-      "produto_nome": "AAS",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:52:41",
-      "item": "AAS",
       "usuario": "Assucena"
     }
   ]
