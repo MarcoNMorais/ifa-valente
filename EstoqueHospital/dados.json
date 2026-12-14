@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:37:43",
+  "atualizado_em": "14/12/2026 14:38:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 107583,
+    "total_almoxarifado": 107691,
     "total_farmacia": 37293,
-    "total_geral": 144876,
+    "total_geral": 144984,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -1751,20 +1751,20 @@
       "nome": "ATADURA ALGODÃO 20CM",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 228,
+      "almoxarifado": 336,
       "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 288,
+      "total": 396,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:38:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1772,7 +1772,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 228
+          "quantidade": 336
         },
         {
           "local": "farmacia",
@@ -18126,6 +18126,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8150,
+      "item_id": 391,
+      "produto_nome": "ATADURA ALGODÃO 20CM",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 108,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:38:21",
+      "item": "ATADURA ALGODÃO 20CM",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8149,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25608,21 +25623,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:32:59",
       "item": "Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7647,
-      "item_id": 151,
-      "produto_nome": "Atadura crepon nº 15",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 12,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:32:51",
-      "item": "Atadura crepon nº 15",
       "usuario": "Assucena"
     }
   ]
