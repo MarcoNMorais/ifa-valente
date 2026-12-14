@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:23:40",
+  "atualizado_em": "14/12/2026 15:23:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117673,
-    "total_farmacia": 37708,
+    "total_almoxarifado": 117373,
+    "total_farmacia": 38008,
     "total_geral": 155381,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -6386,8 +6386,8 @@
       "nome": "Escopolamina + Dipirona",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 300,
-      "farmacia": 10,
+      "almoxarifado": 0,
+      "farmacia": 310,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6399,21 +6399,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:23:38",
+      "atualizado_em": "2026-12-14 15:23:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 300
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 310
         }
       ],
       "minimo_manual": 0,
@@ -18172,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8275,
+      "item_id": 76,
+      "produto_nome": "Escopolamina + Dipirona",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 300,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:23:46",
+      "item": "Escopolamina + Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8274,
       "item_id": 76,
       "produto_nome": "Escopolamina + Dipirona",
@@ -25654,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:33:59",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7780,
-      "item_id": 202,
-      "produto_nome": "Soro fisiológico 100ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 120,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-08 10:33:52",
-      "item": "Soro fisiológico 100ml",
       "usuario": "Assucena"
     }
   ]
