@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:03:01",
+  "atualizado_em": "14/12/2026 15:03:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 119427,
-    "total_farmacia": 37209,
+    "total_almoxarifado": 119406,
+    "total_farmacia": 37230,
     "total_geral": 156636,
     "perto_de_terminar": 24,
     "zerados": 15
@@ -10229,8 +10229,8 @@
       "nome": "Lidocaína Gel",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 21,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 21,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10242,12 +10242,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:28:50",
+      "atualizado_em": "2026-12-14 15:03:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 21
@@ -18196,6 +18196,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8208,
+      "item_id": 85,
+      "produto_nome": "Lidocaína Gel",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 21,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:03:23",
+      "item": "Lidocaína Gel",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8207,
       "item_id": 199,
       "produto_nome": "Lençol descartável papel",
@@ -25678,21 +25693,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:52:23",
       "item": "Dispositivo intravenoso Gelco nº 20",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7706,
-      "item_id": 285,
-      "produto_nome": "Agulha 30x7",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:52:15",
-      "item": "Agulha 30x7",
       "usuario": "Assucena"
     }
   ]
