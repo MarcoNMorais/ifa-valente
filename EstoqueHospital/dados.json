@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:35:42",
+  "atualizado_em": "14/12/2026 14:35:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 104022,
+    "total_almoxarifado": 104052,
     "total_farmacia": 37293,
-    "total_geral": 141315,
+    "total_geral": 141345,
     "perto_de_terminar": 27,
     "zerados": 16
   },
@@ -11713,20 +11713,20 @@
       "nome": "Morfina 10mg/ml 1ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 70,
+      "almoxarifado": 100,
       "farmacia": 70,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 140,
+      "total": 170,
       "minimo": 0,
       "validade": "2028-01",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:35:53",
       "validade_mais_proxima": "2028-01",
       "vencimento_mais_proximo": "2028-01",
       "lotes_validade": [
@@ -11740,7 +11740,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 70
+          "quantidade": 100
         }
       ],
       "minimo_manual": 0,
@@ -11750,7 +11750,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 1.69,
       "total_saida_historica": 210,
-      "cobertura_dias": 82.7,
+      "cobertura_dias": 100.4,
       "alerta_estoque": false
     },
     {
@@ -18106,6 +18106,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8142,
+      "item_id": 12,
+      "produto_nome": "Morfina 10mg/ml 1ml",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:35:53",
+      "item": "Morfina 10mg/ml 1ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8141,
       "item_id": 11,
@@ -25589,21 +25604,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:31:46",
       "item": "Equipo macrogotas",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7639,
-      "item_id": 179,
-      "produto_nome": "Dispositivo intravenoso Gelco nº 14",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:31:39",
-      "item": "Dispositivo intravenoso Gelco nº 14",
       "usuario": "Assucena"
     }
   ]
