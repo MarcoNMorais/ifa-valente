@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:12:32",
+  "atualizado_em": "14/12/2026 14:13:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 423,
-    "total_almoxarifado": 91693,
+    "total_almoxarifado": 91713,
     "total_farmacia": 37293,
-    "total_geral": 128986,
+    "total_geral": 129006,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -10754,20 +10754,20 @@
       "nome": "Maleato de enalapril 10mg CPR",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 0,
+      "almoxarifado": 20,
       "farmacia": 40,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 40,
+      "total": 60,
       "minimo": 0,
       "validade": "03/27",
       "lote": "",
-      "origem": "Carga inicial Farmácia",
-      "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:13:11",
       "validade_mais_proxima": "03/27",
       "vencimento_mais_proximo": "03/27",
       "lotes_validade": [
@@ -10780,6 +10780,12 @@
         {
           "local": "farmacia",
           "validade": "2027-03",
+          "lote": "",
+          "quantidade": 20
+        },
+        {
+          "local": "almoxarifado",
+          "validade": "",
           "lote": "",
           "quantidade": 20
         }
@@ -17838,6 +17844,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8074,
+      "item_id": 131,
+      "produto_nome": "Maleato de enalapril 10mg CPR",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:13:11",
+      "item": "Maleato de enalapril 10mg CPR",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8073,
       "item_id": 115,
@@ -25321,21 +25342,6 @@
       "obs": "",
       "criado_em": "2026-12-04 09:49:16",
       "item": "Atenolol 50mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7574,
-      "item_id": 123,
-      "produto_nome": "Furosemida 40mg CPR",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-04 09:49:02",
-      "item": "Furosemida 40mg CPR",
       "usuario": "Leiliana"
     }
   ]
