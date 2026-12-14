@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:07:57",
+  "atualizado_em": "14/12/2026 15:08:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 118321,
-    "total_farmacia": 37886,
-    "total_geral": 156207,
+    "total_farmacia": 37864,
+    "total_geral": 156185,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -9177,19 +9177,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 328,
-      "farmacia": 60,
+      "farmacia": 38,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 388,
+      "total": 366,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:32:21",
+      "atualizado_em": "2026-12-14 15:08:06",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9203,17 +9203,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 82
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 46,
-      "previsao_20_dias": 46,
+      "minimo_alerta": 50,
+      "previsao_20_dias": 50,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 2.25,
-      "total_saida_historica": 230,
-      "cobertura_dias": 172.1,
+      "media_diaria_saida": 2.47,
+      "total_saida_historica": 252,
+      "cobertura_dias": 148.1,
       "alerta_estoque": false
     },
     {
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8232,
+      "item_id": 387,
+      "produto_nome": "HIDROCORTIZONA 500MG",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 22,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:08:06",
+      "item": "HIDROCORTIZONA 500MG",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8231,
       "item_id": 82,
       "produto_nome": "Hidrocortisona 100MG",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:55:37",
       "item": "AAS",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7731,
-      "item_id": 244,
-      "produto_nome": "Dexclorfeniramina 0,4mg/ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:55:30",
-      "item": "Dexclorfeniramina 0,4mg/ml",
       "usuario": "Assucena"
     }
   ]
