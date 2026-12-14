@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:11:33",
+  "atualizado_em": "14/12/2026 15:11:58",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117891,
-    "total_farmacia": 38046,
+    "total_almoxarifado": 117741,
+    "total_farmacia": 38196,
     "total_geral": 155937,
     "perto_de_terminar": 26,
     "zerados": 15
@@ -6208,8 +6208,8 @@
       "nome": "Equipo macrogotas",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 2075,
-      "farmacia": 0,
+      "almoxarifado": 1925,
+      "farmacia": 150,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6221,7 +6221,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:40:44",
+      "atualizado_em": "2026-12-14 15:11:56",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6229,13 +6229,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2075
+          "quantidade": 1925
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 25
+          "quantidade": 175
         }
       ],
       "minimo_manual": 300,
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8243,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 150,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:11:56",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8242,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:10:52",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7743,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 27,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:10:45",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
