@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:14:33",
+  "atualizado_em": "14/12/2026 15:14:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117741,
-    "total_farmacia": 38154,
+    "total_almoxarifado": 117693,
+    "total_farmacia": 38202,
     "total_geral": 155895,
     "perto_de_terminar": 26,
     "zerados": 15
@@ -6518,8 +6518,8 @@
       "nome": "Esparadrapo 10x4,5",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 394,
-      "farmacia": 26,
+      "almoxarifado": 346,
+      "farmacia": 74,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6531,7 +6531,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:14:21",
+      "atualizado_em": "2026-12-14 15:14:41",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6539,13 +6539,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 394
+          "quantidade": 346
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 28
+          "quantidade": 76
         }
       ],
       "minimo_manual": 0,
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8250,
+      "item_id": 276,
+      "produto_nome": "Esparadrapo 10x4,5",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:14:41",
+      "item": "Esparadrapo 10x4,5",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8249,
       "item_id": 195,
       "produto_nome": "Tira Reagente G-Tech",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:11:57",
       "item": "Equipo fotossensível",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7750,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:11:49",
-      "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
   ]
