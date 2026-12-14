@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "14/12/2026 16:41:03",
+  "atualizado_em": "14/12/2026 16:41:14",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116024,
-    "total_farmacia": 37412,
-    "total_geral": 153436,
-    "perto_de_terminar": 27,
+    "total_farmacia": 37392,
+    "total_geral": 153416,
+    "perto_de_terminar": 28,
     "zerados": 15
   },
   "itens": [
@@ -401,19 +401,19 @@
       "tipo": "Medicamento",
       "unidade": "Ampola",
       "almoxarifado": 0,
-      "farmacia": 150,
+      "farmacia": 130,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 150,
+      "total": 130,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:46:36",
+      "atualizado_em": "2026-12-14 16:41:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -421,18 +421,18 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 150
+          "quantidade": 130
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 136,
-      "previsao_20_dias": 136,
+      "minimo_alerta": 140,
+      "previsao_20_dias": 140,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 6.76,
-      "total_saida_historica": 690,
-      "cobertura_dias": 22.2,
-      "alerta_estoque": false
+      "media_diaria_saida": 6.96,
+      "total_saida_historica": 710,
+      "cobertura_dias": 18.7,
+      "alerta_estoque": true
     },
     {
       "id": 409,
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8390,
+      "item_id": 384,
+      "produto_nome": "ACIDO ASCORBICO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:41:12",
+      "item": "ACIDO ASCORBICO",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8389,
       "item_id": 238,
       "produto_nome": "Ondansetrona 2mg/ml 2ml",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:59:59",
       "item": "Luva P procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7888,
-      "item_id": 294,
-      "produto_nome": "Glicerina 12%",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:59:50",
-      "item": "Glicerina 12%",
       "usuario": "Assucena"
     }
   ]
