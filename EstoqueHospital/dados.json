@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "14/12/2026 15:18:11",
+  "atualizado_em": "14/12/2026 15:18:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117689,
-    "total_farmacia": 37938,
-    "total_geral": 155627,
-    "perto_de_terminar": 26,
+    "total_farmacia": 37838,
+    "total_geral": 155527,
+    "perto_de_terminar": 27,
     "zerados": 15
   },
   "itens": [
@@ -10666,19 +10666,19 @@
       "tipo": "Material",
       "unidade": "Caixa",
       "almoxarifado": 100,
-      "farmacia": 140,
+      "farmacia": 40,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 240,
+      "total": 140,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:45:47",
+      "atualizado_em": "2026-12-14 15:18:33",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10692,18 +10692,18 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 141
+          "quantidade": 41
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 142,
-      "previsao_20_dias": 142,
+      "minimo_alerta": 159,
+      "previsao_20_dias": 159,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 7.1,
-      "total_saida_historica": 880,
-      "cobertura_dias": 33.8,
-      "alerta_estoque": false
+      "media_diaria_saida": 7.9,
+      "total_saida_historica": 980,
+      "cobertura_dias": 17.7,
+      "alerta_estoque": true
     },
     {
       "id": 279,
@@ -18171,6 +18171,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8264,
+      "item_id": 180,
+      "produto_nome": "Luva de látex tam. P",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 100,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:18:33",
+      "item": "Luva de látex tam. P",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8263,
       "item_id": 182,
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:14:31",
       "item": "Tira Reagente G-Tech",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7764,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:14:22",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
   ]
