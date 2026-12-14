@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:04:42",
+  "atualizado_em": "14/12/2026 15:04:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 119406,
-    "total_farmacia": 37166,
-    "total_geral": 156572,
+    "total_farmacia": 37165,
+    "total_geral": 156571,
     "perto_de_terminar": 24,
     "zerados": 15
   },
@@ -149,19 +149,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 20,
-      "farmacia": 21,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 41,
+      "total": 40,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:04:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -175,7 +175,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 21
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
@@ -183,9 +183,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.1,
-      "total_saida_historica": 12,
-      "cobertura_dias": 406.6,
+      "media_diaria_saida": 0.11,
+      "total_saida_historica": 13,
+      "cobertura_dias": 366.2,
       "alerta_estoque": false
     },
     {
@@ -18190,6 +18190,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8216,
+      "item_id": 320,
+      "produto_nome": "Acebrofilina 10mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:04:51",
+      "item": "Acebrofilina 10mg/ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8215,
       "item_id": 380,
       "produto_nome": "OLEO MINERAL",
@@ -25672,21 +25687,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:53:44",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7715,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:53:40",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
