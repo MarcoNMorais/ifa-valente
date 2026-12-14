@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 16:54:30",
+  "atualizado_em": "14/12/2026 16:54:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 115964,
-    "total_farmacia": 37288,
-    "total_geral": 153252,
+    "total_farmacia": 37287,
+    "total_geral": 153251,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -17151,19 +17151,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 100,
-      "farmacia": 2,
+      "farmacia": 1,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 102,
+      "total": 101,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:14:31",
+      "atualizado_em": "2026-12-14 16:54:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -17177,7 +17177,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 1
         }
       ],
       "minimo_manual": 0,
@@ -17185,9 +17185,9 @@
       "previsao_20_dias": 178,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 8.85,
-      "total_saida_historica": 1098,
-      "cobertura_dias": 11.5,
+      "media_diaria_saida": 8.86,
+      "total_saida_historica": 1099,
+      "cobertura_dias": 11.4,
       "alerta_estoque": true
     },
     {
@@ -18135,6 +18135,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8402,
+      "item_id": 195,
+      "produto_nome": "Tira Reagente G-Tech",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:54:40",
+      "item": "Tira Reagente G-Tech",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8401,
       "item_id": 385,
@@ -25618,21 +25633,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:47:00",
       "item": "Dipirona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7902,
-      "item_id": 69,
-      "produto_nome": "Diclofenaco 25mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:46:51",
-      "item": "Diclofenaco 25mg",
       "usuario": "Leiliana"
     }
   ]
