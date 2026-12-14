@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:48:27",
+  "atualizado_em": "14/12/2026 15:48:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37451,
-    "total_geral": 153825,
+    "total_farmacia": 37411,
+    "total_geral": 153785,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -613,19 +613,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5000,
-      "farmacia": 485,
+      "farmacia": 445,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5485,
+      "total": 5445,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:41:35",
+      "atualizado_em": "2026-12-14 15:48:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -639,17 +639,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 485
+          "quantidade": 445
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1827,
-      "previsao_20_dias": 1827,
+      "minimo_alerta": 1835,
+      "previsao_20_dias": 1835,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 91.32,
-      "total_saida_historica": 9315,
-      "cobertura_dias": 60.1,
+      "media_diaria_saida": 91.72,
+      "total_saida_historica": 9355,
+      "cobertura_dias": 59.4,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8363,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:48:34",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8362,
       "item_id": 176,
       "produto_nome": "Gelco nº 24",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:55:45",
       "item": "Dipirona 500mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7861,
-      "item_id": 57,
-      "produto_nome": "Bromoprida 5mg",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:55:38",
-      "item": "Bromoprida 5mg",
       "usuario": "Assucena"
     }
   ]
