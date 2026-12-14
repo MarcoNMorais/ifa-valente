@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "14/12/2026 14:21:26",
+  "atualizado_em": "14/12/2026 14:21:39",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 424,
-    "total_almoxarifado": 95816,
+    "total_almoxarifado": 97016,
     "total_farmacia": 37293,
-    "total_geral": 133109,
-    "perto_de_terminar": 33,
+    "total_geral": 134309,
+    "perto_de_terminar": 32,
     "zerados": 16
   },
   "itens": [
@@ -5392,23 +5392,29 @@
       "nome": "Dipirona",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 0,
+      "almoxarifado": 1200,
       "farmacia": 620,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 620,
+      "total": 1820,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:21:37",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 1200
+        },
         {
           "local": "farmacia",
           "validade": "",
@@ -5423,8 +5429,8 @@
       "dias_historico": 124,
       "media_diaria_saida": 42.42,
       "total_saida_historica": 5260,
-      "cobertura_dias": 14.6,
-      "alerta_estoque": true
+      "cobertura_dias": 42.9,
+      "alerta_estoque": false
     },
     {
       "id": 28,
@@ -17983,6 +17989,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8104,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 1200,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:21:37",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8103,
       "item_id": 69,
       "produto_nome": "Diclofenaco 25mg",
@@ -25465,21 +25486,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:26:11",
       "item": "Agulha 25x8",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7604,
-      "item_id": 331,
-      "produto_nome": "Agulha 30x8",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-12-04",
-      "obs": "",
-      "criado_em": "2026-12-07 10:25:53",
-      "item": "Agulha 30x8",
       "usuario": "Assucena"
     }
   ]
