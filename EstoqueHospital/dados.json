@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:36:48",
+  "atualizado_em": "14/12/2026 14:37:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 104283,
+    "total_almoxarifado": 104583,
     "total_farmacia": 37293,
-    "total_geral": 141576,
+    "total_geral": 141876,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -710,20 +710,20 @@
       "nome": "Agulha 20x55",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1200,
+      "almoxarifado": 1500,
       "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1200,
+      "total": 1500,
       "minimo": 0,
       "validade": "",
       "lote": "",
-      "origem": "Carga Almoxerifado",
-      "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:37:03",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -731,7 +731,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1200
+          "quantidade": 1500
         }
       ],
       "minimo_manual": 0,
@@ -18126,6 +18126,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8146,
+      "item_id": 288,
+      "produto_nome": "Agulha 20x55",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 300,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:37:03",
+      "item": "Agulha 20x55",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8145,
       "item_id": 352,
       "produto_nome": "ABAIXADOR DE LINGUA PCT COM 100UN",
@@ -25608,21 +25623,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:32:28",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7643,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 60,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:32:20",
-      "item": "Seringa 5ml",
       "usuario": "Assucena"
     }
   ]
