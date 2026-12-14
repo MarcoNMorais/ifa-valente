@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:11:14",
+  "atualizado_em": "14/12/2026 15:11:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117891,
-    "total_farmacia": 38136,
-    "total_geral": 156027,
+    "total_farmacia": 38086,
+    "total_geral": 155977,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -13734,19 +13734,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5950,
-      "farmacia": 316,
+      "farmacia": 266,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6266,
+      "total": 6216,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:49:36",
+      "atualizado_em": "2026-12-14 15:11:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13760,17 +13760,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 376
+          "quantidade": 326
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1300,
-      "previsao_20_dias": 1300,
+      "minimo_alerta": 1308,
+      "previsao_20_dias": 1308,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 64.98,
-      "total_saida_historica": 8058,
-      "cobertura_dias": 96.4,
+      "media_diaria_saida": 65.39,
+      "total_saida_historica": 8108,
+      "cobertura_dias": 95.1,
       "alerta_estoque": false
     },
     {
@@ -18171,6 +18171,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8241,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:11:23",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8240,
       "item_id": 274,
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:57:58",
       "item": "Cloridrato tiamina 100mg/ml 1ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7740,
-      "item_id": 361,
-      "produto_nome": "AZITROMICINA COMPRIMIDO",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:57:39",
-      "item": "AZITROMICINA COMPRIMIDO",
       "usuario": "Assucena"
     }
   ]
