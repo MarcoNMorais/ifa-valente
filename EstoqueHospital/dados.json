@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:27:13",
+  "atualizado_em": "14/12/2026 15:27:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117373,
-    "total_farmacia": 37566,
+    "total_almoxarifado": 117365,
+    "total_farmacia": 37574,
     "total_geral": 154939,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -10613,8 +10613,8 @@
       "nome": "Luva de látex tam. M",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 156,
-      "farmacia": 3,
+      "almoxarifado": 148,
+      "farmacia": 11,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10626,7 +10626,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:17:58",
+      "atualizado_em": "2026-12-14 15:27:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10634,13 +10634,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 156
+          "quantidade": 148
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 14
         }
       ],
       "minimo_manual": 0,
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8293,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 8,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:27:46",
+      "item": "Luva de látex tam. M",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8292,
       "item_id": 294,
       "produto_nome": "Glicerina 12%",
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:35:21",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7791,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 10:35:13",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
