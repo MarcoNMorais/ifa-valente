@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:18:55",
+  "atualizado_em": "14/12/2026 15:21:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117689,
-    "total_farmacia": 37822,
+    "total_almoxarifado": 117673,
+    "total_farmacia": 37838,
     "total_geral": 155511,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -9938,8 +9938,8 @@
       "nome": "Lençol descartável papel",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 74,
-      "farmacia": 3,
+      "almoxarifado": 58,
+      "farmacia": 19,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -9951,7 +9951,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:08:46",
+      "atualizado_em": "2026-12-14 15:21:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9959,13 +9959,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 74
+          "quantidade": 58
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 22
         }
       ],
       "minimo_manual": 0,
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8267,
+      "item_id": 199,
+      "produto_nome": "Lençol descartável papel",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 16,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:21:53",
+      "item": "Lençol descartável papel",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8266,
       "item_id": 152,
       "produto_nome": "Atadura crepon nº 10",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:32:00",
       "item": "Cimetidina 150mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7767,
-      "item_id": 76,
-      "produto_nome": "Escopolamina + Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-08 10:25:47",
-      "item": "Escopolamina + Dipirona",
       "usuario": "Assucena"
     }
   ]
