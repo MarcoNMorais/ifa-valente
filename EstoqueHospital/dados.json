@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:04:53",
+  "atualizado_em": "14/12/2026 15:05:07",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 119406,
-    "total_farmacia": 37165,
-    "total_geral": 156571,
+    "total_farmacia": 37164,
+    "total_geral": 156570,
     "perto_de_terminar": 24,
     "zerados": 15
   },
@@ -281,19 +281,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 8,
-      "farmacia": 7,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 15,
+      "total": 14,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:05:05",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -307,7 +307,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 7
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
@@ -315,9 +315,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.01,
-      "total_saida_historica": 1,
-      "cobertura_dias": 1785.0,
+      "media_diaria_saida": 0.02,
+      "total_saida_historica": 2,
+      "cobertura_dias": 833.0,
       "alerta_estoque": false
     },
     {
@@ -18190,6 +18190,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8217,
+      "item_id": 303,
+      "produto_nome": "Acetilcisteína XRP",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:05:05",
+      "item": "Acetilcisteína XRP",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8216,
       "item_id": 320,
       "produto_nome": "Acebrofilina 10mg/ml",
@@ -25672,21 +25687,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:53:49",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7716,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:53:44",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
