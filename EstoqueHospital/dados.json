@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:49:31",
+  "atualizado_em": "14/12/2026 15:49:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37329,
-    "total_geral": 153703,
+    "total_farmacia": 37328,
+    "total_geral": 153702,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -7885,19 +7885,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 177,
-      "farmacia": 4,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 181,
+      "total": 180,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:49:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7911,7 +7911,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
@@ -7919,9 +7919,9 @@
       "previsao_20_dias": 5,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 0.23,
-      "total_saida_historica": 29,
-      "cobertura_dias": 773.9,
+      "media_diaria_saida": 0.24,
+      "total_saida_historica": 30,
+      "cobertura_dias": 744.0,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8370,
+      "item_id": 175,
+      "produto_nome": "Fita cirúrgica microporosa",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:49:40",
+      "item": "Fita cirúrgica microporosa",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8369,
       "item_id": 290,
       "produto_nome": "Metronidazol 100ml",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:57:05",
       "item": "Ácido Ascórbico 100mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7868,
-      "item_id": 167,
-      "produto_nome": "Sonda Foley nº 14 - 2 vias",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 3,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:56:42",
-      "item": "Sonda Foley nº 14 - 2 vias",
       "usuario": "Assucena"
     }
   ]
