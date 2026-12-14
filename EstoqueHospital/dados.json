@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:39:26",
+  "atualizado_em": "14/12/2026 14:39:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 108411,
+    "total_almoxarifado": 108471,
     "total_farmacia": 37293,
-    "total_geral": 145704,
+    "total_geral": 145764,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -2015,20 +2015,20 @@
       "nome": "Atadura gessada nº 10",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 300,
+      "almoxarifado": 360,
       "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 350,
+      "total": 410,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:39:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2036,7 +2036,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 300
+          "quantidade": 360
         },
         {
           "local": "farmacia",
@@ -2052,7 +2052,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 0.52,
       "total_saida_historica": 65,
-      "cobertura_dias": 667.7,
+      "cobertura_dias": 782.2,
       "alerta_estoque": false
     },
     {
@@ -18126,6 +18126,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8153,
+      "item_id": 196,
+      "produto_nome": "Atadura gessada nº 10",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:39:46",
+      "item": "Atadura gessada nº 10",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8152,
       "item_id": 151,
       "produto_nome": "Atadura crepon nº 15",
@@ -25608,21 +25623,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:33:26",
       "item": "Fio Nylon nº 2",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7650,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:33:18",
-      "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
     }
   ]
