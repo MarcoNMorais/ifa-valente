@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:41:00",
+  "atualizado_em": "14/12/2026 14:41:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 110457,
+    "total_almoxarifado": 110547,
     "total_farmacia": 37293,
-    "total_geral": 147750,
+    "total_geral": 147840,
     "perto_de_terminar": 25,
     "zerados": 15
   },
@@ -6484,20 +6484,20 @@
       "nome": "Esparadrapo 10x4,5",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 304,
+      "almoxarifado": 394,
       "farmacia": 29,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 333,
+      "total": 423,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:41:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6505,7 +6505,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 304
+          "quantidade": 394
         },
         {
           "local": "farmacia",
@@ -6521,7 +6521,7 @@
       "dias_historico": 119,
       "media_diaria_saida": 2.29,
       "total_saida_historica": 273,
-      "cobertura_dias": 145.2,
+      "cobertura_dias": 184.4,
       "alerta_estoque": false
     },
     {
@@ -18138,6 +18138,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8159,
+      "item_id": 276,
+      "produto_nome": "Esparadrapo 10x4,5",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 90,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:41:16",
+      "item": "Esparadrapo 10x4,5",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8158,
       "item_id": 154,
       "produto_nome": "Equipo fotossensível",
@@ -25620,21 +25635,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:34:31",
       "item": "Luva de látex tam. M",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7656,
-      "item_id": 376,
-      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:34:06",
-      "item": "LENÇOL DESCARTAVEL PAPEL",
       "usuario": "Assucena"
     }
   ]
