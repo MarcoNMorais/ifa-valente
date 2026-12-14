@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:10:42",
+  "atualizado_em": "14/12/2026 15:11:01",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 118141,
-    "total_farmacia": 37916,
+    "total_almoxarifado": 117891,
+    "total_farmacia": 38166,
     "total_geral": 156057,
     "perto_de_terminar": 26,
     "zerados": 15
@@ -13825,8 +13825,8 @@
       "nome": "Seringa 20ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 7450,
-      "farmacia": 15,
+      "almoxarifado": 7200,
+      "farmacia": 265,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13838,7 +13838,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:49:47",
+      "atualizado_em": "2026-12-14 15:10:59",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13846,13 +13846,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 7450
+          "quantidade": 7200
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 290
         }
       ],
       "minimo_manual": 0,
@@ -18171,6 +18171,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8239,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 250,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:10:59",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8238,
       "item_id": 390,
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:57:31",
       "item": "Luva P procedimento",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7738,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 6,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:57:24",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Assucena"
     }
   ]
