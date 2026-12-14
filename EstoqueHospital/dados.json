@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:13:21",
+  "atualizado_em": "14/12/2026 15:13:31",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117741,
-    "total_farmacia": 38161,
-    "total_geral": 155902,
+    "total_farmacia": 38159,
+    "total_geral": 155900,
     "perto_de_terminar": 26,
     "zerados": 15
   },
@@ -8597,19 +8597,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 77,
-      "farmacia": 18,
+      "farmacia": 16,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 95,
+      "total": 93,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:13:29",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8623,7 +8623,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 18
+          "quantidade": 16
         }
       ],
       "minimo_manual": 0,
@@ -8631,9 +8631,9 @@
       "previsao_20_dias": 7,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.31,
-      "total_saida_historica": 37,
-      "cobertura_dias": 305.5,
+      "media_diaria_saida": 0.33,
+      "total_saida_historica": 39,
+      "cobertura_dias": 283.8,
       "alerta_estoque": false
     },
     {
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8246,
+      "item_id": 294,
+      "produto_nome": "Glicerina 12%",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:13:29",
+      "item": "Glicerina 12%",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8245,
       "item_id": 185,
       "produto_nome": "Luva cirúrgica tam. 7,5",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:11:19",
       "item": "Dipirona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7746,
-      "item_id": 69,
-      "produto_nome": "Diclofenaco 25mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:11:09",
-      "item": "Diclofenaco 25mg",
       "usuario": "Leiliana"
     }
   ]
