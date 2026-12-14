@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:24:43",
+  "atualizado_em": "14/12/2026 15:25:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117373,
-    "total_farmacia": 37828,
-    "total_geral": 155201,
+    "total_farmacia": 37788,
+    "total_geral": 155161,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -665,19 +665,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1039,
-      "farmacia": 1246,
+      "farmacia": 1206,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2285,
+      "total": 2245,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:25:09",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -691,17 +691,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1246
+          "quantidade": 1206
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 104,
-      "previsao_20_dias": 104,
+      "minimo_alerta": 111,
+      "previsao_20_dias": 111,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 5.17,
-      "total_saida_historica": 615,
-      "cobertura_dias": 442.1,
+      "media_diaria_saida": 5.5,
+      "total_saida_historica": 655,
+      "cobertura_dias": 407.9,
       "alerta_estoque": false
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8280,
+      "item_id": 287,
+      "produto_nome": "Agulha 13x4,5",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:25:09",
+      "item": "Agulha 13x4,5",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8279,
       "item_id": 285,
       "produto_nome": "Agulha 30x7",
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:36:53",
       "item": "Polifix",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7796,
-      "item_id": 31,
-      "produto_nome": "Omeprazol 20mg comprimido",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 420,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-08 10:36:07",
-      "item": "Omeprazol 20mg comprimido",
       "usuario": "Assucena"
     }
   ]
