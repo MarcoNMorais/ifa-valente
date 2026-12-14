@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:07:20",
+  "atualizado_em": "14/12/2026 15:07:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 118621,
-    "total_farmacia": 37632,
+    "total_almoxarifado": 118321,
+    "total_farmacia": 37932,
     "total_geral": 156253,
     "perto_de_terminar": 26,
     "zerados": 15
@@ -3847,8 +3847,8 @@
       "nome": "Cetoprofeno IM 50mg",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 300,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 300,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -3860,21 +3860,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:19:11",
+      "atualizado_em": "2026-12-14 15:07:35",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 300
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 20
+          "quantidade": 320
         }
       ],
       "minimo_manual": 0,
@@ -18178,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8229,
+      "item_id": 61,
+      "produto_nome": "Cetoprofeno IM 50mg",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 300,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:07:35",
+      "item": "Cetoprofeno IM 50mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8228,
       "item_id": 55,
       "produto_nome": "Benzilpenicilina 1.200",
@@ -25660,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:55:18",
       "item": "Ferropurum 20mg/ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7728,
-      "item_id": 239,
-      "produto_nome": "Tramadol 50mg/ml 2ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:55:12",
-      "item": "Tramadol 50mg/ml 2ml",
       "usuario": "Assucena"
     }
   ]
