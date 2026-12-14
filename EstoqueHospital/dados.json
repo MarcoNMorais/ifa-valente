@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:13:13",
+  "atualizado_em": "14/12/2026 14:13:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 423,
-    "total_almoxarifado": 91713,
+    "total_almoxarifado": 91733,
     "total_farmacia": 37293,
-    "total_geral": 129006,
+    "total_geral": 129026,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -11347,20 +11347,20 @@
       "nome": "Metronidazol 250mg CPR",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 80,
+      "almoxarifado": 100,
       "farmacia": 10,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 90,
+      "total": 110,
       "minimo": 0,
       "validade": "03/27",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:13:27",
       "validade_mais_proxima": "03/27",
       "vencimento_mais_proximo": "03/27",
       "lotes_validade": [
@@ -11374,7 +11374,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 100
         }
       ],
       "minimo_manual": 0,
@@ -17844,6 +17844,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8075,
+      "item_id": 263,
+      "produto_nome": "Metronidazol 250mg CPR",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:13:27",
+      "item": "Metronidazol 250mg CPR",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8074,
       "item_id": 131,
@@ -25327,21 +25342,6 @@
       "obs": "",
       "criado_em": "2026-12-04 09:49:27",
       "item": "Salbutamol spray",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7575,
-      "item_id": 43,
-      "produto_nome": "Atenolol 50mg CPR",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-04 09:49:16",
-      "item": "Atenolol 50mg CPR",
       "usuario": "Leiliana"
     }
   ]
