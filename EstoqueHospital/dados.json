@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:29:13",
+  "atualizado_em": "14/12/2026 15:29:35",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117365,
-    "total_farmacia": 37455,
+    "total_almoxarifado": 117317,
+    "total_farmacia": 37503,
     "total_geral": 154820,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -16367,8 +16367,8 @@
       "nome": "Soro fisiológico 250ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 2008,
-      "farmacia": 1,
+      "almoxarifado": 1960,
+      "farmacia": 49,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16380,7 +16380,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:29:11",
+      "atualizado_em": "2026-12-14 15:29:33",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16394,7 +16394,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 49
+          "quantidade": 97
         }
       ],
       "minimo_manual": 0,
@@ -18165,6 +18165,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8300,
+      "item_id": 203,
+      "produto_nome": "Soro fisiológico 250ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:29:33",
+      "item": "Soro fisiológico 250ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8299,
       "item_id": 203,
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:36:34",
       "item": "Equipo fotossensível",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7799,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 10:36:28",
-      "item": "Equipo macrogotas",
       "usuario": "Assucena"
     }
   ]
