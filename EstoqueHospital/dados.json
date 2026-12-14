@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:39:27",
+  "atualizado_em": "14/12/2026 15:39:50",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 117297,
-    "total_farmacia": 37010,
+    "total_almoxarifado": 117058,
+    "total_farmacia": 37249,
     "total_geral": 154307,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -11521,8 +11521,8 @@
       "nome": "Metronidazol 100ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 239,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 239,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -11534,21 +11534,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:29:20",
+      "atualizado_em": "2026-12-14 15:39:48",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 239
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 241
         }
       ],
       "minimo_manual": 0,
@@ -18165,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8316,
+      "item_id": 290,
+      "produto_nome": "Metronidazol 100ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 239,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:39:48",
+      "item": "Metronidazol 100ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8315,
       "item_id": 60,
@@ -25648,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:38:49",
       "item": "Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7816,
-      "item_id": 98,
-      "produto_nome": "Scalp nº 23",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 10:38:42",
-      "item": "Scalp nº 23",
       "usuario": "Assucena"
     }
   ]
