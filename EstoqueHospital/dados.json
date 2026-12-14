@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:33:01",
+  "atualizado_em": "14/12/2026 15:33:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117317,
-    "total_farmacia": 37502,
-    "total_geral": 154819,
+    "total_farmacia": 37496,
+    "total_geral": 154813,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -8591,19 +8591,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 77,
-      "farmacia": 14,
+      "farmacia": 8,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 91,
+      "total": 85,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:27:11",
+      "atualizado_em": "2026-12-14 15:33:10",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8617,17 +8617,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 14
+          "quantidade": 8
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 7,
-      "previsao_20_dias": 7,
+      "minimo_alerta": 8,
+      "previsao_20_dias": 8,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.34,
-      "total_saida_historica": 41,
-      "cobertura_dias": 264.1,
+      "media_diaria_saida": 0.39,
+      "total_saida_historica": 47,
+      "cobertura_dias": 215.2,
       "alerta_estoque": false
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8302,
+      "item_id": 294,
+      "produto_nome": "Glicerina 12%",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:33:10",
+      "item": "Glicerina 12%",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8301,
       "item_id": 180,
       "produto_nome": "Luva de látex tam. P",
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-08 10:37:00",
       "item": "Cateter tipo óculos adulto",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7801,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 10:36:44",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
