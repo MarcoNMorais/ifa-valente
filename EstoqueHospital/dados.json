@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:52:16",
+  "atualizado_em": "14/12/2026 14:52:44",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 119557,
+    "total_almoxarifado": 119581,
     "total_farmacia": 37293,
-    "total_geral": 156850,
+    "total_geral": 156874,
     "perto_de_terminar": 24,
     "zerados": 15
   },
@@ -5871,20 +5871,20 @@
       "nome": "Eletrodo ECG descartável",
       "tipo": "Material",
       "unidade": "Pacote",
-      "almoxarifado": 1700,
+      "almoxarifado": 1724,
       "farmacia": 1,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1701,
+      "total": 1725,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:52:42",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5892,7 +5892,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1700
+          "quantidade": 1724
         },
         {
           "local": "farmacia",
@@ -5908,7 +5908,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 30.96,
       "total_saida_historica": 3839,
-      "cobertura_dias": 54.9,
+      "cobertura_dias": 55.7,
       "alerta_estoque": false
     },
     {
@@ -18156,6 +18156,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8191,
+      "item_id": 163,
+      "produto_nome": "Eletrodo ECG descartável",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:52:42",
+      "item": "Eletrodo ECG descartável",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8190,
       "item_id": 402,
       "produto_nome": "KIT ACESSO CENTRAL",
@@ -25638,21 +25653,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:49:31",
       "item": "Ceftriaxona 1g",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7689,
-      "item_id": 244,
-      "produto_nome": "Dexclorfeniramina 0,4mg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-06",
-      "obs": "",
-      "criado_em": "2026-12-07 10:49:23",
-      "item": "Dexclorfeniramina 0,4mg/ml",
       "usuario": "Assucena"
     }
   ]
