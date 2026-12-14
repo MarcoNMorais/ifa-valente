@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 16:41:58",
+  "atualizado_em": "14/12/2026 16:42:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 116024,
-    "total_farmacia": 37257,
+    "total_almoxarifado": 115964,
+    "total_farmacia": 37317,
     "total_geral": 153281,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -6150,8 +6150,8 @@
       "nome": "Equipo fotossensível",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 60,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6163,21 +6163,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:40:58",
+      "atualizado_em": "2026-12-14 16:42:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 60
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 62
         }
       ],
       "minimo_manual": 0,
@@ -18142,6 +18136,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8395,
+      "item_id": 154,
+      "produto_nome": "Equipo fotossensível",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:42:20",
+      "item": "Equipo fotossensível",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8394,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25625,21 +25634,6 @@
       "criado_em": "2026-12-09 16:45:38",
       "item": "Coletor de urina 100ml",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 7895,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 11:51:52",
-      "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Assucena"
     }
   ]
 }
