@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 16:39:24",
+  "atualizado_em": "14/12/2026 16:39:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116374,
-    "total_farmacia": 37262,
-    "total_geral": 153636,
+    "total_farmacia": 37232,
+    "total_geral": 153606,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -613,19 +613,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5000,
-      "farmacia": 445,
+      "farmacia": 415,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5445,
+      "total": 5415,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:48:34",
+      "atualizado_em": "2026-12-14 16:39:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -639,17 +639,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 445
+          "quantidade": 415
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1835,
-      "previsao_20_dias": 1835,
+      "minimo_alerta": 1841,
+      "previsao_20_dias": 1841,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 91.72,
-      "total_saida_historica": 9355,
-      "cobertura_dias": 59.4,
+      "media_diaria_saida": 92.01,
+      "total_saida_historica": 9385,
+      "cobertura_dias": 58.9,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8381,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:39:34",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8380,
       "item_id": 97,
       "produto_nome": "Scalp nº 19",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:58:44",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7879,
-      "item_id": 331,
-      "produto_nome": "Agulha 30x8",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:58:37",
-      "item": "Agulha 30x8",
       "usuario": "Assucena"
     }
   ]
