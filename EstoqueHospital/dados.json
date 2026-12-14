@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:18:34",
+  "atualizado_em": "14/12/2026 15:18:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 117689,
-    "total_farmacia": 37838,
-    "total_geral": 155527,
+    "total_farmacia": 37834,
+    "total_geral": 155523,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -10692,7 +10692,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 41
+          "quantidade": 140
         }
       ],
       "minimo_manual": 0,
@@ -16604,19 +16604,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 148,
-      "farmacia": 39,
+      "farmacia": 35,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 187,
+      "total": 183,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:01:53",
+      "atualizado_em": "2026-12-14 15:18:45",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16630,17 +16630,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 39
+          "quantidade": 35
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 135,
-      "previsao_20_dias": 135,
+      "minimo_alerta": 136,
+      "previsao_20_dias": 136,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 6.75,
-      "total_saida_historica": 837,
-      "cobertura_dias": 27.7,
+      "media_diaria_saida": 6.78,
+      "total_saida_historica": 841,
+      "cobertura_dias": 27.0,
       "alerta_estoque": false
     },
     {
@@ -18171,6 +18171,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8265,
+      "item_id": 201,
+      "produto_nome": "Soro Ringer Lactato 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 4,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:18:45",
+      "item": "Soro Ringer Lactato 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8264,
       "item_id": 180,
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 16:50:26",
       "item": "Atadura gessada nº 10",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7765,
-      "item_id": 195,
-      "produto_nome": "Tira Reagente G-Tech",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 16:14:31",
-      "item": "Tira Reagente G-Tech",
       "usuario": "Leiliana"
     }
   ]
