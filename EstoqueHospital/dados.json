@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 15:04:32",
+  "atualizado_em": "14/12/2026 15:04:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 119406,
-    "total_farmacia": 37167,
-    "total_geral": 156573,
+    "total_farmacia": 37166,
+    "total_geral": 156572,
     "perto_de_terminar": 24,
     "zerados": 15
   },
@@ -12479,19 +12479,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 32,
-      "farmacia": 1,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 33,
+      "total": 32,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:13:51",
+      "atualizado_em": "2026-12-14 15:04:41",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12500,12 +12500,6 @@
           "validade": "",
           "lote": "",
           "quantidade": 32
-        },
-        {
-          "local": "farmacia",
-          "validade": "",
-          "lote": "",
-          "quantidade": 1
         }
       ],
       "minimo_manual": 0,
@@ -12513,9 +12507,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 102,
-      "media_diaria_saida": 0.14,
-      "total_saida_historica": 14,
-      "cobertura_dias": 240.4,
+      "media_diaria_saida": 0.15,
+      "total_saida_historica": 15,
+      "cobertura_dias": 217.6,
       "alerta_estoque": false
     },
     {
@@ -18195,6 +18189,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8215,
+      "item_id": 380,
+      "produto_nome": "OLEO MINERAL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:04:41",
+      "item": "OLEO MINERAL",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8214,
       "item_id": 36,
@@ -25678,21 +25687,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:53:40",
       "item": "Seringa 20ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7714,
-      "item_id": 377,
-      "produto_nome": "LORATADINA SUSPENSÃO",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:53:33",
-      "item": "LORATADINA SUSPENSÃO",
       "usuario": "Assucena"
     }
   ]
