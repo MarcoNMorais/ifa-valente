@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:08:08",
+  "atualizado_em": "14/12/2026 15:08:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 118321,
-    "total_farmacia": 37864,
+    "total_almoxarifado": 118141,
+    "total_farmacia": 38044,
     "total_geral": 156185,
     "perto_de_terminar": 26,
     "zerados": 15
@@ -406,8 +406,8 @@
       "nome": "ACIDO ASCORBICO",
       "tipo": "Medicamento",
       "unidade": "Ampola",
-      "almoxarifado": 180,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 180,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -419,12 +419,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:16:59",
+      "atualizado_em": "2026-12-14 15:08:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 180
@@ -18172,6 +18172,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8233,
+      "item_id": 384,
+      "produto_nome": "ACIDO ASCORBICO",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 180,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:08:23",
+      "item": "ACIDO ASCORBICO",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8232,
       "item_id": 387,
       "produto_nome": "HIDROCORTIZONA 500MG",
@@ -25654,21 +25669,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:55:52",
       "item": "Atenolol 25mg CPR",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7732,
-      "item_id": 24,
-      "produto_nome": "AAS",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:55:37",
-      "item": "AAS",
       "usuario": "Assucena"
     }
   ]
