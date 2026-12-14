@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:06:11",
+  "atualizado_em": "14/12/2026 15:06:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 119106,
-    "total_farmacia": 37262,
+    "total_almoxarifado": 118686,
+    "total_farmacia": 37682,
     "total_geral": 156368,
     "perto_de_terminar": 25,
     "zerados": 15
@@ -12604,8 +12604,8 @@
       "nome": "Ondansetrona 2mg/ml 2ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 420,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 420,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -12617,21 +12617,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:20:56",
+      "atualizado_em": "2026-12-14 15:06:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 420
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 450
         }
       ],
       "minimo_manual": 0,
@@ -18183,6 +18177,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8224,
+      "item_id": 238,
+      "produto_nome": "Ondansetrona 2mg/ml 2ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 420,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:06:22",
+      "item": "Ondansetrona 2mg/ml 2ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8223,
       "item_id": 66,
@@ -25666,21 +25675,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:54:37",
       "item": "Soro fisiológico 500ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7723,
-      "item_id": 291,
-      "produto_nome": "Cateter tipo óculos adulto",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:54:30",
-      "item": "Cateter tipo óculos adulto",
       "usuario": "Assucena"
     }
   ]
