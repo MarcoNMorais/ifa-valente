@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:41:17",
+  "atualizado_em": "14/12/2026 14:41:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 110547,
+    "total_almoxarifado": 110607,
     "total_farmacia": 37293,
-    "total_geral": 147840,
+    "total_geral": 147900,
     "perto_de_terminar": 25,
     "zerados": 15
   },
@@ -5561,23 +5561,29 @@
       "nome": "Dispositivo intravenoso Gelco nº 14",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 0,
+      "almoxarifado": 60,
       "farmacia": 37,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 37,
+      "total": 97,
       "minimo": 0,
       "validade": "",
       "lote": "",
-      "origem": "Carga inicial Farmácia",
-      "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:41:27",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 60
+        },
         {
           "local": "farmacia",
           "validade": "",
@@ -5592,7 +5598,7 @@
       "dias_historico": 124,
       "media_diaria_saida": 0.69,
       "total_saida_historica": 85,
-      "cobertura_dias": 54.0,
+      "cobertura_dias": 141.5,
       "alerta_estoque": false
     },
     {
@@ -18138,6 +18144,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8160,
+      "item_id": 179,
+      "produto_nome": "Dispositivo intravenoso Gelco nº 14",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:41:27",
+      "item": "Dispositivo intravenoso Gelco nº 14",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8159,
       "item_id": 276,
       "produto_nome": "Esparadrapo 10x4,5",
@@ -25620,21 +25641,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:34:38",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7657,
-      "item_id": 181,
-      "produto_nome": "Luva de látex tam. M",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:34:31",
-      "item": "Luva de látex tam. M",
       "usuario": "Assucena"
     }
   ]
