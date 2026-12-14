@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:43:22",
+  "atualizado_em": "14/12/2026 15:43:39",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 116849,
-    "total_farmacia": 37243,
+    "total_almoxarifado": 116829,
+    "total_farmacia": 37263,
     "total_geral": 154092,
     "perto_de_terminar": 27,
     "zerados": 15
@@ -9806,8 +9806,8 @@
       "nome": "Lactulose solução",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 80,
-      "farmacia": 0,
+      "almoxarifado": 60,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -9819,7 +9819,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 15:43:37",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9827,7 +9827,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 60
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
@@ -18154,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8336,
+      "item_id": 241,
+      "produto_nome": "Lactulose solução",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:43:37",
+      "item": "Lactulose solução",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8335,
       "item_id": 256,
       "produto_nome": "Simeticona gotas",
@@ -25636,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-08 15:58:41",
       "item": "Cetoprofeno EV 100mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7836,
-      "item_id": 55,
-      "produto_nome": "Benzilpenicilina 1.200",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 12,
-      "responsavel": "Leiliana",
-      "data": "2026-12-08",
-      "obs": "",
-      "criado_em": "2026-12-08 15:58:31",
-      "item": "Benzilpenicilina 1.200",
       "usuario": "Leiliana"
     }
   ]
