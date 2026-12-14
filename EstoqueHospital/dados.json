@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:36:11",
+  "atualizado_em": "14/12/2026 14:36:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 425,
-    "total_almoxarifado": 104227,
+    "total_almoxarifado": 104277,
     "total_farmacia": 37293,
-    "total_geral": 141520,
+    "total_geral": 141570,
     "perto_de_terminar": 27,
     "zerados": 16
   },
@@ -3611,20 +3611,20 @@
       "nome": "Cefepima 1g pó injetável",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 0,
+      "almoxarifado": 50,
       "farmacia": 51,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 51,
+      "total": 101,
       "minimo": 0,
       "validade": "09/26",
       "lote": "",
-      "origem": "Carga Farmácia 227-288",
-      "obs": "Importação Farmácia 227-288",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "origem": "Entrada externa",
+      "obs": "",
+      "atualizado_em": "2026-12-14 14:36:22",
       "validade_mais_proxima": "09/26",
       "vencimento_mais_proximo": "09/26",
       "lotes_validade": [
@@ -3639,6 +3639,12 @@
           "validade": "09/27",
           "lote": "",
           "quantidade": 38
+        },
+        {
+          "local": "almoxarifado",
+          "validade": "",
+          "lote": "",
+          "quantidade": 50
         }
       ],
       "minimo_manual": 0,
@@ -3648,7 +3654,7 @@
       "dias_historico": 119,
       "media_diaria_saida": 0.1,
       "total_saida_historica": 12,
-      "cobertura_dias": 505.8,
+      "cobertura_dias": 1001.6,
       "alerta_estoque": false
     },
     {
@@ -18113,6 +18119,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8144,
+      "item_id": 236,
+      "produto_nome": "Cefepima 1g pó injetável",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:36:22",
+      "item": "Cefepima 1g pó injetável",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8143,
       "item_id": 225,
       "produto_nome": "Meropenem 1g",
@@ -25595,21 +25616,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:32:02",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7641,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-05",
-      "obs": "",
-      "criado_em": "2026-12-07 10:31:55",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Assucena"
     }
   ]
