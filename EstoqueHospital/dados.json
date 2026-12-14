@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 14:13:29",
+  "atualizado_em": "14/12/2026 14:13:39",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 423,
-    "total_almoxarifado": 91733,
+    "total_almoxarifado": 91753,
     "total_farmacia": 37293,
-    "total_geral": 129026,
+    "total_geral": 129046,
     "perto_de_terminar": 44,
     "zerados": 20
   },
@@ -11844,20 +11844,20 @@
       "nome": "NIMESULIDA COMP",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 110,
+      "almoxarifado": 130,
       "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 110,
+      "total": 130,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 14:13:37",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -11865,7 +11865,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 130
         }
       ],
       "minimo_manual": 0,
@@ -17844,6 +17844,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8076,
+      "item_id": 379,
+      "produto_nome": "NIMESULIDA COMP",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 14:13:37",
+      "item": "NIMESULIDA COMP",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8075,
       "item_id": 263,
@@ -25327,21 +25342,6 @@
       "obs": "",
       "criado_em": "2026-12-04 09:49:37",
       "item": "Ibuprofeno gotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7576,
-      "item_id": 252,
-      "produto_nome": "Salbutamol spray",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-03",
-      "obs": "",
-      "criado_em": "2026-12-04 09:49:27",
-      "item": "Salbutamol spray",
       "usuario": "Leiliana"
     }
   ]
