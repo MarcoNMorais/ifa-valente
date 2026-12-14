@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 14:53:56",
+  "atualizado_em": "14/12/2026 15:00:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 119617,
-    "total_farmacia": 37293,
+    "total_almoxarifado": 119427,
+    "total_farmacia": 37483,
     "total_geral": 156910,
     "perto_de_terminar": 24,
     "zerados": 15
@@ -4541,8 +4541,8 @@
       "nome": "Cloridrato de Metoclopramida",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 190,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 190,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -4554,12 +4554,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:29:06",
+      "atualizado_em": "2026-12-14 15:00:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 190
@@ -18196,6 +18196,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8194,
+      "item_id": 86,
+      "produto_nome": "Cloridrato de Metoclopramida",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 190,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:00:21",
+      "item": "Cloridrato de Metoclopramida",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8193,
       "item_id": 426,
       "produto_nome": "cateter tipo oculos inf",
@@ -25678,21 +25693,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:50:03",
       "item": "Escopolamina + Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7692,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-06",
-      "obs": "",
-      "criado_em": "2026-12-07 10:49:48",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
