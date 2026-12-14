@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 16:40:43",
+  "atualizado_em": "14/12/2026 16:40:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 116024,
-    "total_farmacia": 37482,
-    "total_geral": 153506,
+    "total_farmacia": 37452,
+    "total_geral": 153476,
     "perto_de_terminar": 27,
     "zerados": 15
   },
@@ -5446,19 +5446,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 560,
+      "farmacia": 530,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1760,
+      "total": 1730,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:46:26",
+      "atualizado_em": "2026-12-14 16:40:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5472,17 +5472,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 640
+          "quantidade": 610
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 859,
-      "previsao_20_dias": 859,
+      "minimo_alerta": 863,
+      "previsao_20_dias": 863,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 42.9,
-      "total_saida_historica": 5320,
-      "cobertura_dias": 41.0,
+      "media_diaria_saida": 43.15,
+      "total_saida_historica": 5350,
+      "cobertura_dias": 40.1,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8388,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:40:53",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8387,
       "item_id": 69,
       "produto_nome": "Diclofenaco 25mg",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-09 10:59:33",
       "item": "Luva cirúrgica tam. 7,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7886,
-      "item_id": 184,
-      "produto_nome": "Luva cirúrgica tam. 7",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 10:59:27",
-      "item": "Luva cirúrgica tam. 7",
       "usuario": "Assucena"
     }
   ]
