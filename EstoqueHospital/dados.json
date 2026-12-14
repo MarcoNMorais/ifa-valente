@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 16:54:42",
+  "atualizado_em": "14/12/2026 16:54:50",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 115964,
-    "total_farmacia": 37287,
-    "total_geral": 153251,
+    "total_farmacia": 37286,
+    "total_geral": 153250,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -5096,19 +5096,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 9,
-      "farmacia": 3,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 12,
+      "total": 11,
       "minimo": 0,
       "validade": "09/27",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-14 16:54:48",
       "validade_mais_proxima": "09/27",
       "vencimento_mais_proximo": "09/27",
       "lotes_validade": [
@@ -5116,7 +5116,7 @@
           "local": "farmacia",
           "validade": "09/27",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 2
         },
         {
           "local": "almoxarifado",
@@ -5130,9 +5130,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.01,
-      "total_saida_historica": 1,
-      "cobertura_dias": 1428.0,
+      "media_diaria_saida": 0.02,
+      "total_saida_historica": 2,
+      "cobertura_dias": 654.5,
       "alerta_estoque": false
     },
     {
@@ -18136,6 +18136,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8403,
+      "item_id": 251,
+      "produto_nome": "Dexclorfeniramina + Betametasona XPE",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 16:54:48",
+      "item": "Dexclorfeniramina + Betametasona XPE",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8402,
       "item_id": 195,
       "produto_nome": "Tira Reagente G-Tech",
@@ -25618,21 +25633,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:47:42",
       "item": "Soro fisiológico 100ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7903,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:47:00",
-      "item": "Dipirona",
       "usuario": "Leiliana"
     }
   ]
