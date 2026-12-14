@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "14/12/2026 15:05:48",
+  "atualizado_em": "14/12/2026 15:05:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 119406,
-    "total_farmacia": 37072,
+    "total_almoxarifado": 119106,
+    "total_farmacia": 37372,
     "total_geral": 156478,
     "perto_de_terminar": 24,
     "zerados": 15
@@ -4907,8 +4907,8 @@
       "nome": "Complexo B",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 300,
-      "farmacia": 10,
+      "almoxarifado": 0,
+      "farmacia": 310,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -4920,21 +4920,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 14:30:01",
+      "atualizado_em": "2026-12-14 15:05:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 300
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 310
         }
       ],
       "minimo_manual": 0,
@@ -18190,6 +18184,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8222,
+      "item_id": 66,
+      "produto_nome": "Complexo B",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 300,
+      "responsavel": "Leiliana",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-14 15:05:57",
+      "item": "Complexo B",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8221,
       "item_id": 329,
       "produto_nome": "Polifix",
@@ -25672,21 +25681,6 @@
       "obs": "",
       "criado_em": "2026-12-07 10:54:23",
       "item": "Polifix",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7721,
-      "item_id": 153,
-      "produto_nome": "Atadura crepon nº 20",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 12,
-      "responsavel": "Assucena",
-      "data": "2026-12-07",
-      "obs": "",
-      "criado_em": "2026-12-07 10:54:14",
-      "item": "Atadura crepon nº 20",
       "usuario": "Assucena"
     }
   ]
