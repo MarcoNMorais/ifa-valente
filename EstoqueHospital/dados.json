@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 10:42:46",
+  "atualizado_em": "15/12/2026 10:42:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 114292,
-    "total_farmacia": 39199,
+    "total_almoxarifado": 113492,
+    "total_farmacia": 39999,
     "total_geral": 153491,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -830,8 +830,8 @@
       "nome": "Agulha 30x7",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 16100,
-      "farmacia": 100,
+      "almoxarifado": 15300,
+      "farmacia": 900,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -843,7 +843,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:41:55",
+      "atualizado_em": "2026-12-15 10:42:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -851,13 +851,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 16100
+          "quantidade": 15300
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 100
+          "quantidade": 900
         }
       ],
       "minimo_manual": 0,
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8423,
+      "item_id": 285,
+      "produto_nome": "Agulha 30x7",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 800,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:42:53",
+      "item": "Agulha 30x7",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8422,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:36:24",
       "item": "LIDOCAINA S/ VASO",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7923,
-      "item_id": 76,
-      "produto_nome": "Escopolamina + Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:36:15",
-      "item": "Escopolamina + Dipirona",
       "usuario": "Assucena"
     }
   ]
