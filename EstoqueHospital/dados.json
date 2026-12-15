@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 10:39:51",
+  "atualizado_em": "15/12/2026 10:39:57",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115256,
-    "total_farmacia": 38205,
+    "total_almoxarifado": 115206,
+    "total_farmacia": 38255,
     "total_geral": 153461,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -10497,8 +10497,8 @@
       "nome": "Luva cirúrgica tam. 8",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 250,
-      "farmacia": 0,
+      "almoxarifado": 200,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10510,7 +10510,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 13:59:32",
+      "atualizado_em": "2026-12-15 10:39:55",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10518,13 +10518,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 270
+          "quantidade": 220
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8417,
+      "item_id": 186,
+      "produto_nome": "Luva cirúrgica tam. 8",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:39:55",
+      "item": "Luva cirúrgica tam. 8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8416,
       "item_id": 185,
       "produto_nome": "Luva cirúrgica tam. 7,5",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:49:59",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7917,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 9,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:49:49",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Leiliana"
     }
   ]
