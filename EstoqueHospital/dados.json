@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 09:08:44",
+  "atualizado_em": "15/12/2026 09:28:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115982,
-    "total_farmacia": 37286,
+    "total_almoxarifado": 115486,
+    "total_farmacia": 37782,
     "total_geral": 153268,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -3710,8 +3710,8 @@
       "nome": "Ceftriaxona 1g",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 496,
-      "farmacia": 81,
+      "almoxarifado": 0,
+      "farmacia": 577,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -3723,21 +3723,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido do psf valilandia ",
-      "atualizado_em": "2026-12-15 09:08:42",
+      "atualizado_em": "2026-12-15 09:28:47",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 496
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 91
+          "quantidade": 587
         }
       ],
       "minimo_manual": 0,
@@ -18136,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8405,
+      "item_id": 59,
+      "produto_nome": "Ceftriaxona 1g",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 496,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 09:28:47",
+      "item": "Ceftriaxona 1g",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8404,
       "item_id": 59,
       "produto_nome": "Ceftriaxona 1g",
@@ -25618,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:48:05",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7905,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:47:54",
-      "item": "Seringa 20ml",
       "usuario": "Leiliana"
     }
   ]
