@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 15:56:21",
+  "atualizado_em": "15/12/2026 15:56:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112717,
-    "total_farmacia": 39929,
-    "total_geral": 152646,
+    "total_farmacia": 39905,
+    "total_geral": 152622,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -16372,19 +16372,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 352,
-      "farmacia": 24,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 376,
+      "total": 352,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-15 10:53:14",
+      "atualizado_em": "2026-12-15 15:56:31",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16398,17 +16398,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 38
+          "quantidade": 14
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 212,
-      "previsao_20_dias": 212,
+      "minimo_alerta": 216,
+      "previsao_20_dias": 216,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 10.58,
-      "total_saida_historica": 1323,
-      "cobertura_dias": 35.5,
+      "media_diaria_saida": 10.78,
+      "total_saida_historica": 1347,
+      "cobertura_dias": 32.7,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8481,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 15:56:31",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8480,
       "item_id": 220,
@@ -25607,21 +25622,6 @@
       "criado_em": "2026-12-10 16:00:31",
       "item": "Adenosina 3mg/ml 2ml",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 7981,
-      "item_id": 163,
-      "produto_nome": "Eletrodo ECG descartável",
-      "tipo": "Farmácia para CEMES",
-      "origem": "Farmácia",
-      "destino": "CEMES",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 11:28:02",
-      "item": "Eletrodo ECG descartável",
-      "usuario": "Assucena"
     }
   ]
 }
