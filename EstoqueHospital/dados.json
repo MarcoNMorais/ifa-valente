@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 09:33:22",
+  "atualizado_em": "15/12/2026 09:33:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115506,
-    "total_farmacia": 37881,
+    "total_almoxarifado": 115426,
+    "total_farmacia": 37961,
     "total_geral": 153387,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -8170,8 +8170,8 @@
       "nome": "Furosemida",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 80,
-      "farmacia": 190,
+      "almoxarifado": 0,
+      "farmacia": 270,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -8183,21 +8183,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido psf valilandia ",
-      "atualizado_em": "2026-12-15 09:33:20",
+      "atualizado_em": "2026-12-15 09:33:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 80
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 190
+          "quantidade": 270
         }
       ],
       "minimo_manual": 0,
@@ -18130,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8413,
+      "item_id": 78,
+      "produto_nome": "Furosemida",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 80,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 09:33:28",
+      "item": "Furosemida",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8412,
       "item_id": 78,
       "produto_nome": "Furosemida",
@@ -25612,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:49:20",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7913,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 16,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:49:09",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Leiliana"
     }
   ]
