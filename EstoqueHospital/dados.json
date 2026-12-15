@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 15:56:34",
+  "atualizado_em": "15/12/2026 15:57:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112717,
-    "total_farmacia": 39905,
+    "total_almoxarifado": 112703,
+    "total_farmacia": 39919,
     "total_geral": 152622,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -16371,8 +16371,8 @@
       "nome": "Soro fisiológico 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 352,
-      "farmacia": 0,
+      "almoxarifado": 338,
+      "farmacia": 14,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16384,7 +16384,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-15 15:56:31",
+      "atualizado_em": "2026-12-15 15:57:10",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16392,13 +16392,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 400
+          "quantidade": 386
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 14
+          "quantidade": 28
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8482,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 14,
+      "responsavel": "Leiliana",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 15:57:10",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8481,
       "item_id": 204,
@@ -25605,21 +25620,6 @@
       "data": "2026-12-10",
       "obs": "",
       "criado_em": "2026-12-10 16:00:40",
-      "item": "Adenosina 3mg/ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7982,
-      "item_id": 14,
-      "produto_nome": "Adenosina 3mg/ml 2ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-10",
-      "obs": "",
-      "criado_em": "2026-12-10 16:00:31",
       "item": "Adenosina 3mg/ml 2ml",
       "usuario": "Leiliana"
     }
