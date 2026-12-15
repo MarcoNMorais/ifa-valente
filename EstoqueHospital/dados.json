@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 10:52:36",
+  "atualizado_em": "15/12/2026 10:52:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112892,
-    "total_farmacia": 40225,
-    "total_geral": 153117,
+    "total_farmacia": 40200,
+    "total_geral": 153092,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -6191,19 +6191,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1825,
-      "farmacia": 100,
+      "farmacia": 75,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1925,
+      "total": 1900,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-15 10:52:34",
+      "atualizado_em": "2026-12-15 10:52:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6217,17 +6217,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 125
+          "quantidade": 100
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1028,
-      "previsao_20_dias": 1028,
+      "minimo_alerta": 1032,
+      "previsao_20_dias": 1032,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 51.4,
-      "total_saida_historica": 6425,
-      "cobertura_dias": 37.5,
+      "media_diaria_saida": 51.6,
+      "total_saida_historica": 6450,
+      "cobertura_dias": 36.8,
       "alerta_estoque": false
     },
     {
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8448,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 10:52:44",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8446,
       "item_id": 102,
       "produto_nome": "Seringa 5ml",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:39:43",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7948,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:39:39",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
