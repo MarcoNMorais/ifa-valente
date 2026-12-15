@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 15:54:38",
+  "atualizado_em": "15/12/2026 15:54:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112717,
-    "total_farmacia": 40156,
-    "total_geral": 152873,
+    "total_farmacia": 40126,
+    "total_geral": 152843,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -5044,19 +5044,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 800,
+      "farmacia": 770,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2000,
+      "total": 1970,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 16:40:34",
+      "atualizado_em": "2026-12-15 15:54:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5070,17 +5070,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 820
+          "quantidade": 790
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 556,
-      "previsao_20_dias": 556,
+      "minimo_alerta": 560,
+      "previsao_20_dias": 560,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 27.76,
-      "total_saida_historica": 3470,
-      "cobertura_dias": 72.0,
+      "media_diaria_saida": 28.0,
+      "total_saida_historica": 3500,
+      "cobertura_dias": 70.4,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8471,
+      "item_id": 68,
+      "produto_nome": "Dexametasona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 15:54:46",
+      "item": "Dexametasona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8470,
       "item_id": 59,
       "produto_nome": "Ceftriaxona 1g",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:43:15",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7971,
-      "item_id": 398,
-      "produto_nome": "MASCARA DESCARTAVEL",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:42:59",
-      "item": "MASCARA DESCARTAVEL",
       "usuario": "Assucena"
     }
   ]
