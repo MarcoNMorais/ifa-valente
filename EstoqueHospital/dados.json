@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 16:01:50",
+  "atualizado_em": "15/12/2026 16:01:58",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112653,
-    "total_farmacia": 39944,
+    "total_almoxarifado": 112629,
+    "total_farmacia": 39968,
     "total_geral": 152597,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -16371,8 +16371,8 @@
       "nome": "Soro fisiológico 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 338,
-      "farmacia": 8,
+      "almoxarifado": 314,
+      "farmacia": 32,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16384,7 +16384,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-15 15:57:19",
+      "atualizado_em": "2026-12-15 16:01:56",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16392,13 +16392,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 386
+          "quantidade": 362
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 22
+          "quantidade": 46
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8488,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 16:01:56",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8487,
       "item_id": 203,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-10 16:01:39",
       "item": "Agulha 30x7",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7988,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-10",
-      "obs": "",
-      "criado_em": "2026-12-10 16:01:29",
-      "item": "Dipirona",
       "usuario": "Leiliana"
     }
   ]
