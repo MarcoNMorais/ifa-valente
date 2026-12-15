@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 10:54:18",
+  "atualizado_em": "15/12/2026 10:54:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112892,
-    "total_farmacia": 40048,
-    "total_geral": 152940,
+    "total_farmacia": 40047,
+    "total_geral": 152939,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -275,19 +275,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 8,
-      "farmacia": 6,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 14,
+      "total": 13,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:05:05",
+      "atualizado_em": "2026-12-15 10:54:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -301,7 +301,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 5
         }
       ],
       "minimo_manual": 0,
@@ -309,9 +309,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 0.02,
-      "total_saida_historica": 2,
-      "cobertura_dias": 840.0,
+      "media_diaria_saida": 0.03,
+      "total_saida_historica": 3,
+      "cobertura_dias": 520.0,
       "alerta_estoque": false
     },
     {
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8458,
+      "item_id": 303,
+      "produto_nome": "Acetilcisteína XRP",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 10:54:24",
+      "item": "Acetilcisteína XRP",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8457,
       "item_id": 82,
       "produto_nome": "Hidrocortisona 100MG",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:41:03",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7958,
-      "item_id": 181,
-      "produto_nome": "Luva de látex tam. M",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:40:56",
-      "item": "Luva de látex tam. M",
       "usuario": "Assucena"
     }
   ]
