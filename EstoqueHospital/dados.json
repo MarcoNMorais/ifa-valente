@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 10:44:03",
+  "atualizado_em": "15/12/2026 10:44:10",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 113492,
-    "total_farmacia": 39883,
-    "total_geral": 153375,
+    "total_farmacia": 39853,
+    "total_geral": 153345,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -831,19 +831,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 15300,
-      "farmacia": 900,
+      "farmacia": 870,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 16200,
+      "total": 16170,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-15 10:42:53",
+      "atualizado_em": "2026-12-15 10:44:08",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -857,17 +857,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 900
+          "quantidade": 870
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 650,
-      "previsao_20_dias": 650,
+      "minimo_alerta": 655,
+      "previsao_20_dias": 655,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 32.5,
-      "total_saida_historica": 3900,
-      "cobertura_dias": 498.5,
+      "media_diaria_saida": 32.75,
+      "total_saida_historica": 3930,
+      "cobertura_dias": 493.7,
       "alerta_estoque": false
     },
     {
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8430,
+      "item_id": 285,
+      "produto_nome": "Agulha 30x7",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 10:44:08",
+      "item": "Agulha 30x7",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8429,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:37:38",
       "item": "Gelco nº 24",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7930,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:37:29",
-      "item": "Gelco nº 22",
       "usuario": "Assucena"
     }
   ]
