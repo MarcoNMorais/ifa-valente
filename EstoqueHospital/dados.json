@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 10:52:14",
+  "atualizado_em": "15/12/2026 10:52:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112992,
-    "total_farmacia": 40125,
+    "total_almoxarifado": 112892,
+    "total_farmacia": 40225,
     "total_geral": 153117,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -6190,8 +6190,8 @@
       "nome": "Equipo macrogotas",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1925,
-      "farmacia": 0,
+      "almoxarifado": 1825,
+      "farmacia": 100,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6203,7 +6203,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 16:41:56",
+      "atualizado_em": "2026-12-15 10:52:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6211,13 +6211,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1925
+          "quantidade": 1825
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 25
+          "quantidade": 125
         }
       ],
       "minimo_manual": 300,
@@ -18460,6 +18460,21 @@
       "usuario": "Assucena"
     },
     {
+      "id": 8447,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:52:34",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8445,
       "item_id": 102,
       "produto_nome": "Seringa 5ml",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:39:39",
       "item": "Seringa 20ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7947,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:39:32",
-      "item": "Seringa 5ml",
       "usuario": "Assucena"
     }
   ]
