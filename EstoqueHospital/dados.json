@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 10:53:59",
+  "atualizado_em": "15/12/2026 10:54:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112892,
-    "total_farmacia": 40090,
-    "total_geral": 152982,
+    "total_farmacia": 40070,
+    "total_geral": 152962,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -13784,19 +13784,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 7200,
-      "farmacia": 85,
+      "farmacia": 65,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7285,
+      "total": 7265,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 16:43:06",
+      "atualizado_em": "2026-12-15 10:53:59",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13810,17 +13810,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 770,
-      "previsao_20_dias": 770,
+      "minimo_alerta": 773,
+      "previsao_20_dias": 773,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 120,
-      "media_diaria_saida": 38.46,
-      "total_saida_historica": 4615,
-      "cobertura_dias": 189.4,
+      "media_diaria_saida": 38.62,
+      "total_saida_historica": 4635,
+      "cobertura_dias": 188.1,
       "alerta_estoque": false
     },
     {
@@ -18129,6 +18129,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8455,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 10:53:59",
+      "item": "Seringa 20ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8454,
       "item_id": 103,
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:40:40",
       "item": "Atadura crepon nº 15",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7955,
-      "item_id": 152,
-      "produto_nome": "Atadura crepon nº 10",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 12,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:40:35",
-      "item": "Atadura crepon nº 10",
       "usuario": "Assucena"
     }
   ]
