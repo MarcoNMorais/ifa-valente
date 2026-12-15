@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 10:41:33",
+  "atualizado_em": "15/12/2026 10:42:35",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115012,
-    "total_farmacia": 38479,
+    "total_almoxarifado": 114892,
+    "total_farmacia": 38599,
     "total_geral": 153491,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -1791,8 +1791,8 @@
       "nome": "Atadura crepon nº 10",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 3156,
-      "farmacia": 122,
+      "almoxarifado": 3036,
+      "farmacia": 242,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -1804,7 +1804,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:18:53",
+      "atualizado_em": "2026-12-15 10:42:33",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1812,13 +1812,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 3156
+          "quantidade": 3036
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 134
+          "quantidade": 254
         }
       ],
       "minimo_manual": 0,
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8421,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 120,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:42:33",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8420,
       "item_id": 154,
       "produto_nome": "Equipo fotossensível",
@@ -25613,21 +25628,6 @@
       "criado_em": "2026-12-10 10:36:09",
       "item": "acido tranexamico inj",
       "usuario": "Assucena"
-    },
-    {
-      "id": 7921,
-      "item_id": 194,
-      "produto_nome": "Lanceta de segurança",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:58:17",
-      "item": "Lanceta de segurança",
-      "usuario": "Leiliana"
     }
   ]
 }
