@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "15/12/2026 10:53:29",
+  "atualizado_em": "15/12/2026 10:53:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112892,
-    "total_farmacia": 40181,
-    "total_geral": 153073,
+    "total_farmacia": 40180,
+    "total_geral": 153072,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -3328,19 +3328,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 25,
+      "farmacia": 24,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 55,
+      "total": 54,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 16:42:51",
+      "atualizado_em": "2026-12-15 10:53:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3354,7 +3354,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 25
+          "quantidade": 24
         }
       ],
       "minimo_manual": 0,
@@ -3362,9 +3362,9 @@
       "previsao_20_dias": 14,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 0.66,
-      "total_saida_historica": 83,
-      "cobertura_dias": 82.8,
+      "media_diaria_saida": 0.67,
+      "total_saida_historica": 84,
+      "cobertura_dias": 80.4,
       "alerta_estoque": false
     },
     {
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8452,
+      "item_id": 200,
+      "produto_nome": "Caixa de perfurocortante",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-15 10:53:34",
+      "item": "Caixa de perfurocortante",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8451,
       "item_id": 329,
       "produto_nome": "Polifix",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:40:19",
       "item": "Scalp nº 23",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7952,
-      "item_id": 289,
-      "produto_nome": "Agulha 25x8",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:40:06",
-      "item": "Agulha 25x8",
       "usuario": "Assucena"
     }
   ]
