@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 09:35:57",
+  "atualizado_em": "15/12/2026 10:39:51",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115306,
-    "total_farmacia": 38155,
+    "total_almoxarifado": 115256,
+    "total_farmacia": 38205,
     "total_geral": 153461,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -10451,8 +10451,8 @@
       "nome": "Luva cirúrgica tam. 7,5",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 505,
-      "farmacia": 14,
+      "almoxarifado": 455,
+      "farmacia": 64,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10464,7 +10464,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:50:52",
+      "atualizado_em": "2026-12-15 10:39:49",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10472,13 +10472,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 555
+          "quantidade": 505
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 19
+          "quantidade": 69
         }
       ],
       "minimo_manual": 0,
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8416,
+      "item_id": 185,
+      "produto_nome": "Luva cirúrgica tam. 7,5",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:39:49",
+      "item": "Luva cirúrgica tam. 7,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8415,
       "item_id": 233,
       "produto_nome": "Prometazina 25mg/ml",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:49:49",
       "item": "Soro fisiológico 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7916,
-      "item_id": 4,
-      "produto_nome": "Decanoato de haloperidol",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:49:37",
-      "item": "Decanoato de haloperidol",
       "usuario": "Leiliana"
     }
   ]
