@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 10:42:35",
+  "atualizado_em": "15/12/2026 10:42:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 114892,
-    "total_farmacia": 38599,
+    "total_almoxarifado": 114292,
+    "total_farmacia": 39199,
     "total_geral": 153491,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -612,8 +612,8 @@
       "nome": "AGULHA  40X1,2",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 5000,
-      "farmacia": 415,
+      "almoxarifado": 4400,
+      "farmacia": 1015,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -625,7 +625,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 16:39:34",
+      "atualizado_em": "2026-12-15 10:42:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -633,13 +633,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 5000
+          "quantidade": 4400
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 415
+          "quantidade": 1015
         }
       ],
       "minimo_manual": 0,
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8422,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 600,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 10:42:44",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8421,
       "item_id": 152,
       "produto_nome": "Atadura crepon nº 10",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-10 10:36:15",
       "item": "Escopolamina + Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 7922,
-      "item_id": 409,
-      "produto_nome": "acido tranexamico inj",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-10 10:36:09",
-      "item": "acido tranexamico inj",
       "usuario": "Assucena"
     }
   ]
