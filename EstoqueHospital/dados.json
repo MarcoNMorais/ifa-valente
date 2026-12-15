@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "15/12/2026 09:35:50",
+  "atualizado_em": "15/12/2026 09:35:57",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 115500,
-    "total_farmacia": 37961,
+    "total_almoxarifado": 115306,
+    "total_farmacia": 38155,
     "total_geral": 153461,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -13197,8 +13197,8 @@
       "nome": "Prometazina 25mg/ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 194,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 194,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13210,12 +13210,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido psf valilandia ",
-      "atualizado_em": "2026-12-15 09:35:48",
+      "atualizado_em": "2026-12-15 09:35:55",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 194
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8415,
+      "item_id": 233,
+      "produto_nome": "Prometazina 25mg/ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 194,
+      "responsavel": "Assucena",
+      "data": "2026-12-14",
+      "obs": "",
+      "criado_em": "2026-12-15 09:35:55",
+      "item": "Prometazina 25mg/ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8414,
       "item_id": 233,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-09 16:49:37",
       "item": "Decanoato de haloperidol",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 7915,
-      "item_id": 8,
-      "produto_nome": "Haloperidol 5mg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-09",
-      "obs": "",
-      "criado_em": "2026-12-09 16:49:30",
-      "item": "Haloperidol 5mg/ml",
       "usuario": "Leiliana"
     }
   ]
