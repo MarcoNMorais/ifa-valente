@@ -29,9 +29,18 @@ function reportFilters(){
  };
 }
 function isReceiptFile(f){return String(f.name||'').toLocaleLowerCase('pt-BR').includes('receita')}
-function historyVisit(v,h){const pending=!v.items.length;return `<article class="history-entry"><div class="panel-head"><h3>${icon('calendar')} ${dateBR(v.date)}</h3><div class="actions"><strong>${money(v.cents)}</strong><a class="btn small" href="/secretaria/print?patient=${h.patient.id}&visit=${v.id}" target="_blank" rel="noopener">${icon('print')} Imprimir nota</a>${writable()?`<button class="btn small" data-attach="${v.id}">${icon('folder')} Anexar</button>`:''}</div></div>${pending?'<p class="helper">Formulário histórico anexado. Itens e valores aguardam conferência no documento.</p>':`<div class="table-wrap"><table><thead><tr><th>Item</th><th>Quantidade</th><th>Fornecedor</th><th class="right">Valor total</th></tr></thead><tbody>${v.items.map(it=>`<tr><td>${esc(it.product)}${it.description?`<span class="muted">${esc(it.description)}</span>`:''}</td><td>${num(it.quantity)} ${esc(it.unit)}</td><td>${esc(it.supplier||'—')}</td><td class="right">${money(it.cents)}</td></tr>`).join('')}</tbody></table></div>`}${v.notes?`<p>${esc(v.notes)}</p>`:''}<div class="file-list">${h.files.filter(f=>f.visit_id===v.id&&!isReceiptFile(f)).map(fileLink).join('')}</div></article>`}
+function historyVisit(v,h){const pending=!v.items.length;return `<article class="history-entry"><div class="panel-head"><h3>${icon('calendar')} ${dateBR(v.date)}</h3><div class="actions"><strong>${money(v.cents)}</strong>${writable()?`<button class="btn small" data-correct="${v.id}">Editar</button><button class="btn small danger" data-remove-visit="${v.id}">Excluir</button>`:''}<a class="btn small" href="/secretaria/print?patient=${h.patient.id}&visit=${v.id}" target="_blank" rel="noopener">${icon('print')} Imprimir nota</a>${writable()?`<button class="btn small" data-attach="${v.id}">${icon('folder')} Anexar</button>`:''}</div></div>${pending?'<p class="helper">Formulário histórico anexado. Itens e valores aguardam conferência no documento.</p>':`<div class="table-wrap"><table><thead><tr><th>Item</th><th>Quantidade</th><th>Fornecedor</th><th class="right">Valor total</th></tr></thead><tbody>${v.items.map(it=>`<tr><td>${esc(it.product)}${it.description?`<span class="muted">${esc(it.description)}</span>`:''}</td><td>${num(it.quantity)} ${esc(it.unit)}</td><td>${esc(it.supplier||'—')}</td><td class="right">${money(it.cents)}</td></tr>`).join('')}</tbody></table></div>`}${v.notes?`<p>${esc(v.notes)}</p>`:''}<div class="file-list">${h.files.filter(f=>f.visit_id===v.id&&!isReceiptFile(f)).map(fileLink).join('')}</div></article>`}
 function renderMonthVisits(section,visits,h,page){const start=page*10,end=Math.min(start+10,visits.length);section.innerHTML=visits.slice(start,end).map(v=>historyVisit(v,h)).join('');if(visits.length>10)section.insertAdjacentHTML('beforeend',`<nav class="history-pagination" aria-label="Páginas de atendimentos"><span>Atendimentos ${start+1}–${end} de ${visits.length}</span><div><button class="btn small" data-history-page="${Math.max(0,page-1)}" ${page===0?'disabled':''}>Anterior</button><button class="btn small" data-history-page="${page+1}" ${end>=visits.length?'disabled':''}>Próxima</button></div></nav>`);bindHistoryAttachments(section,h);$$('[data-history-page]',section).forEach(b=>b.onclick=()=>renderMonthVisits(section,visits,h,Number(b.dataset.historyPage)))}
-function bindHistoryAttachments(root,h){$$('[data-attach]',root).forEach(b=>b.onclick=()=>{dialog('Anexar ficha assinada',uploadBox(h.patient.id,Number(b.dataset.attach)),()=>wireUpload(h.patient.id,Number(b.dataset.attach)));$('#dialog').onclose=async()=>{if(page==='Relatorios'&&tab==='Individual'&&reportPatient?.id===h.patient.id){try{renderHistory(await api(historyUrl(h.patient.id)))}catch(e){showError(e)}}}})}
+function bindHistoryAttachments(root,h){
+ for(const v of h.visits){
+ const edit=$('[data-correct="'+v.id+'"]',root),del=$('[data-remove-visit="'+v.id+'"]',root);
+ if(edit)edit.onclick=()=>correctVisit(v,h);
+ if(del)del.onclick=async()=>{
+ if(!await confirmDialog('Excluir atendimento?', '<p>'+esc(h.patient.name)+' · '+dateBR(v.date)+' · '+money(v.cents)+'</p><p>Todos os itens deste atendimento serão excluídos. Os anexos ficarão no histórico do paciente.</p>'))return;
+ try{await api('/secretaria/api/delete-visit',{id:v.id,patient_id:h.patient.id,revision:v.revision});toast('Atendimento excluído.');await refreshVisitHistory(h)}catch(e){showError(e)}
+ };
+ }
+$$('[data-attach]',root).forEach(b=>b.onclick=()=>{dialog('Anexar ficha assinada',uploadBox(h.patient.id,Number(b.dataset.attach)),()=>wireUpload(h.patient.id,Number(b.dataset.attach)));$('#dialog').onclose=async()=>{if(page==='Relatorios'&&tab==='Individual'&&reportPatient?.id===h.patient.id){try{renderHistory(await api(historyUrl(h.patient.id)))}catch(e){showError(e)}}}})}
 function renderHistory(h){
  const p=h.patient;reportPatient=p;historyPeriod=h.period||historyPeriod;const period={...historyPeriod};
  const periodText=period.from||period.to?`${period.from?dateBR(period.from):'Início do histórico'} a ${period.to?dateBR(period.to):'data mais recente'}`:'Todo o histórico';
@@ -54,3 +63,41 @@ function renderHistory(h){
 
 function dailyRows(rows){return `<div class="table-wrap"><table><thead><tr><th>Paciente</th><th>Item</th><th>Quantidade</th><th>Fornecedor</th><th class="right">Valor total</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.patient)}</td><td>${esc(r.product)}</td><td>${num(r.quantity)} ${esc(r.unit)}</td><td>${esc(r.supplier||'—')}</td><td class="right">${money(r.cents)}</td></tr>`).join('')}</tbody></table></div>`}
 function renderDaily(d){const s=d.summary;$('#report-result').innerHTML=`<div class="history-header"><div><h2>Relatório diário</h2><p>${dateBR(d.day)}${reportSupplier?' · '+esc(reportSupplier.name):''}</p></div><div class="actions"><button class="btn" id="export-report">${icon('download')} Exportar CSV</button><a class="btn" href="/secretaria/report-print?${lastReportQuery}" target="_blank" rel="noopener">${icon('print')} Imprimir relatório</a></div></div>${stats([['Valor no dia',money(s.cents),s.variation===null?'Sem base no dia anterior':`${s.variation>0?'+':''}${num(s.variation)}% em relação ao dia anterior`,'money'],['Pessoas diferentes',num(s.people),'Atendidas no dia selecionado','users'],['Atendimentos',num(s.visits),'No dia selecionado','file']])}${s.missing_values?`<div class="helper">${num(s.missing_values)} item(ns) nesta fonte Word estão sem valor ou com valor ilegível e aparecem como R$ 0,00. O total não inclui valores que não constam claramente no documento.</div>`:''}${s.pending?`<div class="helper">${num(s.pending)} formulário(s) histórico(s) aguardam conferência de itens e valores. O total considera somente itens cadastrados.</div>`:''}<section class="panel"><div class="panel-head"><h2>Gastos por fornecedor</h2><small>${d.rows.length} lançamento(s)</small></div>${d.rows.length?supplierTable(d.rows):empty('Nenhum registro neste dia','Escolha outra data ou altere o fornecedor.','calendar')}</section>${d.rows.length?`<section class="panel"><div class="panel-head"><h2>Lançamentos do dia</h2></div>${dailyRows(d.rows)}</section>`:''}`;$('#export-report').onclick=()=>exportReport(d)}
+
+async function refreshVisitHistory(h){
+ const serial=routeSerial, url=historyUrl(h.patient.id);
+ const data=await api(url);
+ if(serial===routeSerial&&tab==='Individual'&&reportPatient?.id===h.patient.id)renderHistory(data)
+}
+function correctVisit(v,h){
+ dialog('Editar atendimento', '<p>'+esc(h.patient.name)+'</p><form id="correct-form"><label>Data<input id="correct-date" required type="date" value="'+esc(v.date)+'"></label><div id="correct-items"></div><button type="button" class="btn small" id="more-item">+ Adicionar item</button><label style="display:block;margin-top:16px">Observações<textarea id="correct-notes" maxlength="2000">'+esc(v.notes)+'</textarea></label><div class="error" id="correct-error" role="alert"></div><div class="dialog-actions"><button class="btn primary">Salvar alterações</button></div></form>',d=>{
+ let n=0;
+ function add(it={}){
+ const id='correction-'+(++n),row=document.createElement('section');
+ row.style.cssText='border-top:1px solid #dae4f0;padding:16px 0;margin-top:12px';
+ row.innerHTML='<div class="grid"><div><label>Item</label>'+searchField(id+'p','Nome do item')+'</div><div><label>Fornecedor</label>'+searchField(id+'s','Opcional')+'</div><label>Quantidade<input class="qty" type="number" required min="0.001" step="0.001" value="'+esc(it.quantity??1)+'"></label><label>Valor total (R$)<input class="amount" required inputmode="numeric" value="'+esc(money(it.cents??0))+'"></label></div><label>Descrição<input class="desc" maxlength="500" value="'+esc(it.description)+'"></label><button type="button" class="btn small danger" style="margin-top:8px">Remover item</button>';
+ $('#correct-items').append(row);
+ const product=$('#'+id+'p'),supplier=$('#'+id+'s'),amount=$('.amount',row);
+ product.value=it.product||'';supplier.value=it.supplier||'';
+ let pid=it.product_id,sid=it.supplier_id;
+ autocomplete(product.id,'products',p=>pid=p.id,undefined,()=>pid=null);
+ autocomplete(supplier.id,'suppliers',p=>sid=p.id,undefined,()=>sid=null);
+ const cents=()=>Number(amount.value.replace(/\D/g,''));
+ amount.oninput=()=>amount.value=money(cents());
+ $('.danger',row).onclick=()=>row.remove();
+ row.read=()=>{
+ if(!pid||supplier.value.trim()&&!sid)throw Error('Selecione o item e o fornecedor nas sugestões ou deixe o fornecedor vazio.');
+ return {product_id:pid,supplier_id:sid,quantity:Number($('.qty',row).value),cents:cents(),description:$('.desc',row).value}
+ };
+ }
+ v.items.forEach(add);$('#more-item').onclick=()=>add();
+ $('#correct-form').onsubmit=async e=>{
+ e.preventDefault();const b=$('.primary',e.target);b.disabled=true;
+ try{const items=$$('#correct-items>section').map(row=>row.read());
+ if(!items.length)throw Error('Adicione um item ou use Excluir no histórico para remover o atendimento.');
+ await api('/secretaria/api/edit-visit',{id:v.id,patient_id:h.patient.id,revision:v.revision,date:dateBR($('#correct-date').value),notes:$('#correct-notes').value,items});
+ d.close();toast('Atendimento atualizado.');await refreshVisitHistory(h)
+ }catch(err){showError(err,d.open?'#correct-error':undefined)}finally{b.disabled=false}
+ };
+ })
+}

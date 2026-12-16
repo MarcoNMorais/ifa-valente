@@ -280,6 +280,10 @@ def period_bounds(q):
     if start and end and start>end: raise Problem('A data inicial deve ser anterior ou igual à final.')
     return start,end
 
+def visit_revision(db,v):
+    rows=[tuple(r) for r in db.execute('SELECT * FROM items WHERE visit_id=? ORDER BY id',(v['id'],))]
+    return hashlib.sha256(repr((tuple(v),rows)).encode()).hexdigest()
+
 def history_data(db,q):
     p=db.execute('SELECT * FROM patients WHERE id=?',(q.get('patient'),)).fetchone()
     if not p: raise Problem('Paciente não encontrado.',404)
@@ -292,7 +296,7 @@ def history_data(db,q):
     page=max(0,int(q.get('page',0))); suffix=' LIMIT 10 OFFSET '+str(page*10) if 'page' in q else ''
     for v in db.execute(sql+' ORDER BY date DESC,id DESC'+suffix,args):
         items=[dict(it) for it in db.execute('SELECT i.*,pr.name product,pr.unit,s.name supplier FROM items i JOIN products pr ON pr.id=i.product_id LEFT JOIN suppliers s ON s.id=i.supplier_id WHERE visit_id=?',(v['id'],))]
-        visits.append({**dict(v),'items':items,'cents':sum(it['cents'] for it in items)})
+        visits.append({**dict(v),'revision':visit_revision(db,v),'items':items,'cents':sum(it['cents'] for it in items)})
     ids={v['id'] for v in visits}
     files=[dict(f) for f in db.execute('SELECT id,visit_id,name,created_at FROM files WHERE patient_id=? ORDER BY id DESC',(p['id'],)) if (not f['visit_id'] and 'page' not in q) or f['visit_id'] in ids]
     return {'patient':patient_obj(p),'visits':visits,'files':files,'total':total,'page':page,'period':{'from':start,'to':end}}
@@ -380,9 +384,9 @@ def printable(db,pid,visit=None,period=None):
                     body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>Formulário histórico anexado — item e valor pendentes de conferência</td><td>—</td><td>—</td><td></td></tr>'
                     continue
                 desc=f"{it['quantity']:g} {it['unit']} — {it['product']}"+(f" · {it['description']}" if it['description'] else '')
-                body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td></td><td></td></tr>'
+                body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td><label class="price-choice"><input type="checkbox" autocomplete="off" aria-label="Imprimir valor de {esc(desc)}"><span>{money(it["cents"])}</span></label></td><td></td></tr>'
             pages.append(f'<section class="sheet"><header><img src="/secretaria/static/logo.png"><h1>FORMULÁRIO DE ATENDIMENTO</h1></header>{head}<table class="month"><tr><th>MÊS</th><td>{months[int(key[5:])-1]} / {key[:4]}</td></tr></table><table class="items"><thead><tr><th>DATA</th><th>DESCRIÇÃO/ITEM</th><th>FORNECEDOR</th><th>VALOR R$</th><th>ASSINATURA</th></tr></thead><tbody>{body}</tbody></table><footer>{esc(patient["name"])} · Atendimento Especial · {start//5+1}</footer></section>')
-    return '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Formulário de atendimento</title><link rel="stylesheet" href="/secretaria/static/print.css"><div class="toolbar"><button id="print">Imprimir / salvar PDF</button><span>A4 paisagem · escala 100% · desative cabeçalhos e rodapés do navegador</span></div>'+''.join(pages)+'<script src="/secretaria/static/print.js"></script></html>'
+    return '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Formulário de atendimento</title><link rel="stylesheet" href="/secretaria/static/print.css"><div class="toolbar"><button id="print">Imprimir / salvar PDF</button><span>Marque somente os valores que deseja imprimir · A4 paisagem</span></div>'+''.join(pages)+'<script src="/secretaria/static/print.js"></script></html>'
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AtendimentoLocal/1.0'
@@ -498,12 +502,26 @@ class Handler(BaseHTTPRequestHandler):
                 if path=='/api/patient' and post:
                     self.writable(user); pid=save_patient(db,body.get('patient',{}),user,body.get('confirmed',False))
                     return self.send(200,patient_obj(db.execute('SELECT * FROM patients WHERE id=?',(pid,)).fetchone()))
-                if path=='/api/visit' and post:
+                if path in ('/api/visit','/api/edit-visit','/api/delete-visit') and post:
                     self.writable(user)
-                    request_id=textval(body.get('request_id',''),100)
-                    if not request_id: raise Problem('Identificação do atendimento ausente. Recarregue a página.')
-                    previous=db.execute('SELECT id,patient_id FROM visits WHERE request_id=?',(request_id,)).fetchone()
-                    if previous: return self.send(200,dict(previous))
+                    if path!='/api/visit':
+                        vid=body.get('id'); pid=body.get('patient_id')
+                        old=db.execute('SELECT * FROM visits WHERE id=? AND patient_id=?',(vid,pid)).fetchone()
+                        if not old or body.get('revision')!=visit_revision(db,old):
+                            raise Problem('O atendimento mudou. Pesquise novamente.',409)
+                        old_items=[dict(r) for r in db.execute('SELECT * FROM items WHERE visit_id=?',(vid,))]
+                        previous_data=json.dumps({'visit':dict(old),'items':old_items},ensure_ascii=False)
+                        if path=='/api/delete-visit':
+                            db.execute('UPDATE files SET visit_id=NULL WHERE visit_id=?',(vid,))
+                            db.execute('DELETE FROM items WHERE visit_id=?',(vid,))
+                            db.execute('DELETE FROM visits WHERE id=?',(vid,))
+                            audit(db,user,'excluir atendimento',previous_data)
+                            return self.send(200,{'ok':True})
+                    else:
+                        request_id=textval(body.get('request_id',''),100)
+                        if not request_id: raise Problem('Identificação do atendimento ausente. Recarregue a página.')
+                        previous=db.execute('SELECT id,patient_id FROM visits WHERE request_id=?',(request_id,)).fetchone()
+                        if previous: return self.send(200,dict(previous))
                     day=valid_date(body.get('date','')); notes=textval(body.get('notes',''),2000)
                     items=body.get('items',[])
                     if not isinstance(items,list) or not 1<=len(items)<=100: raise Problem('Adicione ao menos um item ao atendimento.')
@@ -519,6 +537,12 @@ class Handler(BaseHTTPRequestHandler):
                             if type(cents)!=int or not 0<=cents<=10000000000: raise ValueError()
                         except (InvalidOperation,ValueError): raise Problem('Confira a quantidade e o valor do item (até 3 casas na quantidade).')
                         checked.append((it['product_id'],sid,float(quantity),cents,textval(it.get('description',''),500)))
+                    if path=='/api/edit-visit':
+                        db.execute('UPDATE visits SET date=?,notes=? WHERE id=?',(day,notes,vid))
+                        db.execute('DELETE FROM items WHERE visit_id=?',(vid,))
+                        db.executemany('INSERT INTO items(visit_id,product_id,supplier_id,quantity,cents,description) VALUES(?,?,?,?,?,?)',[(vid,*it) for it in checked])
+                        audit(db,user,'editar atendimento',previous_data)
+                        return self.send(200,{'ok':True})
                     pid=save_patient(db,body.get('patient',{}),user,body.get('confirmed',False))
                     patient=db.execute('SELECT * FROM patients WHERE id=?',(pid,)).fetchone()
                     vid=db.execute('INSERT INTO visits(patient_id,date,notes,snapshot,created_by,created_at,request_id) VALUES(?,?,?,?,?,?,?)',(pid,day,notes,patient['details'],user['id'],datetime.now().isoformat(timespec='seconds'),request_id)).lastrowid
