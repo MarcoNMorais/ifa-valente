@@ -373,8 +373,8 @@ def printable(db,pid,visit=None,period=None):
             if not visit_items: rows.append((v,None))
             for it in visit_items:
                 rows.append((v,it))
-        for start in range(0,len(rows),5):
-            chunk=rows[start:start+5]
+        for start in range(0,len(rows),12):
+            chunk=rows[start:start+12]
             p=json.loads(chunk[-1][0]['snapshot']) if visit else json.loads(patient['details'])
             def cell(label,key,span=1): return f'<td colspan="{span}"><b>{label}:</b> {esc(p.get(key))}</td>'
             head='<table class="personal"><tr>'+cell('Nome','name',6)+cell('Idade','age')+cell('Data de nascimento','birth',3)+'</tr><tr>'+cell('CPF','cpf',3)+cell('RG','rg',3)+cell('Cartão do SUS','sus',4)+'</tr><tr>'+cell('Endereço','address',7)+cell('Bairro','district',3)+'</tr><tr>'+cell('Responsável','responsible',5)+cell('Parentesco','kinship',2)+cell('Contato','phone',3)+'</tr><tr>'+cell('Diagnóstico','diagnosis',10)+'</tr><tr>'+cell('CRAS','cras',3)+cell('PSF','psf',3)+cell('ACS','acs',4)+'</tr><tr>'+cell('Grupo de acompanhamento','special_group',10)+'</tr></table>'
@@ -385,8 +385,8 @@ def printable(db,pid,visit=None,period=None):
                     continue
                 desc=f"{it['quantity']:g} {it['unit']} — {it['product']}"+(f" · {it['description']}" if it['description'] else '')
                 body+=f'<tr><td>{datetime.strptime(v["date"],"%Y-%m-%d").strftime("%d/%m/%Y")}</td><td>{esc(desc)}</td><td>{esc(it["supplier"])}</td><td><label class="price-choice"><input type="checkbox" autocomplete="off" aria-label="Imprimir valor de {esc(desc)}"><span>{money(it["cents"])}</span></label></td><td></td></tr>'
-            pages.append(f'<section class="sheet"><header><img src="/secretaria/static/logo.png"><h1>FORMULÁRIO DE ATENDIMENTO</h1></header>{head}<table class="month"><tr><th>MÊS</th><td>{months[int(key[5:])-1]} / {key[:4]}</td></tr></table><table class="items"><thead><tr><th>DATA</th><th>DESCRIÇÃO/ITEM</th><th>FORNECEDOR</th><th>VALOR R$</th><th>ASSINATURA</th></tr></thead><tbody>{body}</tbody></table><footer>{esc(patient["name"])} · Atendimento Especial · {start//5+1}</footer></section>')
-    return '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Formulário de atendimento</title><link rel="stylesheet" href="/secretaria/static/print.css"><div class="toolbar"><button id="print">Imprimir / salvar PDF</button><span>Marque somente os valores que deseja imprimir · A4 paisagem</span></div>'+''.join(pages)+'<script src="/secretaria/static/print.js"></script></html>'
+            pages.append(f'<section class="sheet density-{min(3,len(chunk)//6 + int(len(chunk)>=9) + int(len(chunk)>=11))}"><header><img src="/secretaria/static/logo.png"><h1>FORMULÁRIO DE ATENDIMENTO</h1></header>{head}<table class="month"><tr><th>MÊS</th><td>{months[int(key[5:])-1]} / {key[:4]}</td></tr></table><table class="items"><thead><tr><th>DATA</th><th>DESCRIÇÃO/ITEM</th><th>FORNECEDOR</th><th>VALOR R$</th><th>ASSINATURA</th></tr></thead><tbody>{body}</tbody></table><footer>{esc(patient["name"])} · Atendimento Especial · {start//12+1}</footer></section>')
+    return '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Formulário de atendimento</title><link rel="stylesheet" href="/secretaria/static/print.css?v=1612b"><div class="toolbar"><button id="print">Imprimir / salvar PDF</button><span>Marque somente os valores que deseja imprimir · A4 paisagem</span></div>'+''.join(pages)+'<script src="/secretaria/static/print.js?v=1612b"></script></html>'
 
 class Handler(BaseHTTPRequestHandler):
     server_version='AtendimentoLocal/1.0'

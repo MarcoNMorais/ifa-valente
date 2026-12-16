@@ -4,3 +4,15 @@
 
 .price-choice{display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-size:10pt;white-space:nowrap}.price-choice input{margin:0}.price-choice input:not(:checked)+span{color:#65758a}
 @media print{.price-choice input,.price-choice input:not(:checked)+span{display:none!important}.price-choice{white-space:normal}}
+
+.sheet:not(.density-0) header{margin-bottom:3mm}
+.sheet:not(.density-0) header img{width:68mm;max-height:15mm;object-fit:contain}
+.sheet:not(.density-0) .month{margin-top:4mm}
+.sheet:not(.density-0) td,.sheet:not(.density-0) th{padding:1mm 1.2mm}
+.sheet:not(.density-0) .personal td{height:7mm}
+.sheet:not(.density-0) footer{margin-top:2mm}
+.sheet:not(.density-0) .items td{height:9mm}
+.sheet:is(.density-2,.density-3) .items td{height:7.6mm;font-size:10pt}
+.sheet.density-3 .items td{height:7mm;font-size:9.5pt}
+.sheet.density-3 .personal td{height:6mm;font-size:10pt}
+@media print{.sheet{break-after:auto}.sheet+.sheet{break-before:page}.sheet{break-inside:avoid}}
