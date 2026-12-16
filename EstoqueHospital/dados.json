@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "16/12/2026 16:12:20",
+  "atualizado_em": "16/12/2026 16:14:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112154,
-    "total_farmacia": 39814,
+    "total_almoxarifado": 112104,
+    "total_farmacia": 39864,
     "total_geral": 151968,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -13783,8 +13783,8 @@
       "nome": "Seringa 20ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 7200,
-      "farmacia": 25,
+      "almoxarifado": 7150,
+      "farmacia": 75,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13796,7 +13796,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-16 16:12:17",
+      "atualizado_em": "2026-12-16 16:14:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13804,13 +13804,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 7200
+          "quantidade": 7150
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 100
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8533,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-16",
+      "obs": "",
+      "criado_em": "2026-12-16 16:14:21",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8532,
       "item_id": 390,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-11 10:44:39",
       "item": "Hidrocortisona 100MG",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8032,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 8,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:44:30",
-      "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
     }
   ]
