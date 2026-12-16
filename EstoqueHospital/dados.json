@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "16/12/2026 16:37:39",
+  "atualizado_em": "16/12/2026 16:37:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112054,
-    "total_farmacia": 39745,
-    "total_geral": 151799,
+    "total_farmacia": 39743,
+    "total_geral": 151797,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -16510,19 +16510,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 108,
-      "farmacia": 9,
+      "farmacia": 7,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 117,
+      "total": 115,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-16 16:36:11",
+      "atualizado_em": "2026-12-16 16:37:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16536,7 +16536,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 19
+          "quantidade": 17
         }
       ],
       "minimo_manual": 0,
@@ -16544,9 +16544,9 @@
       "previsao_20_dias": 31,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
-      "media_diaria_saida": 1.53,
-      "total_saida_historica": 193,
-      "cobertura_dias": 76.4,
+      "media_diaria_saida": 1.55,
+      "total_saida_historica": 195,
+      "cobertura_dias": 74.3,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8543,
+      "item_id": 205,
+      "produto_nome": "Soro glicose 5% 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-16",
+      "obs": "",
+      "criado_em": "2026-12-16 16:37:44",
+      "item": "Soro glicose 5% 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8542,
       "item_id": 206,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-11 10:46:16",
       "item": "Dispositivo intravenoso Gelco nº 20",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8043,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:46:06",
-      "item": "Gelco nº 24",
       "usuario": "Assucena"
     }
   ]
