@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "16/12/2026 10:53:57",
+  "atualizado_em": "16/12/2026 10:54:06",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112254,
-    "total_farmacia": 39982,
-    "total_geral": 152236,
+    "total_farmacia": 39932,
+    "total_geral": 152186,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -613,19 +613,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4400,
-      "farmacia": 865,
+      "farmacia": 815,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5265,
+      "total": 5215,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-16 10:50:44",
+      "atualizado_em": "2026-12-16 10:54:04",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -639,17 +639,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 865
+          "quantidade": 815
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1834,
-      "previsao_20_dias": 1834,
+      "minimo_alerta": 1844,
+      "previsao_20_dias": 1844,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 104,
-      "media_diaria_saida": 91.68,
-      "total_saida_historica": 9535,
-      "cobertura_dias": 57.4,
+      "media_diaria_saida": 92.16,
+      "total_saida_historica": 9585,
+      "cobertura_dias": 56.6,
       "alerta_estoque": false
     },
     {
@@ -18130,6 +18130,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8517,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-16",
+      "obs": "",
+      "criado_em": "2026-12-16 10:54:04",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8516,
       "item_id": 103,
       "produto_nome": "Seringa 10ml",
@@ -25612,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-11 10:40:01",
       "item": "Dipirona 500mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8016,
-      "item_id": 252,
-      "produto_nome": "Salbutamol spray",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:39:41",
-      "item": "Salbutamol spray",
       "usuario": "Assucena"
     }
   ]
