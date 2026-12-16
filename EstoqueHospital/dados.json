@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "16/12/2026 10:53:23",
+  "atualizado_em": "16/12/2026 10:53:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112269,
-    "total_farmacia": 40018,
+    "total_almoxarifado": 112254,
+    "total_farmacia": 40033,
     "total_geral": 152287,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -12424,8 +12424,8 @@
       "nome": "OLEO MINERAL",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 32,
-      "farmacia": 0,
+      "almoxarifado": 17,
+      "farmacia": 15,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -12437,7 +12437,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-14 15:04:41",
+      "atualizado_em": "2026-12-16 10:53:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12445,7 +12445,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 32
+          "quantidade": 17
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 15
         }
       ],
       "minimo_manual": 0,
@@ -18406,6 +18412,21 @@
       "obs": "",
       "criado_em": "2026-12-16 10:50:23",
       "item": "Dipirona",
+      "usuario": "Assucena"
+    },
+    {
+      "id": 8513,
+      "item_id": 380,
+      "produto_nome": "OLEO MINERAL",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-15",
+      "obs": "",
+      "criado_em": "2026-12-16 10:53:34",
+      "item": "OLEO MINERAL",
       "usuario": "Assucena"
     },
     {
@@ -25606,21 +25627,6 @@
       "obs": "",
       "criado_em": "2026-12-11 10:39:08",
       "item": "Agulha 13x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8011,
-      "item_id": 289,
-      "produto_nome": "Agulha 25x8",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:39:01",
-      "item": "Agulha 25x8",
       "usuario": "Assucena"
     }
   ]
