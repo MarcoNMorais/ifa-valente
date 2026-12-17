@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:19:56",
+  "atualizado_em": "17/12/2026 16:20:05",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112054,
-    "total_farmacia": 39734,
-    "total_geral": 151788,
+    "total_farmacia": 39704,
+    "total_geral": 151758,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -12557,19 +12557,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 280,
+      "farmacia": 250,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 280,
+      "total": 250,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:20:03",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12577,17 +12577,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 310
+          "quantidade": 280
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 338,
-      "previsao_20_dias": 338,
+      "minimo_alerta": 342,
+      "previsao_20_dias": 342,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 124,
-      "media_diaria_saida": 16.85,
-      "total_saida_historica": 2090,
-      "cobertura_dias": 16.6,
+      "media_diaria_saida": 17.1,
+      "total_saida_historica": 2120,
+      "cobertura_dias": 14.6,
       "alerta_estoque": true
     },
     {
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8546,
+      "item_id": 238,
+      "produto_nome": "Ondansetrona 2mg/ml 2ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:20:03",
+      "item": "Ondansetrona 2mg/ml 2ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8545,
       "item_id": 228,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-11 10:46:39",
       "item": "Cateter tipo óculos adulto",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8046,
-      "item_id": 327,
-      "produto_nome": "Coletor de urina 100ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 6,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:46:29",
-      "item": "Coletor de urina 100ml",
       "usuario": "Assucena"
     }
   ]
