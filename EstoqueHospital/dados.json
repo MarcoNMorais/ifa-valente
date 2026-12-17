@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:30:45",
+  "atualizado_em": "17/12/2026 16:30:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39137,
-    "total_geral": 150863,
+    "total_farmacia": 39135,
+    "total_geral": 150861,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -2996,19 +2996,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 113,
-      "farmacia": 30,
+      "farmacia": 28,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 143,
+      "total": 141,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:26:00",
+      "atualizado_em": "2026-12-17 16:30:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3022,17 +3022,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 28
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 17,
-      "previsao_20_dias": 17,
+      "minimo_alerta": 18,
+      "previsao_20_dias": 18,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 0.84,
-      "total_saida_historica": 107,
-      "cobertura_dias": 169.7,
+      "media_diaria_saida": 0.86,
+      "total_saida_historica": 109,
+      "cobertura_dias": 164.3,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8598,
+      "item_id": 155,
+      "produto_nome": "Bolsa coletora",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:30:50",
+      "item": "Bolsa coletora",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8597,
       "item_id": 182,
       "produto_nome": "Luva de látex tam. G",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:20:18",
       "item": "Atensina 0,100mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8098,
-      "item_id": 295,
-      "produto_nome": "Ciprofloxacino 100ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 36,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:20:04",
-      "item": "Ciprofloxacino 100ml",
       "usuario": "Leiliana"
     }
   ]
