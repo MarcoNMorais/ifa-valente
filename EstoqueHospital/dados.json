@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:31:19",
+  "atualizado_em": "17/12/2026 16:31:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39122,
-    "total_geral": 150848,
+    "total_farmacia": 39112,
+    "total_geral": 150838,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -3500,19 +3500,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 90,
-      "farmacia": 207,
+      "farmacia": 197,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 297,
+      "total": 287,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:31:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3526,17 +3526,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 207
+          "quantidade": 197
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 23,
-      "previsao_20_dias": 23,
+      "minimo_alerta": 25,
+      "previsao_20_dias": 25,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 122,
-      "media_diaria_saida": 1.13,
-      "total_saida_historica": 138,
-      "cobertura_dias": 262.6,
+      "media_diaria_saida": 1.21,
+      "total_saida_historica": 148,
+      "cobertura_dias": 236.6,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8602,
+      "item_id": 291,
+      "produto_nome": "Cateter tipo óculos adulto",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:31:26",
+      "item": "Cateter tipo óculos adulto",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8601,
       "item_id": 410,
       "produto_nome": "oleo de girasol AGE",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:21:24",
       "item": "Diclofenaco 25mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8102,
-      "item_id": 233,
-      "produto_nome": "Prometazina 25mg/ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 120,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:21:10",
-      "item": "Prometazina 25mg/ml",
       "usuario": "Leiliana"
     }
   ]
