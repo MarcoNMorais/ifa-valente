@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:31:10",
+  "atualizado_em": "17/12/2026 16:31:19",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39123,
-    "total_geral": 150849,
+    "total_farmacia": 39122,
+    "total_geral": 150848,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -12379,19 +12379,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 18,
-      "farmacia": 3,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 21,
+      "total": 20,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:31:17",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12405,7 +12405,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 2
         }
       ],
       "minimo_manual": 0,
@@ -12413,9 +12413,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 66,
-      "media_diaria_saida": 0.12,
-      "total_saida_historica": 8,
-      "cobertura_dias": 173.2,
+      "media_diaria_saida": 0.14,
+      "total_saida_historica": 9,
+      "cobertura_dias": 146.7,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8601,
+      "item_id": 410,
+      "produto_nome": "oleo de girasol AGE",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:31:17",
+      "item": "oleo de girasol AGE",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8600,
       "item_id": 403,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:21:10",
       "item": "Prometazina 25mg/ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8101,
-      "item_id": 238,
-      "produto_nome": "Ondansetrona 2mg/ml 2ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 420,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:20:56",
-      "item": "Ondansetrona 2mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
