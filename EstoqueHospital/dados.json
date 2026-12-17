@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:29:07",
+  "atualizado_em": "17/12/2026 16:29:27",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39209,
-    "total_geral": 150935,
+    "total_farmacia": 39198,
+    "total_geral": 150924,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -10458,19 +10458,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 455,
-      "farmacia": 59,
+      "farmacia": 48,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 514,
+      "total": 503,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:29:25",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10484,17 +10484,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 64
+          "quantidade": 53
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 63,
-      "previsao_20_dias": 63,
+      "minimo_alerta": 65,
+      "previsao_20_dias": 65,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 3.15,
-      "total_saida_historica": 400,
-      "cobertura_dias": 163.2,
+      "media_diaria_saida": 3.24,
+      "total_saida_historica": 411,
+      "cobertura_dias": 155.4,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8592,
+      "item_id": 185,
+      "produto_nome": "Luva cirúrgica tam. 7,5",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 11,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:29:25",
+      "item": "Luva cirúrgica tam. 7,5",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8591,
       "item_id": 177,
       "produto_nome": "Gelco nº 22",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:18:28",
       "item": "Bromoprida 5mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8092,
-      "item_id": 44,
-      "produto_nome": "Clopidogrel 75mg CP",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 56,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:18:12",
-      "item": "Clopidogrel 75mg CP",
       "usuario": "Leiliana"
     }
   ]
