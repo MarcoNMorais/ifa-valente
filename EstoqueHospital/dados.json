@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "17/12/2026 16:22:45",
+  "atualizado_em": "17/12/2026 16:23:18",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112050,
-    "total_farmacia": 39409,
+    "total_almoxarifado": 111750,
+    "total_farmacia": 39709,
     "total_geral": 151459,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -16279,8 +16279,8 @@
       "nome": "Soro fisiológico 100ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 2720,
-      "farmacia": 0,
+      "almoxarifado": 2420,
+      "farmacia": 300,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16292,7 +16292,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:23:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16300,13 +16300,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2840
+          "quantidade": 2540
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 360
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8562,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 300,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:23:16",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8561,
       "item_id": 260,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:07:00",
       "item": "Simeticona gotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8062,
-      "item_id": 422,
-      "produto_nome": "colagenase+clorafenocol",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:06:44",
-      "item": "colagenase+clorafenocol",
       "usuario": "Leiliana"
     }
   ]
