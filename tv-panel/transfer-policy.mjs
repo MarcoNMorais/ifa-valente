@@ -1,5 +1,5 @@
 import {UPLOAD_WINDOW_MS} from './upload-policy.mjs';
-export const MAX_TRANSFER_BYTES=100_000_000_000;
+export const MAX_TRANSFER_BYTES=3_000_000_000;
 export const TRANSFER_LIMIT_MESSAGE='Limite de transferência de vídeos atingido. Contate o suporte.';
 export function transferUsage(history,now=Date.now()){
   const recent=history.filter(r=>Date.parse(r.createdAt)>now-UPLOAD_WINDOW_MS);

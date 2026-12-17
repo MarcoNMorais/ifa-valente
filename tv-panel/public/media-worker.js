@@ -52,6 +52,6 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const id = decodeURIComponent(url.pathname.slice('/TV/media/'.length));
     const blob = await readVideo(id).catch(() => null);
-    return blob ? mediaResponse(blob, request) : fetch(request);
+    return blob ? mediaResponse(blob, request) : new Response(null, {status: 404});
   })());
 });

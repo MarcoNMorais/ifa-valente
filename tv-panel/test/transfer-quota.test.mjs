@@ -7,8 +7,8 @@ import {transferUsage,MAX_TRANSFER_BYTES,TRANSFER_LIMIT_MESSAGE} from '../transf
 import {MAX_UPLOAD_BYTES,UPLOAD_WINDOW_MS} from '../upload-policy.mjs';
 import {createTVHospHandler} from '../tvhosp.mjs';
 import {requestFor} from './request-helper.mjs';
-test('limites são independentes: 10 GB de envio e 100 GB de transferência',()=>{
- assert.equal(MAX_UPLOAD_BYTES,10_000_000_000);assert.equal(MAX_TRANSFER_BYTES,100_000_000_000);
+test('limites são independentes: 10 GB de envio e 3 GB de transferência',()=>{
+ assert.equal(MAX_UPLOAD_BYTES,10_000_000_000);assert.equal(MAX_TRANSFER_BYTES,3_000_000_000);
  const now=Date.parse('2026-11-11T13:00:00Z');const history=[{size:MAX_TRANSFER_BYTES,createdAt:new Date(now-UPLOAD_WINDOW_MS).toISOString()}];
  assert.equal(transferUsage(history,now-1).blocked,true);assert.equal(transferUsage(history,now).transferredBytes,0);
 });

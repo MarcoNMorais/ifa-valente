@@ -162,6 +162,7 @@ export async function createTVHospHandler({dataDir,password,secureCookies=true,m
         throw fail(404,'Recurso não encontrado.');
       }
       if(route.startsWith('/media/')&&['GET','HEAD'].includes(req.method)){
+        if(url.searchParams.get('local')==='1')throw fail(404,'Vídeo ausente no cache local.');
         const id=route.slice(7),v=state.videos.find(v=>v.id===id);if(!v||(!Object.values(state.channels).some(c=>c.config.playlist.includes(id))&&!authenticated(req)&&!workerMediaAuthorized))throw fail(404,'Vídeo indisponível.');
         const headers={'Content-Type':v.type,'Accept-Ranges':'bytes','Cache-Control':'private, max-age=86400'},file=path.join(media,id);let start=0,end=v.size-1,status=200;
         if(req.headers.range){const match=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range);if(!match||(!match[1]&&!match[2])){res.writeHead(416,{'Content-Range':`bytes */${v.size}`});res.end();return true;}
