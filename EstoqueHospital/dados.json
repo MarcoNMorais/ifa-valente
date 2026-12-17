@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "17/12/2026 16:20:14",
+  "atualizado_em": "17/12/2026 16:20:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 112054,
-    "total_farmacia": 39703,
+    "total_almoxarifado": 112050,
+    "total_farmacia": 39707,
     "total_geral": 151757,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -17138,8 +17138,8 @@
       "nome": "Tira Reagente G-Tech",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 100,
-      "farmacia": 0,
+      "almoxarifado": 96,
+      "farmacia": 4,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -17151,7 +17151,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:20:11",
+      "atualizado_em": "2026-12-17 16:20:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -17159,7 +17159,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 100
+          "quantidade": 96
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 4
         }
       ],
       "minimo_manual": 0,
@@ -18117,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8548,
+      "item_id": 195,
+      "produto_nome": "Tira Reagente G-Tech",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 4,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:20:21",
+      "item": "Tira Reagente G-Tech",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8547,
       "item_id": 195,
@@ -25601,21 +25622,6 @@
       "criado_em": "2026-12-14 14:02:36",
       "item": "Aciclovir 200mg comprimido",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 8048,
-      "item_id": 195,
-      "produto_nome": "Tira Reagente G-Tech",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-11",
-      "obs": "",
-      "criado_em": "2026-12-11 10:46:45",
-      "item": "Tira Reagente G-Tech",
-      "usuario": "Assucena"
     }
   ]
 }
