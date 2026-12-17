@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:28:17",
+  "atualizado_em": "17/12/2026 16:28:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39302,
-    "total_geral": 151028,
+    "total_farmacia": 39262,
+    "total_geral": 150988,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -613,19 +613,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4400,
-      "farmacia": 675,
+      "farmacia": 635,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5075,
+      "total": 5035,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:21:44",
+      "atualizado_em": "2026-12-17 16:28:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -639,17 +639,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 675
+          "quantidade": 635
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1853,
-      "previsao_20_dias": 1853,
+      "minimo_alerta": 1860,
+      "previsao_20_dias": 1860,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 105,
-      "media_diaria_saida": 92.62,
-      "total_saida_historica": 9725,
-      "cobertura_dias": 54.8,
+      "media_diaria_saida": 93.0,
+      "total_saida_historica": 9765,
+      "cobertura_dias": 54.1,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8588,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:28:23",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8587,
       "item_id": 102,
       "produto_nome": "Seringa 5ml",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:17:31",
       "item": "oleo de girasol AGE",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8088,
-      "item_id": 409,
-      "produto_nome": "acido tranexamico inj",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 120,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:17:15",
-      "item": "acido tranexamico inj",
       "usuario": "Leiliana"
     }
   ]
