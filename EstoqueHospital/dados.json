@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:29:55",
+  "atualizado_em": "17/12/2026 16:30:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39148,
-    "total_geral": 150874,
+    "total_farmacia": 39138,
+    "total_geral": 150864,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -2566,19 +2566,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 350,
-      "farmacia": 70,
+      "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 420,
+      "total": 410,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:30:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2592,17 +2592,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 70
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 15,
-      "previsao_20_dias": 15,
+      "minimo_alerta": 17,
+      "previsao_20_dias": 17,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 114,
-      "media_diaria_saida": 0.75,
-      "total_saida_historica": 85,
-      "cobertura_dias": 563.3,
+      "media_diaria_saida": 0.83,
+      "total_saida_historica": 95,
+      "cobertura_dias": 492.0,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8596,
+      "item_id": 361,
+      "produto_nome": "AZITROMICINA COMPRIMIDO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:30:00",
+      "item": "AZITROMICINA COMPRIMIDO",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8595,
       "item_id": 185,
       "produto_nome": "Luva cirúrgica tam. 7,5",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:19:41",
       "item": "Cimetidina 150mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8096,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 350,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:19:23",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
