@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:26:18",
+  "atualizado_em": "17/12/2026 16:26:27",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39488,
-    "total_geral": 151214,
+    "total_farmacia": 39481,
+    "total_geral": 151207,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -3711,19 +3711,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 548,
+      "farmacia": 541,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 548,
+      "total": 541,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido do psf valilandia ",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:26:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3731,17 +3731,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 558
+          "quantidade": 551
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 307,
-      "previsao_20_dias": 307,
+      "minimo_alerta": 308,
+      "previsao_20_dias": 308,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 15.32,
-      "total_saida_historica": 1946,
-      "cobertura_dias": 35.8,
+      "media_diaria_saida": 15.38,
+      "total_saida_historica": 1953,
+      "cobertura_dias": 35.2,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8577,
+      "item_id": 59,
+      "produto_nome": "Ceftriaxona 1g",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 7,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:26:23",
+      "item": "Ceftriaxona 1g",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8576,
       "item_id": 228,
       "produto_nome": "Omeprazol sódico 40mg AMP",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:14:03",
       "item": "Omeprazol 20mg comprimido",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8077,
-      "item_id": 380,
-      "produto_nome": "OLEO MINERAL",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 12,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:13:51",
-      "item": "OLEO MINERAL",
       "usuario": "Leiliana"
     }
   ]
