@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "17/12/2026 16:23:26",
+  "atualizado_em": "17/12/2026 16:24:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111750,
-    "total_farmacia": 39649,
+    "total_almoxarifado": 111726,
+    "total_farmacia": 39673,
     "total_geral": 151399,
     "perto_de_terminar": 28,
     "zerados": 15
@@ -16555,8 +16555,8 @@
       "nome": "Soro Ringer Lactato 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 148,
-      "farmacia": 21,
+      "almoxarifado": 124,
+      "farmacia": 45,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16568,7 +16568,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:24:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16576,13 +16576,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 148
+          "quantidade": 124
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 21
+          "quantidade": 45
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8564,
+      "item_id": 201,
+      "produto_nome": "Soro Ringer Lactato 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:24:01",
+      "item": "Soro Ringer Lactato 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8563,
       "item_id": 202,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:07:31",
       "item": "Dipirona 500mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8064,
-      "item_id": 406,
-      "produto_nome": "isossorbida 5mg",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:07:19",
-      "item": "isossorbida 5mg",
       "usuario": "Leiliana"
     }
   ]
