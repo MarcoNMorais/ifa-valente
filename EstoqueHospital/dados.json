@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:25:53",
+  "atualizado_em": "17/12/2026 16:26:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39501,
-    "total_geral": 151227,
+    "total_farmacia": 39498,
+    "total_geral": 151224,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -2996,19 +2996,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 113,
-      "farmacia": 33,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 146,
+      "total": 143,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:26:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3022,7 +3022,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 33
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
@@ -3030,9 +3030,9 @@
       "previsao_20_dias": 17,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 0.82,
-      "total_saida_historica": 104,
-      "cobertura_dias": 178.3,
+      "media_diaria_saida": 0.84,
+      "total_saida_historica": 107,
+      "cobertura_dias": 169.7,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8574,
+      "item_id": 155,
+      "produto_nome": "Bolsa coletora",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:26:00",
+      "item": "Bolsa coletora",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8573,
       "item_id": 276,
       "produto_nome": "Esparadrapo 10x4,5",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:13:27",
       "item": "Metronidazol 250mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8074,
-      "item_id": 131,
-      "produto_nome": "Maleato de enalapril 10mg CPR",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:13:11",
-      "item": "Maleato de enalapril 10mg CPR",
       "usuario": "Leiliana"
     }
   ]
