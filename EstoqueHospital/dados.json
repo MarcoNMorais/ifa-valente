@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:20:24",
+  "atualizado_em": "17/12/2026 16:20:35",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112050,
-    "total_farmacia": 39707,
-    "total_geral": 151757,
+    "total_farmacia": 39687,
+    "total_geral": 151737,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -5440,19 +5440,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 470,
+      "farmacia": 450,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1670,
+      "total": 1650,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:20:33",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5466,17 +5466,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 550
+          "quantidade": 530
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 852,
-      "previsao_20_dias": 852,
+      "minimo_alerta": 856,
+      "previsao_20_dias": 856,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 42.6,
-      "total_saida_historica": 5410,
-      "cobertura_dias": 39.2,
+      "media_diaria_saida": 42.76,
+      "total_saida_historica": 5430,
+      "cobertura_dias": 38.6,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8549,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:20:33",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8548,
       "item_id": 195,
       "produto_nome": "Tira Reagente G-Tech",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:03:02",
       "item": "aciclovir cr",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8049,
-      "item_id": 32,
-      "produto_nome": "Aciclovir 200mg comprimido",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 45,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:02:36",
-      "item": "Aciclovir 200mg comprimido",
       "usuario": "Leiliana"
     }
   ]
