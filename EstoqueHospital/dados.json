@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:28:07",
+  "atualizado_em": "17/12/2026 16:28:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111726,
-    "total_farmacia": 39312,
-    "total_geral": 151038,
+    "total_farmacia": 39302,
+    "total_geral": 151028,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -13876,19 +13876,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 7100,
-      "farmacia": 359,
+      "farmacia": 349,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7459,
+      "total": 7449,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:24:47",
+      "atualizado_em": "2026-12-17 16:28:14",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13902,17 +13902,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 404
+          "quantidade": 394
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1190,
-      "previsao_20_dias": 1190,
+      "minimo_alerta": 1192,
+      "previsao_20_dias": 1192,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 59.5,
-      "total_saida_historica": 7556,
-      "cobertura_dias": 125.4,
+      "media_diaria_saida": 59.57,
+      "total_saida_historica": 7566,
+      "cobertura_dias": 125.0,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8587,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:28:14",
+      "item": "Seringa 5ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8586,
       "item_id": 103,
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:17:15",
       "item": "acido tranexamico inj",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8087,
-      "item_id": 384,
-      "produto_nome": "ACIDO ASCORBICO",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 180,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:16:59",
-      "item": "ACIDO ASCORBICO",
       "usuario": "Leiliana"
     }
   ]
