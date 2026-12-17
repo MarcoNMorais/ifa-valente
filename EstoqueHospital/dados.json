@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 16:21:56",
+  "atualizado_em": "17/12/2026 16:22:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 112050,
-    "total_farmacia": 39452,
-    "total_geral": 151502,
+    "total_farmacia": 39432,
+    "total_geral": 151482,
     "perto_de_terminar": 28,
     "zerados": 15
   },
@@ -903,7 +903,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 9475
+          "quantidade": 9525
         }
       ],
       "minimo_manual": 0,
@@ -8343,19 +8343,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1080,
-      "farmacia": 160,
+      "farmacia": 140,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1240,
+      "total": 1220,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-17 16:22:06",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8369,17 +8369,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 160
+          "quantidade": 140
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 452,
-      "previsao_20_dias": 452,
+      "minimo_alerta": 455,
+      "previsao_20_dias": 455,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 22.58,
-      "total_saida_historica": 2868,
-      "cobertura_dias": 54.9,
+      "media_diaria_saida": 22.74,
+      "total_saida_historica": 2888,
+      "cobertura_dias": 53.6,
       "alerta_estoque": false
     },
     {
@@ -18124,6 +18124,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8557,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-17",
+      "obs": "",
+      "criado_em": "2026-12-17 16:22:06",
+      "item": "Gelco nº 22",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8556,
       "item_id": 331,
       "produto_nome": "Agulha 30x8",
@@ -25606,21 +25621,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:05:21",
       "item": "anlodipino 5mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8057,
-      "item_id": 361,
-      "produto_nome": "AZITROMICINA COMPRIMIDO",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 60,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:04:44",
-      "item": "AZITROMICINA COMPRIMIDO",
       "usuario": "Leiliana"
     }
   ]
