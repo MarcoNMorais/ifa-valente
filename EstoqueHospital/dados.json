@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:09:29",
+  "atualizado_em": "18/12/2026 11:09:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38610,
-    "total_geral": 150392,
+    "total_farmacia": 38607,
+    "total_geral": 150389,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -10608,19 +10608,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 138,
-      "farmacia": 6,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 144,
+      "total": 141,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:33:45",
+      "atualizado_em": "2026-12-18 11:09:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10634,17 +10634,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 9
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 312,
-      "previsao_20_dias": 312,
+      "minimo_alerta": 313,
+      "previsao_20_dias": 313,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 15.59,
-      "total_saida_historica": 1996,
-      "cobertura_dias": 9.2,
+      "media_diaria_saida": 15.62,
+      "total_saida_historica": 1999,
+      "cobertura_dias": 9.0,
       "alerta_estoque": true
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8643,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 3,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:09:40",
+      "item": "Luva de látex tam. M",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8642,
       "item_id": 398,
       "produto_nome": "MASCARA DESCARTAVEL",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:36:22",
       "item": "Cefepima 1g pó injetável",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8143,
-      "item_id": 225,
-      "produto_nome": "Meropenem 1g",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 175,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:36:09",
-      "item": "Meropenem 1g",
       "usuario": "Leiliana"
     }
   ]
