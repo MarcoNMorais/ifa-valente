@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:39:33",
+  "atualizado_em": "18/12/2026 15:39:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111756,
-    "total_farmacia": 38373,
-    "total_geral": 150129,
+    "total_farmacia": 38371,
+    "total_geral": 150127,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -10654,19 +10654,19 @@
       "tipo": "Material",
       "unidade": "Caixa",
       "almoxarifado": 100,
-      "farmacia": 34,
+      "farmacia": 32,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 134,
+      "total": 132,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:33:54",
+      "atualizado_em": "2026-12-18 15:39:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10680,7 +10680,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 134
+          "quantidade": 132
         }
       ],
       "minimo_manual": 0,
@@ -10688,9 +10688,9 @@
       "previsao_20_dias": 155,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 7.7,
-      "total_saida_historica": 986,
-      "cobertura_dias": 17.4,
+      "media_diaria_saida": 7.72,
+      "total_saida_historica": 988,
+      "cobertura_dias": 17.1,
       "alerta_estoque": true
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8667,
+      "item_id": 180,
+      "produto_nome": "Luva de látex tam. P",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:39:46",
+      "item": "Luva de látex tam. P",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8666,
       "item_id": 220,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:45:35",
       "item": "Luva de látex tam. M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8167,
-      "item_id": 185,
-      "produto_nome": "Luva cirúrgica tam. 7,5",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 150,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:45:15",
-      "item": "Luva cirúrgica tam. 7,5",
       "usuario": "Leiliana"
     }
   ]
