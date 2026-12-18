@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:42:23",
+  "atualizado_em": "18/12/2026 15:42:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111563,
-    "total_farmacia": 38507,
-    "total_geral": 150070,
+    "total_farmacia": 38506,
+    "total_geral": 150069,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -7891,19 +7891,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 177,
-      "farmacia": 3,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 180,
+      "total": 179,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 15:42:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7917,7 +7917,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 5
+          "quantidade": 4
         }
       ],
       "minimo_manual": 0,
@@ -7925,9 +7925,9 @@
       "previsao_20_dias": 5,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 0.23,
-      "total_saida_historica": 30,
-      "cobertura_dias": 768.0,
+      "media_diaria_saida": 0.24,
+      "total_saida_historica": 31,
+      "cobertura_dias": 739.1,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8680,
+      "item_id": 175,
+      "produto_nome": "Fita cirúrgica microporosa",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:42:32",
+      "item": "Fita cirúrgica microporosa",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8679,
       "item_id": 227,
       "produto_nome": "Enoxaparina sódica 60mg",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:49:36",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8180,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 2000,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:49:15",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
