@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:08:15",
+  "atualizado_em": "18/12/2026 11:08:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38694,
-    "total_geral": 150476,
+    "total_farmacia": 38654,
+    "total_geral": 150436,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -13900,19 +13900,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 7100,
-      "farmacia": 319,
+      "farmacia": 279,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 7419,
+      "total": 7379,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:32:25",
+      "atualizado_em": "2026-12-18 11:08:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13926,17 +13926,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 364
+          "quantidade": 324
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1187,
-      "previsao_20_dias": 1187,
+      "minimo_alerta": 1194,
+      "previsao_20_dias": 1194,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 59.34,
-      "total_saida_historica": 7596,
-      "cobertura_dias": 125.0,
+      "media_diaria_saida": 59.66,
+      "total_saida_historica": 7636,
+      "cobertura_dias": 123.7,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8634,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:08:23",
+      "item": "Seringa 5ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8633,
       "item_id": 249,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:33:43",
       "item": "Diazepam 10mg/2ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8134,
-      "item_id": 125,
-      "produto_nome": "Diazepam 5mg CPR",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:33:28",
-      "item": "Diazepam 5mg CPR",
       "usuario": "Leiliana"
     }
   ]
