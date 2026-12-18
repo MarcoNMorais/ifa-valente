@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:39:48",
+  "atualizado_em": "18/12/2026 15:39:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111756,
-    "total_farmacia": 38371,
-    "total_geral": 150127,
+    "total_farmacia": 38370,
+    "total_geral": 150126,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -6507,19 +6507,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 322,
-      "farmacia": 40,
+      "farmacia": 39,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 362,
+      "total": 361,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:25:51",
+      "atualizado_em": "2026-12-18 15:39:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6533,7 +6533,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 42
+          "quantidade": 41
         }
       ],
       "minimo_manual": 0,
@@ -6542,8 +6542,8 @@
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 123,
       "media_diaria_saida": 2.72,
-      "total_saida_historica": 334,
-      "cobertura_dias": 133.3,
+      "total_saida_historica": 335,
+      "cobertura_dias": 132.5,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8668,
+      "item_id": 276,
+      "produto_nome": "Esparadrapo 10x4,5",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:39:57",
+      "item": "Esparadrapo 10x4,5",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8667,
       "item_id": 180,
       "produto_nome": "Luva de látex tam. P",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:45:47",
       "item": "Luva de látex tam. P",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8168,
-      "item_id": 181,
-      "produto_nome": "Luva de látex tam. M",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 60,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:45:35",
-      "item": "Luva de látex tam. M",
       "usuario": "Leiliana"
     }
   ]
