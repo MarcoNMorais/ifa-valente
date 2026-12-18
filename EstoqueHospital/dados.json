@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:14:09",
+  "atualizado_em": "18/12/2026 11:14:31",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111826,
+    "total_almoxarifado": 111856,
     "total_farmacia": 38394,
-    "total_geral": 150220,
+    "total_geral": 150250,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -13221,20 +13221,20 @@
       "nome": "Prometazina 25mg/ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 23,
+      "almoxarifado": 53,
       "farmacia": 194,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 217,
+      "total": 247,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
-      "obs": "recebido usf dr toninho",
-      "atualizado_em": "2026-12-18 10:51:57",
+      "obs": "usf populares ",
+      "atualizado_em": "2026-12-18 11:14:29",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13242,7 +13242,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 23
+          "quantidade": 53
         },
         {
           "local": "farmacia",
@@ -13258,7 +13258,7 @@
       "dias_historico": 123,
       "media_diaria_saida": 4.3,
       "total_saida_historica": 529,
-      "cobertura_dias": 50.5,
+      "cobertura_dias": 57.4,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8657,
+      "item_id": 233,
+      "produto_nome": "Prometazina 25mg/ml",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "usf populares ",
+      "criado_em": "2026-12-18 11:14:29",
+      "item": "Prometazina 25mg/ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8656,
       "item_id": 60,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:40:58",
       "item": "Equipo fotossensível",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8157,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 1800,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:40:44",
-      "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
   ]
