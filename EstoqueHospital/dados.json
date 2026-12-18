@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:07:08",
+  "atualizado_em": "18/12/2026 11:07:14",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38861,
-    "total_geral": 150643,
+    "total_farmacia": 38846,
+    "total_geral": 150628,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -8671,19 +8671,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 130,
-      "farmacia": 87,
+      "farmacia": 72,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 217,
+      "total": 202,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 11:07:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8697,17 +8697,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 87
+          "quantidade": 72
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 44,
-      "previsao_20_dias": 44,
+      "minimo_alerta": 47,
+      "previsao_20_dias": 47,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 115,
-      "media_diaria_saida": 2.18,
-      "total_saida_historica": 251,
-      "cobertura_dias": 99.4,
+      "media_diaria_saida": 2.31,
+      "total_saida_historica": 266,
+      "cobertura_dias": 87.3,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8626,
+      "item_id": 350,
+      "produto_nome": "GLICOSE 50% AMP 10ML",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:07:12",
+      "item": "GLICOSE 50% AMP 10ML",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8625,
       "item_id": 61,
       "produto_nome": "Cetoprofeno IM 50mg",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:31:51",
       "item": "Soro glicose 5% 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8126,
-      "item_id": 206,
-      "produto_nome": "Soro glicose 5% 250ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:31:38",
-      "item": "Soro glicose 5% 250ml",
       "usuario": "Leiliana"
     }
   ]
