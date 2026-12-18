@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:10:39",
+  "atualizado_em": "18/12/2026 11:10:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38401,
-    "total_geral": 150183,
+    "total_farmacia": 38400,
+    "total_geral": 150182,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -275,19 +275,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 8,
-      "farmacia": 5,
+      "farmacia": 4,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 13,
+      "total": 12,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 11:10:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -301,7 +301,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 5
+          "quantidade": 4
         }
       ],
       "minimo_manual": 0,
@@ -309,9 +309,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 123,
-      "media_diaria_saida": 0.02,
-      "total_saida_historica": 3,
-      "cobertura_dias": 533.0,
+      "media_diaria_saida": 0.03,
+      "total_saida_historica": 4,
+      "cobertura_dias": 369.0,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8651,
+      "item_id": 303,
+      "produto_nome": "Acetilcisteína XRP",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:10:44",
+      "item": "Acetilcisteína XRP",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8650,
       "item_id": 76,
       "produto_nome": "Escopolamina + Dipirona",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:39:24",
       "item": "Atadura crepon nº 15",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8151,
-      "item_id": 152,
-      "produto_nome": "Atadura crepon nº 10",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 360,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:38:47",
-      "item": "Atadura crepon nº 10",
       "usuario": "Leiliana"
     }
   ]
