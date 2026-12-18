@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:40:26",
+  "atualizado_em": "18/12/2026 15:40:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111708,
-    "total_farmacia": 38417,
-    "total_geral": 150125,
+    "total_farmacia": 38405,
+    "total_geral": 150113,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -16396,19 +16396,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 266,
-      "farmacia": 58,
+      "farmacia": 46,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 324,
+      "total": 312,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 15:40:24",
+      "atualizado_em": "2026-12-18 15:40:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16422,17 +16422,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 72
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 215,
-      "previsao_20_dias": 215,
+      "minimo_alerta": 217,
+      "previsao_20_dias": 217,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 10.74,
-      "total_saida_historica": 1375,
-      "cobertura_dias": 30.2,
+      "media_diaria_saida": 10.84,
+      "total_saida_historica": 1387,
+      "cobertura_dias": 28.8,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8671,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 12,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:40:34",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8670,
       "item_id": 204,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:47:04",
       "item": "Fio Nylon nº 2",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8171,
-      "item_id": 277,
-      "produto_nome": "Luva de vinil M",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 12,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:46:22",
-      "item": "Luva de vinil M",
       "usuario": "Leiliana"
     }
   ]
