@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:10:24",
+  "atualizado_em": "18/12/2026 11:10:31",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38441,
-    "total_geral": 150223,
+    "total_farmacia": 38416,
+    "total_geral": 150198,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -6197,19 +6197,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1725,
-      "farmacia": 50,
+      "farmacia": 25,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1775,
+      "total": 1750,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:32:36",
+      "atualizado_em": "2026-12-18 11:10:29",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6223,17 +6223,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 75
+          "quantidade": 50
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1028,
-      "previsao_20_dias": 1028,
+      "minimo_alerta": 1032,
+      "previsao_20_dias": 1032,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 51.37,
-      "total_saida_historica": 6575,
-      "cobertura_dias": 34.6,
+      "media_diaria_saida": 51.56,
+      "total_saida_historica": 6600,
+      "cobertura_dias": 33.9,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8649,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:10:29",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8648,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:38:21",
       "item": "ATADURA ALGODÃO 20CM",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8149,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 1200,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:37:41",
-      "item": "AGULHA  40X1,2",
       "usuario": "Leiliana"
     }
   ]
