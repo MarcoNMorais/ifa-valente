@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:42:12",
+  "atualizado_em": "18/12/2026 15:42:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111563,
-    "total_farmacia": 38509,
-    "total_geral": 150072,
+    "total_farmacia": 38507,
+    "total_geral": 150070,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -5980,19 +5980,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 30,
+      "farmacia": 28,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 60,
+      "total": 58,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 15:42:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6006,7 +6006,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 30
+          "quantidade": 28
         }
       ],
       "minimo_manual": 0,
@@ -6014,9 +6014,9 @@
       "previsao_20_dias": 8,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 123,
-      "media_diaria_saida": 0.38,
-      "total_saida_historica": 47,
-      "cobertura_dias": 157.0,
+      "media_diaria_saida": 0.4,
+      "total_saida_historica": 49,
+      "cobertura_dias": 145.6,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8679,
+      "item_id": 227,
+      "produto_nome": "Enoxaparina sódica 60mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 2,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:42:21",
+      "item": "Enoxaparina sódica 60mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8678,
       "item_id": 226,
       "produto_nome": "Enoxaparina sódica 40mg",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:49:15",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8179,
-      "item_id": 104,
-      "produto_nome": "Seringa 3ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 1000,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:49:00",
-      "item": "Seringa 3ml",
       "usuario": "Leiliana"
     }
   ]
