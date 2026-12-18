@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:38:07",
+  "atualizado_em": "18/12/2026 15:38:16",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111856,
-    "total_farmacia": 38384,
-    "total_geral": 150240,
+    "total_farmacia": 38364,
+    "total_geral": 150220,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -5050,19 +5050,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 740,
+      "farmacia": 720,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1940,
+      "total": 1920,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 15:38:14",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5076,17 +5076,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 760
+          "quantidade": 740
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 552,
-      "previsao_20_dias": 552,
+      "minimo_alerta": 555,
+      "previsao_20_dias": 555,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 27.58,
-      "total_saida_historica": 3530,
-      "cobertura_dias": 70.3,
+      "media_diaria_saida": 27.73,
+      "total_saida_historica": 3550,
+      "cobertura_dias": 69.2,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8659,
+      "item_id": 68,
+      "produto_nome": "Dexametasona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:38:14",
+      "item": "Dexametasona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8658,
       "item_id": 55,
       "produto_nome": "Benzilpenicilina 1.200",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:41:27",
       "item": "Dispositivo intravenoso Gelco nº 14",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8159,
-      "item_id": 276,
-      "produto_nome": "Esparadrapo 10x4,5",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 90,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:41:16",
-      "item": "Esparadrapo 10x4,5",
       "usuario": "Leiliana"
     }
   ]
