@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 10:51:08",
+  "atualizado_em": "18/12/2026 10:51:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111745,
+    "total_almoxarifado": 111759,
     "total_farmacia": 38901,
-    "total_geral": 150646,
+    "total_geral": 150660,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -6460,20 +6460,20 @@
       "nome": "Escopolamina 20mg",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 250,
+      "almoxarifado": 264,
       "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 310,
+      "total": 324,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
-      "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "obs": "recebido usf dr toninho",
+      "atualizado_em": "2026-12-18 10:51:25",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6481,7 +6481,7 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 250
+          "quantidade": 264
         },
         {
           "local": "farmacia",
@@ -6497,7 +6497,7 @@
       "dias_historico": 128,
       "media_diaria_saida": 4.3,
       "total_saida_historica": 550,
-      "cobertura_dias": 72.1,
+      "cobertura_dias": 75.4,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8622,
+      "item_id": 75,
+      "produto_nome": "Escopolamina 20mg",
+      "tipo": "Entrada no Almoxarifado",
+      "origem": "Entrada externa",
+      "destino": "Almoxarifado",
+      "quantidade": 14,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "recebido usf dr toninho",
+      "criado_em": "2026-12-18 10:51:25",
+      "item": "Escopolamina 20mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8621,
       "item_id": 76,
       "produto_nome": "Escopolamina + Dipirona",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:30:45",
       "item": "Soro fisiológico 100ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8122,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 72,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:30:27",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
   ]
