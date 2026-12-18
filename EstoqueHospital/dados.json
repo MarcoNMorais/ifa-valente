@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "18/12/2026 15:40:07",
+  "atualizado_em": "18/12/2026 15:40:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111756,
-    "total_farmacia": 38369,
+    "total_almoxarifado": 111708,
+    "total_farmacia": 38417,
     "total_geral": 150125,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -16395,8 +16395,8 @@
       "nome": "Soro fisiológico 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 314,
-      "farmacia": 10,
+      "almoxarifado": 266,
+      "farmacia": 58,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16408,7 +16408,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-18 15:40:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16416,13 +16416,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 362
+          "quantidade": 314
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 24
+          "quantidade": 72
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8670,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:40:24",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8669,
       "item_id": 155,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:46:22",
       "item": "Luva de vinil M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8170,
-      "item_id": 279,
-      "produto_nome": "Luva de vinil G",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:46:05",
-      "item": "Luva de vinil G",
       "usuario": "Leiliana"
     }
   ]
