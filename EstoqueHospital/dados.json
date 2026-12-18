@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 15:41:37",
+  "atualizado_em": "18/12/2026 15:41:52",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111563,
-    "total_farmacia": 38523,
-    "total_geral": 150086,
+    "total_farmacia": 38517,
+    "total_geral": 150080,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -3790,19 +3790,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 17,
-      "farmacia": 337,
+      "farmacia": 331,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 354,
+      "total": 348,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "usf populares ",
-      "atualizado_em": "2026-12-18 11:14:07",
+      "atualizado_em": "2026-12-18 15:41:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3816,17 +3816,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 357
+          "quantidade": 351
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 254,
-      "previsao_20_dias": 254,
+      "minimo_alerta": 255,
+      "previsao_20_dias": 255,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 12.7,
-      "total_saida_historica": 1625,
-      "cobertura_dias": 27.9,
+      "media_diaria_saida": 12.74,
+      "total_saida_historica": 1631,
+      "cobertura_dias": 27.3,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8676,
+      "item_id": 60,
+      "produto_nome": "Cetoprofeno EV 100mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 15:41:50",
+      "item": "Cetoprofeno EV 100mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8675,
       "item_id": 203,
       "produto_nome": "Soro fisiológico 250ml",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:48:35",
       "item": "Scalp nº 23",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8176,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 240,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:48:24",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
