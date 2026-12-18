@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "18/12/2026 11:07:45",
+  "atualizado_em": "18/12/2026 11:07:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 111782,
-    "total_farmacia": 38711,
-    "total_geral": 150493,
+    "total_farmacia": 38696,
+    "total_geral": 150478,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -8355,19 +8355,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1080,
-      "farmacia": 120,
+      "farmacia": 105,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1200,
+      "total": 1185,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:29:05",
+      "atualizado_em": "2026-12-18 11:07:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8381,17 +8381,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 120
+          "quantidade": 105
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 455,
-      "previsao_20_dias": 455,
+      "minimo_alerta": 457,
+      "previsao_20_dias": 457,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 22.72,
-      "total_saida_historica": 2908,
-      "cobertura_dias": 52.8,
+      "media_diaria_saida": 22.84,
+      "total_saida_historica": 2923,
+      "cobertura_dias": 51.9,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8631,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-18 11:07:51",
+      "item": "Gelco nº 22",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8630,
       "item_id": 331,
       "produto_nome": "Agulha 30x8",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:33:01",
       "item": "Tramadol 50mg/ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8131,
-      "item_id": 21,
-      "produto_nome": "Clonazepam gotas 25mg/ml",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 12,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:32:48",
-      "item": "Clonazepam gotas 25mg/ml",
       "usuario": "Leiliana"
     }
   ]
