@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:08:02",
+  "atualizado_em": "21/12/2026 14:08:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108900,
-    "total_farmacia": 39230,
-    "total_geral": 148130,
+    "total_farmacia": 39220,
+    "total_geral": 148120,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -4002,19 +4002,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 116,
-      "farmacia": 55,
+      "farmacia": 45,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 171,
+      "total": 161,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 14:08:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4028,17 +4028,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 55
+          "quantidade": 45
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1,
-      "previsao_20_dias": 1,
+      "minimo_alerta": 3,
+      "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
-      "media_diaria_saida": 0.04,
-      "total_saida_historica": 5,
-      "cobertura_dias": 4309.2,
+      "media_diaria_saida": 0.12,
+      "total_saida_historica": 15,
+      "cobertura_dias": 1352.4,
       "alerta_estoque": false
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8799,
+      "item_id": 295,
+      "produto_nome": "Ciprofloxacino 100ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:08:34",
+      "item": "Ciprofloxacino 100ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8798,
       "item_id": 181,
       "produto_nome": "Luva de látex tam. M",
@@ -25647,21 +25662,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-14 15:29:33",
-      "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8299,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:29:11",
       "item": "Soro fisiológico 250ml",
       "usuario": "Leiliana"
     }
