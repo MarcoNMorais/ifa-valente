@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:52:16",
+  "atualizado_em": "21/12/2026 13:52:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109344,
-    "total_farmacia": 39730,
-    "total_geral": 149074,
+    "total_farmacia": 39717,
+    "total_geral": 149061,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -9807,19 +9807,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 50,
-      "farmacia": 28,
+      "farmacia": 15,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 78,
+      "total": 65,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 11:39:02",
+      "atualizado_em": "2026-12-21 13:52:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9833,17 +9833,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 28
+          "quantidade": 15
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 11,
-      "previsao_20_dias": 11,
+      "minimo_alerta": 13,
+      "previsao_20_dias": 13,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 130,
-      "media_diaria_saida": 0.53,
-      "total_saida_historica": 69,
-      "cobertura_dias": 147.0,
+      "media_diaria_saida": 0.63,
+      "total_saida_historica": 82,
+      "cobertura_dias": 103.0,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8733,
+      "item_id": 241,
+      "produto_nome": "Lactulose solução",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 13,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:52:28",
+      "item": "Lactulose solução",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8732,
       "item_id": 404,
       "produto_nome": "soro glicofidiologoco",
@@ -25641,21 +25656,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-14 15:08:34",
-      "item": "ACIDO ASCORBICO",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8233,
-      "item_id": 384,
-      "produto_nome": "ACIDO ASCORBICO",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 180,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:08:23",
       "item": "ACIDO ASCORBICO",
       "usuario": "Leiliana"
     }
