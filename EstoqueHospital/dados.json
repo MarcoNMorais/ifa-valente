@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:02:44",
+  "atualizado_em": "21/12/2026 14:03:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108924,
-    "total_farmacia": 39543,
-    "total_geral": 148467,
+    "total_farmacia": 39537,
+    "total_geral": 148461,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2612,19 +2612,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 230,
-      "farmacia": 76,
+      "farmacia": 70,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 306,
+      "total": 300,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 15:38:05",
+      "atualizado_em": "2026-12-21 14:03:09",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2638,17 +2638,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 76
+          "quantidade": 70
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 144,
-      "previsao_20_dias": 144,
+      "minimo_alerta": 145,
+      "previsao_20_dias": 145,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 7.16,
-      "total_saida_historica": 938,
-      "cobertura_dias": 42.7,
+      "media_diaria_saida": 7.21,
+      "total_saida_historica": 944,
+      "cobertura_dias": 41.6,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8775,
+      "item_id": 55,
+      "produto_nome": "Benzilpenicilina 1.200",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:03:09",
+      "item": "Benzilpenicilina 1.200",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8774,
       "item_id": 277,
       "produto_nome": "Luva de vinil M",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:24:04",
       "item": "Scalp nº 21",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8275,
-      "item_id": 76,
-      "produto_nome": "Escopolamina + Dipirona",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 300,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:23:46",
-      "item": "Escopolamina + Dipirona",
       "usuario": "Leiliana"
     }
   ]
