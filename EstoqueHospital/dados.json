@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:04:32",
+  "atualizado_em": "21/12/2026 14:04:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108924,
-    "total_farmacia": 39347,
-    "total_geral": 148271,
+    "total_farmacia": 39346,
+    "total_geral": 148270,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -12970,19 +12970,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 14,
-      "farmacia": 52,
+      "farmacia": 51,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 66,
+      "total": 65,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:22:44",
+      "atualizado_em": "2026-12-21 14:04:45",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12996,17 +12996,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 52
+          "quantidade": 51
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 5,
-      "previsao_20_dias": 5,
+      "minimo_alerta": 6,
+      "previsao_20_dias": 6,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
       "media_diaria_saida": 0.25,
-      "total_saida_historica": 31,
-      "cobertura_dias": 268.3,
+      "total_saida_historica": 32,
+      "cobertura_dias": 255.9,
       "alerta_estoque": false
     },
     {
@@ -18159,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8784,
+      "item_id": 260,
+      "produto_nome": "Paracetamol gotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:04:45",
+      "item": "Paracetamol gotas",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8783,
       "item_id": 99,
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:25:58",
       "item": "Hemitartarato de Norepinefrina",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8284,
-      "item_id": 176,
-      "produto_nome": "Gelco nº 24",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:25:47",
-      "item": "Gelco nº 24",
       "usuario": "Leiliana"
     }
   ]
