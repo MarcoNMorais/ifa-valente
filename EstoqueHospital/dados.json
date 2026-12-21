@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:46",
+  "atualizado_em": "21/12/2026 11:37:54",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 110875,
-    "total_farmacia": 39190,
+    "total_almoxarifado": 110275,
+    "total_farmacia": 39790,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -612,8 +612,8 @@
       "nome": "AGULHA  40X1,2",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4400,
-      "farmacia": 495,
+      "almoxarifado": 3800,
+      "farmacia": 1095,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -625,7 +625,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 11:10:22",
+      "atualizado_em": "2026-12-21 11:37:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -633,13 +633,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4400
+          "quantidade": 3800
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 495
+          "quantidade": 1095
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8689,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 600,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:37:52",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8688,
       "item_id": 98,
       "produto_nome": "Scalp nº 23",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:52:14",
       "item": "KIT ACESSO CENTRAL",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8189,
-      "item_id": 415,
-      "produto_nome": "tubo endotraqueal n°7,5",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:51:55",
-      "item": "tubo endotraqueal n°7,5",
       "usuario": "Leiliana"
     }
   ]
