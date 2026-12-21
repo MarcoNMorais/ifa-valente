@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 16:38:13",
+  "atualizado_em": "21/12/2026 16:38:32",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 108630,
-    "total_farmacia": 38731,
+    "total_almoxarifado": 108470,
+    "total_farmacia": 38891,
     "total_geral": 147361,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -2313,8 +2313,8 @@
       "nome": "Atensina 0,100mg CPR",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 160,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 160,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -2326,12 +2326,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 16:38:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 160
@@ -18154,6 +18154,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8841,
+      "item_id": 37,
+      "produto_nome": "Atensina 0,100mg CPR",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 160,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 16:38:30",
+      "item": "Atensina 0,100mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8840,
       "item_id": 276,
       "produto_nome": "Esparadrapo 10x4,5",
@@ -25636,21 +25651,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:44:31",
       "item": "Luva de látex tam. P",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8341,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:44:21",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
