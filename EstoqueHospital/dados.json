@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:38:38",
+  "atualizado_em": "21/12/2026 11:38:51",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109645,
-    "total_farmacia": 40420,
+    "total_almoxarifado": 109525,
+    "total_farmacia": 40540,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -1837,8 +1837,8 @@
       "nome": "Atadura crepon nº 15",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1466,
-      "farmacia": 189,
+      "almoxarifado": 1346,
+      "farmacia": 309,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -1850,7 +1850,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 11:38:49",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1858,13 +1858,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1466
+          "quantidade": 1346
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 189
+          "quantidade": 309
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8692,
+      "item_id": 151,
+      "produto_nome": "Atadura crepon nº 15",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 120,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:38:49",
+      "item": "Atadura crepon nº 15",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8691,
       "item_id": 404,
       "produto_nome": "soro glicofidiologoco",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:53:53",
       "item": "cateter tipo oculos inf",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8192,
-      "item_id": 158,
-      "produto_nome": "Equipo para transfusão",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:53:04",
-      "item": "Equipo para transfusão",
       "usuario": "Leiliana"
     }
   ]
