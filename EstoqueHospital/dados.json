@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:38:03",
+  "atualizado_em": "21/12/2026 11:38:38",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109675,
-    "total_farmacia": 40390,
+    "total_almoxarifado": 109645,
+    "total_farmacia": 40420,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -16441,8 +16441,8 @@
       "nome": "soro glicofidiologoco",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 117,
-      "farmacia": 2,
+      "almoxarifado": 87,
+      "farmacia": 32,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16454,7 +16454,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 11:38:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16462,13 +16462,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 117
+          "quantidade": 87
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 2
+          "quantidade": 32
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8691,
+      "item_id": 404,
+      "produto_nome": "soro glicofidiologoco",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:38:36",
+      "item": "soro glicofidiologoco",
+      "usuario": "Assucena"
+    },
     {
       "id": 8690,
       "item_id": 331,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:53:04",
       "item": "Equipo para transfusão",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8191,
-      "item_id": 163,
-      "produto_nome": "Eletrodo ECG descartável",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 24,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:52:42",
-      "item": "Eletrodo ECG descartável",
       "usuario": "Leiliana"
     }
   ]
