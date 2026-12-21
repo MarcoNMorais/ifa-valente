@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:02:30",
+  "atualizado_em": "21/12/2026 14:02:44",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108924,
-    "total_farmacia": 39544,
-    "total_geral": 148468,
+    "total_farmacia": 39543,
+    "total_geral": 148467,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -10758,19 +10758,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 645,
-      "farmacia": 7,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 652,
+      "total": 651,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 14:02:42",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10784,7 +10784,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 7
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
@@ -10793,8 +10793,8 @@
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
       "media_diaria_saida": 0.02,
-      "total_saida_historica": 2,
-      "cobertura_dias": 41076.0,
+      "total_saida_historica": 3,
+      "cobertura_dias": 27342.0,
       "alerta_estoque": false
     },
     {
@@ -18159,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8774,
+      "item_id": 277,
+      "produto_nome": "Luva de vinil M",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:02:42",
+      "item": "Luva de vinil M",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8773,
       "item_id": 28,
@@ -25641,21 +25656,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-14 15:23:46",
-      "item": "Escopolamina + Dipirona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8274,
-      "item_id": 76,
-      "produto_nome": "Escopolamina + Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:23:38",
       "item": "Escopolamina + Dipirona",
       "usuario": "Leiliana"
     }
