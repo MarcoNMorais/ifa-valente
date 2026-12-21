@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:12:10",
+  "atualizado_em": "21/12/2026 14:12:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108900,
-    "total_farmacia": 38969,
-    "total_geral": 147869,
+    "total_farmacia": 38964,
+    "total_geral": 147864,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2228,28 +2228,22 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 160,
-      "farmacia": 5,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 165,
+      "total": 160,
       "minimo": 0,
-      "validade": "10/27",
+      "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
-      "validade_mais_proxima": "10/27",
-      "vencimento_mais_proximo": "10/27",
+      "atualizado_em": "2026-12-21 14:12:21",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
       "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "10/27",
-          "lote": "",
-          "quantidade": 5
-        },
         {
           "local": "almoxarifado",
           "validade": "",
@@ -2258,13 +2252,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 25,
-      "previsao_20_dias": 25,
+      "minimo_alerta": 26,
+      "previsao_20_dias": 26,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 1.22,
-      "total_saida_historica": 160,
-      "cobertura_dias": 135.1,
+      "media_diaria_saida": 1.26,
+      "total_saida_historica": 165,
+      "cobertura_dias": 127.0,
       "alerta_estoque": false
     },
     {
@@ -18166,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8814,
+      "item_id": 42,
+      "produto_nome": "Atenolol 25mg CPR",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 5,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:12:21",
+      "item": "Atenolol 25mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8813,
       "item_id": 28,
       "produto_nome": "Dipirona 500mg",
@@ -25648,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:39:25",
       "item": "Cetoprofeno EV 100mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8314,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:39:14",
-      "item": "Polifix",
       "usuario": "Leiliana"
     }
   ]
