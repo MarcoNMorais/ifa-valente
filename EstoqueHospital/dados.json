@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:09:29",
+  "atualizado_em": "21/12/2026 14:09:43",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108900,
-    "total_farmacia": 39152,
-    "total_geral": 148052,
+    "total_farmacia": 39122,
+    "total_geral": 148022,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -5452,19 +5452,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 360,
+      "farmacia": 330,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1560,
+      "total": 1530,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:57:19",
+      "atualizado_em": "2026-12-21 14:09:41",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5478,17 +5478,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 440
+          "quantidade": 410
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 843,
-      "previsao_20_dias": 843,
+      "minimo_alerta": 848,
+      "previsao_20_dias": 848,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 42.14,
-      "total_saida_historica": 5520,
-      "cobertura_dias": 37.0,
+      "media_diaria_saida": 42.37,
+      "total_saida_historica": 5550,
+      "cobertura_dias": 36.1,
       "alerta_estoque": false
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8803,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:09:41",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8802,
       "item_id": 228,
       "produto_nome": "Omeprazol sódico 40mg AMP",
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:33:30",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8303,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 15,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:33:20",
-      "item": "Ceftriaxona 1g",
       "usuario": "Leiliana"
     }
   ]
