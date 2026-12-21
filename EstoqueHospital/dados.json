@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 13:54:54",
+  "atualizado_em": "21/12/2026 13:55:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109294,
-    "total_farmacia": 39592,
+    "total_almoxarifado": 109054,
+    "total_farmacia": 39832,
     "total_geral": 148886,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -572,8 +572,8 @@
       "nome": "AGUA P/ INJ",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 240,
-      "farmacia": 10,
+      "almoxarifado": 0,
+      "farmacia": 250,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -585,21 +585,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:54:52",
+      "atualizado_em": "2026-12-21 13:55:06",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 240
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 250
         }
       ],
       "minimo_manual": 0,
@@ -18166,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8743,
+      "item_id": 382,
+      "produto_nome": "AGUA P/ INJ",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 240,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:55:06",
+      "item": "AGUA P/ INJ",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8742,
       "item_id": 382,
       "produto_nome": "AGUA P/ INJ",
@@ -25647,21 +25656,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-14 15:12:13",
-      "item": "Equipo macrogotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8243,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 150,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:11:56",
       "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
