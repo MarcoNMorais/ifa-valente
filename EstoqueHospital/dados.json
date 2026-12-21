@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:10:14",
+  "atualizado_em": "21/12/2026 14:10:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108900,
-    "total_farmacia": 39072,
-    "total_geral": 147972,
+    "total_farmacia": 39042,
+    "total_geral": 147942,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -4896,19 +4896,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 120,
+      "farmacia": 90,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 120,
+      "total": 90,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 11:06:57",
+      "atualizado_em": "2026-12-21 14:10:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4916,17 +4916,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 120
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 214,
-      "previsao_20_dias": 214,
+      "minimo_alerta": 219,
+      "previsao_20_dias": 219,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 10.69,
-      "total_saida_historica": 1400,
-      "cobertura_dias": 11.2,
+      "media_diaria_saida": 10.92,
+      "total_saida_historica": 1430,
+      "cobertura_dias": 8.2,
       "alerta_estoque": true
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8806,
+      "item_id": 66,
+      "produto_nome": "Complexo B",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:10:23",
+      "item": "Complexo B",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8805,
       "item_id": 78,
       "produto_nome": "Furosemida",
@@ -25648,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:34:06",
       "item": "Agulha 25x8",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8306,
-      "item_id": 256,
-      "produto_nome": "Simeticona gotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:33:56",
-      "item": "Simeticona gotas",
       "usuario": "Leiliana"
     }
   ]
