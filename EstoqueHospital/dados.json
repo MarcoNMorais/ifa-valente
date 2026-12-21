@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 14:07:18",
+  "atualizado_em": "21/12/2026 14:07:41",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 108924,
-    "total_farmacia": 39212,
+    "total_almoxarifado": 108900,
+    "total_farmacia": 39236,
     "total_geral": 148136,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -7472,8 +7472,8 @@
       "nome": "Fio categute nº 0",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 72,
-      "farmacia": 0,
+      "almoxarifado": 48,
+      "farmacia": 24,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -7485,7 +7485,7 @@
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 14:07:39",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7493,7 +7493,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 72
+          "quantidade": 48
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 24
         }
       ],
       "minimo_manual": 0,
@@ -18160,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8796,
+      "item_id": 322,
+      "produto_nome": "Fio categute nº 0",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:07:39",
+      "item": "Fio categute nº 0",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8795,
       "item_id": 393,
       "produto_nome": "NYLON N°3",
@@ -25642,21 +25663,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:28:48",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8296,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:28:39",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
