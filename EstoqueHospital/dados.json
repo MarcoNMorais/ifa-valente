@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:58:39",
+  "atualizado_em": "21/12/2026 13:59:30",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109054,
-    "total_farmacia": 39584,
-    "total_geral": 148638,
+    "total_almoxarifado": 109004,
+    "total_farmacia": 39633,
+    "total_geral": 148637,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -10804,19 +10804,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1290,
-      "farmacia": 199,
+      "farmacia": 198,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1489,
+      "total": 1488,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 13:58:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10830,7 +10830,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 199
+          "quantidade": 198
         }
       ],
       "minimo_manual": 0,
@@ -10839,8 +10839,8 @@
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
       "media_diaria_saida": 4.06,
-      "total_saida_historica": 511,
-      "cobertura_dias": 367.2,
+      "total_saida_historica": 512,
+      "cobertura_dias": 366.2,
       "alerta_estoque": false
     },
     {
@@ -13727,8 +13727,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 5650,
-      "farmacia": 36,
+      "almoxarifado": 5600,
+      "farmacia": 86,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13740,7 +13740,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:50:56",
+      "atualizado_em": "2026-12-21 13:59:28",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13748,13 +13748,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 5650
+          "quantidade": 5600
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 96
+          "quantidade": 146
         }
       ],
       "minimo_manual": 0,
@@ -18159,6 +18159,36 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8761,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:59:28",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
+    {
+      "id": 8760,
+      "item_id": 278,
+      "produto_nome": "Luva de vinil P",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:58:52",
+      "item": "Luva de vinil P",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8759,
       "item_id": 199,
@@ -25627,36 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:17:58",
       "item": "Luva de látex tam. M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8261,
-      "item_id": 181,
-      "produto_nome": "Luva de látex tam. M",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:17:45",
-      "item": "Luva de látex tam. M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8260,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 13,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:17:17",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Leiliana"
     }
   ]
