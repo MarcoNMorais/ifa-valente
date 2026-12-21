@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 14:12:54",
+  "atualizado_em": "21/12/2026 16:34:33",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 108900,
-    "total_farmacia": 38957,
+    "total_almoxarifado": 108650,
+    "total_farmacia": 39207,
     "total_geral": 147857,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -13727,8 +13727,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 5550,
-      "farmacia": 56,
+      "almoxarifado": 5300,
+      "farmacia": 306,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13740,7 +13740,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 14:05:07",
+      "atualizado_em": "2026-12-21 16:34:31",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13748,13 +13748,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 5550
+          "quantidade": 5300
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 116
+          "quantidade": 366
         }
       ],
       "minimo_manual": 0,
@@ -18159,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8818,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 250,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 16:34:31",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8817,
       "item_id": 249,
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:40:19",
       "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8318,
-      "item_id": 276,
-      "produto_nome": "Esparadrapo 10x4,5",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:40:08",
-      "item": "Esparadrapo 10x4,5",
       "usuario": "Leiliana"
     }
   ]
