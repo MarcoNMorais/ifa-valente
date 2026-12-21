@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:11",
+  "atualizado_em": "21/12/2026 11:37:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111315,
-    "total_farmacia": 38750,
+    "total_almoxarifado": 111285,
+    "total_farmacia": 38780,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -8578,8 +8578,8 @@
       "nome": "Glicerina 12%",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 77,
-      "farmacia": 8,
+      "almoxarifado": 47,
+      "farmacia": 38,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -8591,7 +8591,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 11:37:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8599,13 +8599,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 77
+          "quantidade": 47
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 8
+          "quantidade": 38
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8684,
+      "item_id": 294,
+      "produto_nome": "Glicerina 12%",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:37:12",
+      "item": "Glicerina 12%",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8683,
       "item_id": 204,
       "produto_nome": "Soro fisiológico 500ml",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:50:50",
       "item": "Sonda Foley nº 18",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8184,
-      "item_id": 173,
-      "produto_nome": "Sonda Foley nº 16 - 2 vias",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:50:30",
-      "item": "Sonda Foley nº 16 - 2 vias",
       "usuario": "Leiliana"
     }
   ]
