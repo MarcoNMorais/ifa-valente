@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:09:43",
+  "atualizado_em": "21/12/2026 14:10:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108900,
-    "total_farmacia": 39122,
-    "total_geral": 148022,
+    "total_farmacia": 39102,
+    "total_geral": 148002,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -401,19 +401,19 @@
       "tipo": "Medicamento",
       "unidade": "Ampola",
       "almoxarifado": 0,
-      "farmacia": 80,
+      "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 80,
+      "total": 60,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 14:03:26",
+      "atualizado_em": "2026-12-21 14:10:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -421,17 +421,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 140,
-      "previsao_20_dias": 140,
+      "minimo_alerta": 144,
+      "previsao_20_dias": 144,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 109,
-      "media_diaria_saida": 6.97,
-      "total_saida_historica": 760,
-      "cobertura_dias": 11.5,
+      "media_diaria_saida": 7.16,
+      "total_saida_historica": 780,
+      "cobertura_dias": 8.4,
       "alerta_estoque": true
     },
     {
@@ -18166,6 +18166,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8804,
+      "item_id": 384,
+      "produto_nome": "ACIDO ASCORBICO",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:10:01",
+      "item": "ACIDO ASCORBICO",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8803,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25647,21 +25662,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-14 15:33:41",
-      "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8304,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:33:30",
       "item": "Soro fisiológico 250ml",
       "usuario": "Leiliana"
     }
