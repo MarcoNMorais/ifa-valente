@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 14:05:32",
+  "atualizado_em": "21/12/2026 14:05:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108924,
-    "total_farmacia": 39266,
-    "total_geral": 148190,
+    "total_farmacia": 39242,
+    "total_geral": 148166,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -1792,19 +1792,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3036,
-      "farmacia": 206,
+      "farmacia": 182,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3242,
+      "total": 3218,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:49:49",
+      "atualizado_em": "2026-12-21 14:05:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1818,17 +1818,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 218
+          "quantidade": 194
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 160,
-      "previsao_20_dias": 160,
+      "minimo_alerta": 163,
+      "previsao_20_dias": 163,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 7.95,
-      "total_saida_historica": 1042,
-      "cobertura_dias": 407.6,
+      "media_diaria_saida": 8.14,
+      "total_saida_historica": 1066,
+      "cobertura_dias": 395.5,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8789,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:05:44",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8788,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:26:51",
       "item": "Polifix",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8289,
-      "item_id": 199,
-      "produto_nome": "Lençol descartável papel",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:26:44",
-      "item": "Lençol descartável papel",
       "usuario": "Leiliana"
     }
   ]
