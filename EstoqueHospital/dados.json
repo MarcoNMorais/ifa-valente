@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 16:37:20",
+  "atualizado_em": "21/12/2026 16:37:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108630,
-    "total_farmacia": 38924,
-    "total_geral": 147554,
+    "total_farmacia": 38844,
+    "total_geral": 147474,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -13722,19 +13722,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 5300,
-      "farmacia": 306,
+      "farmacia": 226,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5606,
+      "total": 5526,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 16:34:31",
+      "atualizado_em": "2026-12-21 16:37:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13748,17 +13748,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 366
+          "quantidade": 286
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1331,
-      "previsao_20_dias": 1331,
+      "minimo_alerta": 1344,
+      "previsao_20_dias": 1344,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 66.55,
-      "total_saida_historica": 8718,
-      "cobertura_dias": 84.2,
+      "media_diaria_saida": 67.16,
+      "total_saida_historica": 8798,
+      "cobertura_dias": 82.3,
       "alerta_estoque": false
     },
     {
@@ -18153,6 +18153,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8835,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 80,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 16:37:26",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8834,
       "item_id": 274,
@@ -25636,21 +25651,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:43:37",
       "item": "Lactulose solução",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8335,
-      "item_id": 256,
-      "produto_nome": "Simeticona gotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:43:20",
-      "item": "Simeticona gotas",
       "usuario": "Leiliana"
     }
   ]
