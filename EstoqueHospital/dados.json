@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:39:11",
+  "atualizado_em": "21/12/2026 11:39:20",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109497,
-    "total_farmacia": 40568,
+    "total_almoxarifado": 109494,
+    "total_farmacia": 40571,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -4357,8 +4357,8 @@
       "nome": "CLOREXIDINA 2% ALCOOLICA",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 5,
-      "farmacia": 0,
+      "almoxarifado": 2,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -4370,7 +4370,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 11:39:18",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4378,7 +4378,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 5
+          "quantidade": 2
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 3
         }
       ],
       "minimo_manual": 0,
@@ -18154,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8696,
+      "item_id": 389,
+      "produto_nome": "CLOREXIDINA 2% ALCOOLICA",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 3,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:39:18",
+      "item": "CLOREXIDINA 2% ALCOOLICA",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8695,
       "item_id": 381,
       "produto_nome": "AGUA OXIGENADA VOL 10",
@@ -25636,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:01:06",
       "item": "Dexametasona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8196,
-      "item_id": 57,
-      "produto_nome": "Bromoprida 5mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:00:47",
-      "item": "Bromoprida 5mg",
       "usuario": "Leiliana"
     }
   ]
