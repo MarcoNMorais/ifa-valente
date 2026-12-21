@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:50:11",
+  "atualizado_em": "21/12/2026 13:50:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109494,
-    "total_farmacia": 39801,
-    "total_geral": 149295,
+    "total_farmacia": 39800,
+    "total_geral": 149294,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -3334,19 +3334,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 21,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 51,
+      "total": 50,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:46:14",
+      "atualizado_em": "2026-12-21 13:50:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3360,7 +3360,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 21
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
@@ -3368,9 +3368,9 @@
       "previsao_20_dias": 14,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 0.66,
-      "total_saida_historica": 87,
-      "cobertura_dias": 76.8,
+      "media_diaria_saida": 0.67,
+      "total_saida_historica": 88,
+      "cobertura_dias": 74.4,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8723,
+      "item_id": 200,
+      "produto_nome": "Caixa de perfurocortante",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:50:20",
+      "item": "Caixa de perfurocortante",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8722,
       "item_id": 185,
       "produto_nome": "Luva cirúrgica tam. 7,5",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:06:22",
       "item": "Ondansetrona 2mg/ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8223,
-      "item_id": 66,
-      "produto_nome": "Complexo B",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 110,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:06:09",
-      "item": "Complexo B",
       "usuario": "Leiliana"
     }
   ]
