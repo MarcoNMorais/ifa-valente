@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 14:00:10",
+  "atualizado_em": "21/12/2026 14:00:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 108954,
-    "total_farmacia": 39622,
+    "total_almoxarifado": 108924,
+    "total_farmacia": 39652,
     "total_geral": 148576,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -13819,8 +13819,8 @@
       "nome": "Seringa 20ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 7000,
-      "farmacia": 85,
+      "almoxarifado": 6970,
+      "farmacia": 115,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13832,7 +13832,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:51:25",
+      "atualizado_em": "2026-12-21 14:00:50",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13840,13 +13840,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 7050
+          "quantidade": 7020
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 140
         }
       ],
       "minimo_manual": 0,
@@ -18159,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8765,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 14:00:50",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8764,
       "item_id": 389,
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:18:53",
       "item": "Atadura crepon nº 10",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8265,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:18:45",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
   ]
