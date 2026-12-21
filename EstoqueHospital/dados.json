@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:52:52",
+  "atualizado_em": "21/12/2026 13:53:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109344,
-    "total_farmacia": 39714,
-    "total_geral": 149058,
+    "total_farmacia": 39713,
+    "total_geral": 149057,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -6903,19 +6903,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 20,
-      "farmacia": 44,
+      "farmacia": 43,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 64,
+      "total": 63,
       "minimo": 0,
       "validade": "2027-02",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 13:53:00",
       "validade_mais_proxima": "2027-02",
       "vencimento_mais_proximo": "2027-02",
       "lotes_validade": [
@@ -6923,7 +6923,7 @@
           "local": "farmacia",
           "validade": "2027-02",
           "lote": "",
-          "quantidade": 27
+          "quantidade": 26
         },
         {
           "local": "farmacia",
@@ -6943,9 +6943,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 0.04,
-      "total_saida_historica": 5,
-      "cobertura_dias": 1676.8,
+      "media_diaria_saida": 0.05,
+      "total_saida_historica": 6,
+      "cobertura_dias": 1375.5,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8735,
+      "item_id": 5,
+      "produto_nome": "Etomidato 2mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:53:00",
+      "item": "Etomidato 2mg/ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8734,
       "item_id": 1,
       "produto_nome": "Fentanila solução 50mcg/ml",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:10:15",
       "item": "Soro fisiológico 250ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8235,
-      "item_id": 199,
-      "produto_nome": "Lençol descartável papel",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:08:46",
-      "item": "Lençol descartável papel",
       "usuario": "Leiliana"
     }
   ]
