@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:54",
+  "atualizado_em": "21/12/2026 11:38:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 110275,
-    "total_farmacia": 39790,
+    "total_almoxarifado": 109675,
+    "total_farmacia": 40390,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -876,8 +876,8 @@
       "nome": "Agulha 30x8",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 3500,
-      "farmacia": 9435,
+      "almoxarifado": 2900,
+      "farmacia": 10035,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -889,7 +889,7 @@
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-18 11:07:43",
+      "atualizado_em": "2026-12-21 11:38:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -897,13 +897,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 3500
+          "quantidade": 2900
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 9485
+          "quantidade": 10085
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8690,
+      "item_id": 331,
+      "produto_nome": "Agulha 30x8",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 600,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:38:01",
+      "item": "Agulha 30x8",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8689,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:52:42",
       "item": "Eletrodo ECG descartável",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8190,
-      "item_id": 402,
-      "produto_nome": "KIT ACESSO CENTRAL",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:52:14",
-      "item": "KIT ACESSO CENTRAL",
       "usuario": "Leiliana"
     }
   ]
