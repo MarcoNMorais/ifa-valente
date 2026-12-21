@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:17",
+  "atualizado_em": "21/12/2026 11:37:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111285,
-    "total_farmacia": 38780,
+    "total_almoxarifado": 111275,
+    "total_farmacia": 38790,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -10607,8 +10607,8 @@
       "nome": "Luva de látex tam. M",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 138,
-      "farmacia": 3,
+      "almoxarifado": 128,
+      "farmacia": 13,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10620,7 +10620,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 11:09:40",
+      "atualizado_em": "2026-12-21 11:37:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10628,13 +10628,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 138
+          "quantidade": 128
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 6
+          "quantidade": 16
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8685,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:37:22",
+      "item": "Luva de látex tam. M",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8684,
       "item_id": 294,
       "produto_nome": "Glicerina 12%",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:51:07",
       "item": "Sonda Foley nº 16",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8185,
-      "item_id": 312,
-      "produto_nome": "Sonda Foley nº 18",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:50:50",
-      "item": "Sonda Foley nº 18",
       "usuario": "Leiliana"
     }
   ]
