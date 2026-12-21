@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 16:38:32",
+  "atualizado_em": "21/12/2026 16:38:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38891,
-    "total_geral": 147361,
+    "total_farmacia": 38881,
+    "total_geral": 147351,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2314,37 +2314,43 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 160,
+      "farmacia": 150,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 160,
+      "total": 150,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 16:38:30",
+      "atualizado_em": "2026-12-21 16:38:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "farmacia",
+          "local": "almoxarifado",
           "validade": "",
           "lote": "",
           "quantidade": 160
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 150
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 10,
-      "previsao_20_dias": 10,
+      "minimo_alerta": 11,
+      "previsao_20_dias": 11,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 0.46,
-      "total_saida_historica": 60,
-      "cobertura_dias": 349.3,
+      "media_diaria_saida": 0.53,
+      "total_saida_historica": 70,
+      "cobertura_dias": 280.7,
       "alerta_estoque": false
     },
     {
@@ -18154,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8842,
+      "item_id": 37,
+      "produto_nome": "Atensina 0,100mg CPR",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 16:38:40",
+      "item": "Atensina 0,100mg CPR",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8841,
       "item_id": 37,
       "produto_nome": "Atensina 0,100mg CPR",
@@ -25636,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:44:40",
       "item": "Bolsa coletora",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8342,
-      "item_id": 180,
-      "produto_nome": "Luva de látex tam. P",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:44:31",
-      "item": "Luva de látex tam. P",
       "usuario": "Leiliana"
     }
   ]
