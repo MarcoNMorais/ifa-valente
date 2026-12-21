@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:24",
+  "atualizado_em": "21/12/2026 11:37:31",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111275,
-    "total_farmacia": 38790,
+    "total_almoxarifado": 111075,
+    "total_farmacia": 38990,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -8354,8 +8354,8 @@
       "nome": "Gelco nº 22",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1080,
-      "farmacia": 105,
+      "almoxarifado": 880,
+      "farmacia": 305,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -8367,7 +8367,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 11:07:51",
+      "atualizado_em": "2026-12-21 11:37:29",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8375,13 +8375,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1080
+          "quantidade": 880
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 105
+          "quantidade": 305
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8686,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 200,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:37:29",
+      "item": "Gelco nº 22",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8685,
       "item_id": 181,
       "produto_nome": "Luva de látex tam. M",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:51:23",
       "item": "Sonda Nasogástrica nº 20",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8186,
-      "item_id": 313,
-      "produto_nome": "Sonda Foley nº 16",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:51:07",
-      "item": "Sonda Foley nº 16",
       "usuario": "Leiliana"
     }
   ]
