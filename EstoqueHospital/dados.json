@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:49:33",
+  "atualizado_em": "21/12/2026 13:49:51",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109494,
-    "total_farmacia": 39824,
-    "total_geral": 149318,
+    "total_farmacia": 39812,
+    "total_geral": 149306,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -1798,19 +1798,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3036,
-      "farmacia": 218,
+      "farmacia": 206,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3254,
+      "total": 3242,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 13:49:49",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1824,17 +1824,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 230
+          "quantidade": 218
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 158,
-      "previsao_20_dias": 158,
+      "minimo_alerta": 160,
+      "previsao_20_dias": 160,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 7.86,
-      "total_saida_historica": 1030,
-      "cobertura_dias": 413.9,
+      "media_diaria_saida": 7.95,
+      "total_saida_historica": 1042,
+      "cobertura_dias": 407.6,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8720,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 12,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:49:49",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8719,
       "item_id": 197,
       "produto_nome": "Atadura gessada nº 15",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:05:46",
       "item": "Polifix",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8220,
-      "item_id": 285,
-      "produto_nome": "Agulha 30x7",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:05:34",
-      "item": "Agulha 30x7",
       "usuario": "Leiliana"
     }
   ]
