@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:49:12",
+  "atualizado_em": "21/12/2026 13:49:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109494,
-    "total_farmacia": 39848,
-    "total_geral": 149342,
+    "total_farmacia": 39836,
+    "total_geral": 149330,
     "perto_de_terminar": 29,
     "zerados": 15
   },
@@ -1890,19 +1890,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 324,
-      "farmacia": 96,
+      "farmacia": 84,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 420,
+      "total": 408,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-17 16:18:44",
+      "atualizado_em": "2026-12-21 13:49:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1916,17 +1916,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 96
+          "quantidade": 84
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 15,
-      "previsao_20_dias": 15,
+      "minimo_alerta": 17,
+      "previsao_20_dias": 17,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 0.73,
-      "total_saida_historica": 96,
-      "cobertura_dias": 573.1,
+      "media_diaria_saida": 0.82,
+      "total_saida_historica": 108,
+      "cobertura_dias": 494.9,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8718,
+      "item_id": 153,
+      "produto_nome": "Atadura crepon nº 20",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 12,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:49:20",
+      "item": "Atadura crepon nº 20",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8717,
       "item_id": 201,
       "produto_nome": "Soro Ringer Lactato 500ml",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:05:24",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8218,
-      "item_id": 104,
-      "produto_nome": "Seringa 3ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:05:13",
-      "item": "Seringa 3ml",
       "usuario": "Leiliana"
     }
   ]
