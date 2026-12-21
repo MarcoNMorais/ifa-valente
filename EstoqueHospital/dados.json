@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:37:01",
+  "atualizado_em": "21/12/2026 11:37:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 111363,
-    "total_farmacia": 38702,
+    "total_almoxarifado": 111315,
+    "total_farmacia": 38750,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -16395,8 +16395,8 @@
       "nome": "Soro fisiológico 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 266,
-      "farmacia": 46,
+      "almoxarifado": 218,
+      "farmacia": 94,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16408,7 +16408,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 15:40:34",
+      "atualizado_em": "2026-12-21 11:37:05",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16416,13 +16416,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 314
+          "quantidade": 266
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 108
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8683,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:37:05",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 8682,
       "item_id": 220,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 14:50:30",
       "item": "Sonda Foley nº 16 - 2 vias",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8183,
-      "item_id": 108,
-      "produto_nome": "Sonda de Aspiração nº 6",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:50:09",
-      "item": "Sonda de Aspiração nº 6",
       "usuario": "Leiliana"
     }
   ]
