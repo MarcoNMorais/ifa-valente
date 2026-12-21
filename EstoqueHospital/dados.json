@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 11:38:51",
+  "atualizado_em": "21/12/2026 11:38:57",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109525,
-    "total_farmacia": 40540,
+    "total_almoxarifado": 109510,
+    "total_farmacia": 40555,
     "total_geral": 150065,
     "perto_de_terminar": 29,
     "zerados": 15
@@ -11146,8 +11146,8 @@
       "nome": "MASCARA DESCARTAVEL",
       "tipo": "Material",
       "unidade": "Caixa",
-      "almoxarifado": 21,
-      "farmacia": 11,
+      "almoxarifado": 6,
+      "farmacia": 26,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -11159,7 +11159,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 11:09:27",
+      "atualizado_em": "2026-12-21 11:38:55",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -11167,13 +11167,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 21
+          "quantidade": 6
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 12
+          "quantidade": 27
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8693,
+      "item_id": 398,
+      "produto_nome": "MASCARA DESCARTAVEL",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-18",
+      "obs": "",
+      "criado_em": "2026-12-21 11:38:55",
+      "item": "MASCARA DESCARTAVEL",
+      "usuario": "Assucena"
+    },
     {
       "id": 8692,
       "item_id": 151,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:00:21",
       "item": "Cloridrato de Metoclopramida",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8193,
-      "item_id": 426,
-      "produto_nome": "cateter tipo oculos inf",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 14:53:53",
-      "item": "cateter tipo oculos inf",
       "usuario": "Leiliana"
     }
   ]
