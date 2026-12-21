@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "21/12/2026 13:57:07",
+  "atualizado_em": "21/12/2026 13:57:21",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 109054,
-    "total_farmacia": 39656,
-    "total_geral": 148710,
+    "total_farmacia": 39626,
+    "total_geral": 148680,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -5452,19 +5452,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 390,
+      "farmacia": 360,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1590,
+      "total": 1560,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:46:57",
+      "atualizado_em": "2026-12-21 13:57:19",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5478,17 +5478,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 470
+          "quantidade": 440
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 839,
-      "previsao_20_dias": 839,
+      "minimo_alerta": 843,
+      "previsao_20_dias": 843,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 131,
-      "media_diaria_saida": 41.91,
-      "total_saida_historica": 5490,
-      "cobertura_dias": 37.9,
+      "media_diaria_saida": 42.14,
+      "total_saida_historica": 5520,
+      "cobertura_dias": 37.0,
       "alerta_estoque": false
     },
     {
@@ -18160,6 +18160,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8754,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:57:19",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8753,
       "item_id": 317,
       "produto_nome": "Fio Nylon nº 2",
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:16:21",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8254,
-      "item_id": 278,
-      "produto_nome": "Luva de vinil P",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:16:08",
-      "item": "Luva de vinil P",
       "usuario": "Leiliana"
     }
   ]
