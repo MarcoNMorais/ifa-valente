@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "21/12/2026 13:59:41",
+  "atualizado_em": "21/12/2026 13:59:50",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 109004,
-    "total_farmacia": 39573,
+    "total_almoxarifado": 108954,
+    "total_farmacia": 39623,
     "total_geral": 148577,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -13727,8 +13727,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 5600,
-      "farmacia": 26,
+      "almoxarifado": 5550,
+      "farmacia": 76,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13740,7 +13740,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 13:59:36",
+      "atualizado_em": "2026-12-21 13:59:48",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13748,13 +13748,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 5600
+          "quantidade": 5550
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 86
+          "quantidade": 136
         }
       ],
       "minimo_manual": 0,
@@ -18159,6 +18159,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8763,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-21",
+      "obs": "",
+      "criado_em": "2026-12-21 13:59:48",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8762,
       "item_id": 103,
@@ -25642,21 +25657,6 @@
       "obs": "",
       "criado_em": "2026-12-14 15:18:33",
       "item": "Luva de látex tam. P",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8263,
-      "item_id": 182,
-      "produto_nome": "Luva de látex tam. G",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 100,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 15:18:10",
-      "item": "Luva de látex tam. G",
       "usuario": "Leiliana"
     }
   ]
