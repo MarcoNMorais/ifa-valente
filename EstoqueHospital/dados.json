@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 14:06:44",
+  "atualizado_em": "22/12/2026 14:07:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38086,
-    "total_geral": 146556,
+    "total_farmacia": 38066,
+    "total_geral": 146536,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -17832,19 +17832,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 40,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 40,
+      "total": 20,
       "minimo": 0,
       "validade": "2027-05",
       "lote": "",
       "origem": "Carga inicial Farmácia",
       "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-22 14:04:36",
+      "atualizado_em": "2026-12-22 14:07:06",
       "validade_mais_proxima": "2027-05",
       "vencimento_mais_proximo": "2027-05",
       "lotes_validade": [
@@ -17852,17 +17852,17 @@
           "local": "farmacia",
           "validade": "2027-05",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 20
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 76,
-      "previsao_20_dias": 76,
+      "minimo_alerta": 79,
+      "previsao_20_dias": 79,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 3.79,
-      "total_saida_historica": 500,
-      "cobertura_dias": 10.6,
+      "media_diaria_saida": 3.94,
+      "total_saida_historica": 520,
+      "cobertura_dias": 5.1,
       "alerta_estoque": true
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8894,
+      "item_id": 53,
+      "produto_nome": "Ácido Tranexâmico 50mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:07:06",
+      "item": "Ácido Tranexâmico 50mg",
+      "usuario": "Assucena"
+    },
     {
       "id": 8893,
       "item_id": 239,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:42:20",
       "item": "Equipo fotossensível",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8394,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 25,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:41:56",
-      "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
   ]
