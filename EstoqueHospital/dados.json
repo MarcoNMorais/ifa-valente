@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 10:34:45",
+  "atualizado_em": "22/12/2026 10:34:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38152,
-    "total_geral": 146622,
+    "total_farmacia": 38132,
+    "total_geral": 146602,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -5710,19 +5710,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 480,
-      "farmacia": 97,
+      "farmacia": 77,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 577,
+      "total": 557,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-21 14:04:19",
+      "atualizado_em": "2026-12-22 10:34:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5736,17 +5736,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 122
+          "quantidade": 102
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 198,
-      "previsao_20_dias": 198,
+      "minimo_alerta": 201,
+      "previsao_20_dias": 201,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 9.87,
-      "total_saida_historica": 1303,
-      "cobertura_dias": 58.5,
+      "media_diaria_saida": 10.02,
+      "total_saida_historica": 1323,
+      "cobertura_dias": 55.6,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8890,
+      "item_id": 178,
+      "produto_nome": "Dispositivo intravenoso Gelco nº 20",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 10:34:53",
+      "item": "Dispositivo intravenoso Gelco nº 20",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8889,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:41:26",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8390,
-      "item_id": 384,
-      "produto_nome": "ACIDO ASCORBICO",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:41:12",
-      "item": "ACIDO ASCORBICO",
       "usuario": "Leiliana"
     }
   ]
