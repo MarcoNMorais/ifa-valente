@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 16:31:13",
+  "atualizado_em": "22/12/2026 16:31:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108350,
-    "total_farmacia": 37966,
-    "total_geral": 146316,
+    "total_farmacia": 37946,
+    "total_geral": 146296,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -5440,19 +5440,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 310,
+      "farmacia": 290,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1510,
+      "total": 1490,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 15:12:02",
+      "atualizado_em": "2026-12-22 16:31:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5466,17 +5466,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 390
+          "quantidade": 370
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 844,
-      "previsao_20_dias": 844,
+      "minimo_alerta": 847,
+      "previsao_20_dias": 847,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 42.2,
-      "total_saida_historica": 5570,
-      "cobertura_dias": 35.8,
+      "media_diaria_saida": 42.35,
+      "total_saida_historica": 5590,
+      "cobertura_dias": 35.2,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8918,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 16:31:20",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8917,
       "item_id": 60,
       "produto_nome": "Cetoprofeno EV 100mg",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:40:12",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8418,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 200,
-      "responsavel": "Assucena",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-15 10:40:02",
-      "item": "Gelco nº 22",
       "usuario": "Assucena"
     }
   ]
