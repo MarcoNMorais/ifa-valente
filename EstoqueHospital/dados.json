@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "22/12/2026 14:10:19",
+  "atualizado_em": "22/12/2026 14:10:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 108470,
-    "total_farmacia": 37919,
+    "total_almoxarifado": 108465,
+    "total_farmacia": 37924,
     "total_geral": 146389,
     "perto_de_terminar": 30,
     "zerados": 15
@@ -5881,8 +5881,8 @@
       "nome": "Eletrodo ECG descartável",
       "tipo": "Material",
       "unidade": "Pacote",
-      "almoxarifado": 1724,
-      "farmacia": 1,
+      "almoxarifado": 1719,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5894,7 +5894,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 14:04:36",
+      "atualizado_em": "2026-12-22 14:10:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5902,13 +5902,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1724
+          "quantidade": 1719
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8908,
+      "item_id": 163,
+      "produto_nome": "Eletrodo ECG descartável",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:10:46",
+      "item": "Eletrodo ECG descartável",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8907,
       "item_id": 391,
       "produto_nome": "ATADURA ALGODÃO 20CM",
@@ -25629,21 +25644,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-15 09:30:22",
-      "item": "Cloridrato de Metoclopramida",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8408,
-      "item_id": 86,
-      "produto_nome": "Cloridrato de Metoclopramida",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 32,
-      "responsavel": "Assucena",
-      "data": "2026-12-14",
-      "obs": "recebido psf valilandia ",
-      "criado_em": "2026-12-15 09:30:14",
       "item": "Cloridrato de Metoclopramida",
       "usuario": "Assucena"
     }
