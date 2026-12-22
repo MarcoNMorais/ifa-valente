@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 14:11:04",
+  "atualizado_em": "22/12/2026 14:11:21",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108460,
-    "total_farmacia": 37929,
-    "total_geral": 146389,
+    "total_farmacia": 37924,
+    "total_geral": 146384,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -5882,19 +5882,19 @@
       "tipo": "Material",
       "unidade": "Pacote",
       "almoxarifado": 1714,
-      "farmacia": 11,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1725,
+      "total": 1720,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 14:11:02",
+      "atualizado_em": "2026-12-22 14:11:19",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5908,17 +5908,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 11
+          "quantidade": 6
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 582,
-      "previsao_20_dias": 582,
+      "minimo_alerta": 583,
+      "previsao_20_dias": 583,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 29.08,
-      "total_saida_historica": 3839,
-      "cobertura_dias": 59.3,
+      "media_diaria_saida": 29.12,
+      "total_saida_historica": 3844,
+      "cobertura_dias": 59.1,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8910,
+      "item_id": 163,
+      "produto_nome": "Eletrodo ECG descartável",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:11:19",
+      "item": "Eletrodo ECG descartável",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8909,
       "item_id": 163,
       "produto_nome": "Eletrodo ECG descartável",
@@ -25629,21 +25644,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-15 09:31:40",
-      "item": "Cetoprofeno IM 50mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8410,
-      "item_id": 61,
-      "produto_nome": "Cetoprofeno IM 50mg",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 41,
-      "responsavel": "Assucena",
-      "data": "2026-12-14",
-      "obs": "recebido psf valilandia ",
-      "criado_em": "2026-12-15 09:31:33",
       "item": "Cetoprofeno IM 50mg",
       "usuario": "Assucena"
     }
