@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 10:34:06",
+  "atualizado_em": "22/12/2026 10:34:14",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38279,
-    "total_geral": 146749,
+    "total_farmacia": 38277,
+    "total_geral": 146747,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2990,19 +2990,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 113,
-      "farmacia": 27,
+      "farmacia": 25,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 140,
+      "total": 138,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-18 15:40:05",
+      "atualizado_em": "2026-12-22 10:34:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3016,7 +3016,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 27
+          "quantidade": 25
         }
       ],
       "minimo_manual": 0,
@@ -3024,9 +3024,9 @@
       "previsao_20_dias": 17,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 0.83,
-      "total_saida_historica": 110,
-      "cobertura_dias": 168.0,
+      "media_diaria_saida": 0.85,
+      "total_saida_historica": 112,
+      "cobertura_dias": 162.6,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8885,
+      "item_id": 155,
+      "produto_nome": "Bolsa coletora",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 2,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 10:34:12",
+      "item": "Bolsa coletora",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8884,
       "item_id": 295,
       "produto_nome": "Ciprofloxacino 100ml",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:40:34",
       "item": "Dexametasona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8385,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 16,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:40:27",
-      "item": "Ceftriaxona 1g",
       "usuario": "Leiliana"
     }
   ]
