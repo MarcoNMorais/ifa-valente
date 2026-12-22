@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 10:33:59",
+  "atualizado_em": "22/12/2026 10:34:06",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38284,
-    "total_geral": 146754,
+    "total_farmacia": 38279,
+    "total_geral": 146749,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -3996,19 +3996,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 116,
-      "farmacia": 44,
+      "farmacia": 39,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 160,
+      "total": 155,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 10:31:48",
+      "atualizado_em": "2026-12-22 10:34:04",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4022,17 +4022,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 44
+          "quantidade": 39
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 3,
-      "previsao_20_dias": 3,
+      "minimo_alerta": 4,
+      "previsao_20_dias": 4,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 127,
-      "media_diaria_saida": 0.13,
-      "total_saida_historica": 16,
-      "cobertura_dias": 1270.0,
+      "media_diaria_saida": 0.17,
+      "total_saida_historica": 21,
+      "cobertura_dias": 937.4,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8884,
+      "item_id": 295,
+      "produto_nome": "Ciprofloxacino 100ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 10:34:04",
+      "item": "Ciprofloxacino 100ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8883,
       "item_id": 290,
       "produto_nome": "Metronidazol 100ml",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:40:27",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8384,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 18,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:40:16",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
