@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 14:09:29",
+  "atualizado_em": "22/12/2026 14:09:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 37968,
-    "total_geral": 146438,
+    "total_farmacia": 37944,
+    "total_geral": 146414,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -1786,19 +1786,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3036,
-      "farmacia": 182,
+      "farmacia": 158,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3218,
+      "total": 3194,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 14:04:36",
+      "atualizado_em": "2026-12-22 14:09:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1812,17 +1812,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 194
+          "quantidade": 170
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 162,
-      "previsao_20_dias": 162,
+      "minimo_alerta": 166,
+      "previsao_20_dias": 166,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 8.08,
-      "total_saida_historica": 1066,
-      "cobertura_dias": 398.5,
+      "media_diaria_saida": 8.26,
+      "total_saida_historica": 1090,
+      "cobertura_dias": 386.8,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8904,
+      "item_id": 152,
+      "produto_nome": "Atadura crepon nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 24,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:09:40",
+      "item": "Atadura crepon nº 10",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8903,
       "item_id": 197,
       "produto_nome": "Atadura gessada nº 15",
@@ -25629,21 +25644,6 @@
       "data": "2026-12-14",
       "obs": "",
       "criado_em": "2026-12-15 09:28:47",
-      "item": "Ceftriaxona 1g",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8404,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Entrada no Almoxarifado",
-      "origem": "Entrada externa",
-      "destino": "Almoxarifado",
-      "quantidade": 18,
-      "responsavel": "Assucena",
-      "data": "2026-12-14",
-      "obs": "recebido do psf valilandia ",
-      "criado_em": "2026-12-15 09:08:42",
       "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
     }
