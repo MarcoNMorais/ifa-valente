@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 14:08:59",
+  "atualizado_em": "22/12/2026 14:09:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 37978,
-    "total_geral": 146448,
+    "total_farmacia": 37968,
+    "total_geral": 146438,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2050,19 +2050,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 320,
-      "farmacia": 28,
+      "farmacia": 18,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 348,
+      "total": 338,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 14:04:36",
+      "atualizado_em": "2026-12-22 14:09:27",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2076,17 +2076,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 28
+          "quantidade": 18
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 4,
-      "previsao_20_dias": 4,
+      "minimo_alerta": 5,
+      "previsao_20_dias": 5,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 0.17,
-      "total_saida_historica": 22,
-      "cobertura_dias": 2088.0,
+      "media_diaria_saida": 0.24,
+      "total_saida_historica": 32,
+      "cobertura_dias": 1394.2,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8903,
+      "item_id": 197,
+      "produto_nome": "Atadura gessada nº 15",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:09:27",
+      "item": "Atadura gessada nº 15",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8902,
       "item_id": 196,
       "produto_nome": "Atadura gessada nº 10",
@@ -25631,21 +25646,6 @@
       "criado_em": "2026-12-15 09:08:42",
       "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
-    },
-    {
-      "id": 8403,
-      "item_id": 251,
-      "produto_nome": "Dexclorfeniramina + Betametasona XPE",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:54:48",
-      "item": "Dexclorfeniramina + Betametasona XPE",
-      "usuario": "Leiliana"
     }
   ]
 }
