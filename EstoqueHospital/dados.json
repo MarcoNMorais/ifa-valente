@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 15:13:15",
+  "atualizado_em": "22/12/2026 16:29:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108460,
-    "total_farmacia": 37918,
-    "total_geral": 146378,
+    "total_farmacia": 37896,
+    "total_geral": 146356,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -16396,19 +16396,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 218,
-      "farmacia": 42,
+      "farmacia": 20,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 260,
+      "total": 238,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 15:12:02",
+      "atualizado_em": "2026-12-22 16:29:51",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16422,17 +16422,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 56
+          "quantidade": 34
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 219,
-      "previsao_20_dias": 219,
+      "minimo_alerta": 222,
+      "previsao_20_dias": 222,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 10.9,
-      "total_saida_historica": 1439,
-      "cobertura_dias": 23.8,
+      "media_diaria_saida": 11.07,
+      "total_saida_historica": 1461,
+      "cobertura_dias": 21.5,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8913,
+      "item_id": 204,
+      "produto_nome": "Soro fisiológico 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 22,
+      "responsavel": "Leiliana",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 16:29:51",
+      "item": "Soro fisiológico 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8912,
       "item_id": 210,
@@ -25630,21 +25645,6 @@
       "obs": "recebido psf valilandia ",
       "criado_em": "2026-12-15 09:35:48",
       "item": "Prometazina 25mg/ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8413,
-      "item_id": 78,
-      "produto_nome": "Furosemida",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 80,
-      "responsavel": "Assucena",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-15 09:33:28",
-      "item": "Furosemida",
       "usuario": "Assucena"
     }
   ]
