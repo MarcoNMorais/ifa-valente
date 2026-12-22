@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 10:34:38",
+  "atualizado_em": "22/12/2026 10:34:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 38177,
-    "total_geral": 146647,
+    "total_farmacia": 38152,
+    "total_geral": 146622,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -6191,19 +6191,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1425,
-      "farmacia": 150,
+      "farmacia": 125,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1575,
+      "total": 1550,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 10:31:26",
+      "atualizado_em": "2026-12-22 10:34:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6217,17 +6217,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 175
+          "quantidade": 150
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1027,
-      "previsao_20_dias": 1027,
+      "minimo_alerta": 1031,
+      "previsao_20_dias": 1031,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 51.33,
-      "total_saida_historica": 6775,
-      "cobertura_dias": 30.7,
+      "media_diaria_saida": 51.52,
+      "total_saida_historica": 6800,
+      "cobertura_dias": 30.1,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8889,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 10:34:43",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8888,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:41:12",
       "item": "ACIDO ASCORBICO",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8389,
-      "item_id": 238,
-      "produto_nome": "Ondansetrona 2mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:41:01",
-      "item": "Ondansetrona 2mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
