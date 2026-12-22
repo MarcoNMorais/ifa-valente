@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "22/12/2026 14:08:46",
+  "atualizado_em": "22/12/2026 14:08:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 108470,
-    "total_farmacia": 37993,
-    "total_geral": 146463,
+    "total_farmacia": 37978,
+    "total_geral": 146448,
     "perto_de_terminar": 30,
     "zerados": 15
   },
@@ -2004,19 +2004,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 360,
-      "farmacia": 50,
+      "farmacia": 35,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 410,
+      "total": 395,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-22 14:04:36",
+      "atualizado_em": "2026-12-22 14:08:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2030,17 +2030,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 35
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 10,
-      "previsao_20_dias": 10,
+      "minimo_alerta": 13,
+      "previsao_20_dias": 13,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 132,
-      "media_diaria_saida": 0.49,
-      "total_saida_historica": 65,
-      "cobertura_dias": 832.6,
+      "media_diaria_saida": 0.61,
+      "total_saida_historica": 80,
+      "cobertura_dias": 651.8,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8902,
+      "item_id": 196,
+      "produto_nome": "Atadura gessada nº 10",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-22",
+      "obs": "",
+      "criado_em": "2026-12-22 14:08:57",
+      "item": "Atadura gessada nº 10",
+      "usuario": "Assucena"
+    },
+    {
       "id": 8901,
       "item_id": 276,
       "produto_nome": "Esparadrapo 10x4,5",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-14 16:54:48",
       "item": "Dexclorfeniramina + Betametasona XPE",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8402,
-      "item_id": 195,
-      "produto_nome": "Tira Reagente G-Tech",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-14",
-      "obs": "",
-      "criado_em": "2026-12-14 16:54:40",
-      "item": "Tira Reagente G-Tech",
       "usuario": "Leiliana"
     }
   ]
