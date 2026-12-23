@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:10:58",
+  "atualizado_em": "23/12/2026 14:11:09",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106795,
-    "total_farmacia": 39147,
-    "total_geral": 145942,
+    "total_farmacia": 39143,
+    "total_geral": 145938,
     "perto_de_terminar": 31,
     "zerados": 15
   },
@@ -9927,19 +9927,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 38,
-      "farmacia": 19,
+      "farmacia": 15,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 57,
+      "total": 53,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:11:07",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9953,7 +9953,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 22
+          "quantidade": 18
         }
       ],
       "minimo_manual": 0,
@@ -9961,9 +9961,9 @@
       "previsao_20_dias": 30,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 1.47,
-      "total_saida_historica": 195,
-      "cobertura_dias": 38.9,
+      "media_diaria_saida": 1.5,
+      "total_saida_historica": 199,
+      "cobertura_dias": 35.4,
       "alerta_estoque": false
     },
     {
@@ -18142,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8956,
+      "item_id": 199,
+      "produto_nome": "Lençol descartável papel",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 4,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:11:07",
+      "item": "Lençol descartável papel",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8955,
       "item_id": 382,
       "produto_nome": "AGUA P/ INJ",
@@ -25624,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:54:09",
       "item": "Ceftriaxona 1g",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8455,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:53:59",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
