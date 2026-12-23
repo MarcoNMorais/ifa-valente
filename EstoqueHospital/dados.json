@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 16:30:04",
+  "atualizado_em": "23/12/2026 16:30:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106431,
-    "total_farmacia": 38867,
-    "total_geral": 145298,
+    "total_farmacia": 38842,
+    "total_geral": 145273,
     "perto_de_terminar": 31,
     "zerados": 16
   },
@@ -6185,19 +6185,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1425,
-      "farmacia": 100,
+      "farmacia": 75,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1525,
+      "total": 1500,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:13:52",
+      "atualizado_em": "2026-12-23 16:30:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6211,17 +6211,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 125
+          "quantidade": 100
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1027,
-      "previsao_20_dias": 1027,
+      "minimo_alerta": 1031,
+      "previsao_20_dias": 1031,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 51.32,
-      "total_saida_historica": 6825,
-      "cobertura_dias": 29.7,
+      "media_diaria_saida": 51.5,
+      "total_saida_historica": 6850,
+      "cobertura_dias": 29.1,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9005,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 16:30:11",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9004,
       "item_id": 104,
       "produto_nome": "Seringa 3ml",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:51:34",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8501,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:51:29",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
