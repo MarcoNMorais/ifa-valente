@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:09:04",
+  "atualizado_em": "23/12/2026 14:09:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106830,
-    "total_farmacia": 39182,
-    "total_geral": 146012,
+    "total_farmacia": 39162,
+    "total_geral": 145992,
     "perto_de_terminar": 31,
     "zerados": 15
   },
@@ -5050,19 +5050,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 1200,
-      "farmacia": 630,
+      "farmacia": 610,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1830,
+      "total": 1810,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:09:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5076,17 +5076,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 650
+          "quantidade": 630
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 548,
-      "previsao_20_dias": 548,
+      "minimo_alerta": 551,
+      "previsao_20_dias": 551,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 27.37,
-      "total_saida_historica": 3640,
-      "cobertura_dias": 66.9,
+      "media_diaria_saida": 27.52,
+      "total_saida_historica": 3660,
+      "cobertura_dias": 65.8,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8950,
+      "item_id": 68,
+      "produto_nome": "Dexametasona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:09:11",
+      "item": "Dexametasona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8949,
       "item_id": 238,
       "produto_nome": "Ondansetrona 2mg/ml 2ml",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:53:14",
       "item": "Soro fisiológico 500ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8449,
-      "item_id": 398,
-      "produto_nome": "MASCARA DESCARTAVEL",
-      "tipo": "Farmácia para Sala Cirúrgica",
-      "origem": "Farmácia",
-      "destino": "Sala Cirúrgica",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:52:54",
-      "item": "MASCARA DESCARTAVEL",
       "usuario": "Assucena"
     }
   ]
