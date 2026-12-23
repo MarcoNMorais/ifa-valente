@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "23/12/2026 14:11:09",
+  "atualizado_em": "23/12/2026 14:11:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106795,
-    "total_farmacia": 39143,
+    "total_almoxarifado": 106771,
+    "total_farmacia": 39167,
     "total_geral": 145938,
     "perto_de_terminar": 31,
     "zerados": 15
@@ -9886,8 +9886,8 @@
       "nome": "LENÇOL DESCARTAVEL PAPEL",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 157,
-      "farmacia": 0,
+      "almoxarifado": 133,
+      "farmacia": 24,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -9899,7 +9899,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:11:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9907,7 +9907,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 173
+          "quantidade": 149
+        },
+        {
+          "local": "farmacia",
+          "validade": "",
+          "lote": "",
+          "quantidade": 24
         }
       ],
       "minimo_manual": 50,
@@ -18142,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8957,
+      "item_id": 376,
+      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 24,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:11:40",
+      "item": "LENÇOL DESCARTAVEL PAPEL",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8956,
       "item_id": 199,
       "produto_nome": "Lençol descartável papel",
@@ -25624,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:54:16",
       "item": "Hidrocortisona 100MG",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8456,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 7,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:54:09",
-      "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
     }
   ]
