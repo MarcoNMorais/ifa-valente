@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "23/12/2026 16:31:00",
+  "atualizado_em": "23/12/2026 16:39:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106431,
-    "total_farmacia": 38776,
+    "total_almoxarifado": 106383,
+    "total_farmacia": 38824,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -16585,8 +16585,8 @@
       "nome": "Soro Ringer Lactato 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 79,
-      "farmacia": 0,
+      "almoxarifado": 31,
+      "farmacia": 48,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16598,7 +16598,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 16:30:49",
+      "atualizado_em": "2026-12-23 16:39:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16606,13 +16606,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 79
+          "quantidade": 31
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 52
         }
       ],
       "minimo_manual": 0,
@@ -18146,6 +18146,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9011,
+      "item_id": 201,
+      "produto_nome": "Soro Ringer Lactato 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 16:39:34",
+      "item": "Soro Ringer Lactato 500ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9010,
       "item_id": 329,
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:04",
       "item": "Ceftriaxona 1g",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8509,
-      "item_id": 225,
-      "produto_nome": "Meropenem 1g",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 3,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:52:56",
-      "item": "Meropenem 1g",
       "usuario": "Assucena"
     }
   ]
