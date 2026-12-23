@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:19:07",
+  "atualizado_em": "23/12/2026 14:19:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106731,
-    "total_farmacia": 38910,
-    "total_geral": 145641,
+    "total_farmacia": 38900,
+    "total_geral": 145631,
     "perto_de_terminar": 31,
     "zerados": 16
   },
@@ -12912,19 +12912,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 390,
-      "farmacia": 279,
+      "farmacia": 269,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 669,
+      "total": 659,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:07:27",
+      "atualizado_em": "2026-12-23 14:19:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12938,17 +12938,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 279
+          "quantidade": 269
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 70,
-      "previsao_20_dias": 70,
+      "minimo_alerta": 71,
+      "previsao_20_dias": 71,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 3.47,
-      "total_saida_historica": 461,
-      "cobertura_dias": 193.0,
+      "media_diaria_saida": 3.54,
+      "total_saida_historica": 471,
+      "cobertura_dias": 186.1,
       "alerta_estoque": false
     },
     {
@@ -18140,6 +18140,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8988,
+      "item_id": 27,
+      "produto_nome": "Paracetamol 500mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:19:15",
+      "item": "Paracetamol 500mg",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8987,
       "item_id": 78,
@@ -25623,21 +25638,6 @@
       "obs": "",
       "criado_em": "2026-12-15 16:05:04",
       "item": "Cateter tipo óculos adulto",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8488,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Leiliana",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 16:01:56",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Leiliana"
     }
   ]
