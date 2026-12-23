@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:13:15",
+  "atualizado_em": "23/12/2026 14:13:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106771,
-    "total_farmacia": 39071,
-    "total_geral": 145842,
+    "total_farmacia": 39061,
+    "total_geral": 145832,
     "perto_de_terminar": 31,
     "zerados": 15
   },
@@ -13044,19 +13044,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 2840,
-      "farmacia": 13,
+      "farmacia": 3,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2853,
+      "total": 2843,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:13:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13070,17 +13070,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 13
+          "quantidade": 3
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 230,
-      "previsao_20_dias": 230,
+      "minimo_alerta": 231,
+      "previsao_20_dias": 231,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 11.46,
-      "total_saida_historica": 1467,
-      "cobertura_dias": 248.9,
+      "media_diaria_saida": 11.54,
+      "total_saida_historica": 1477,
+      "cobertura_dias": 246.4,
       "alerta_estoque": false
     },
     {
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8964,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:13:24",
+      "item": "Polifix",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8963,
       "item_id": 102,
@@ -25631,21 +25646,6 @@
       "criado_em": "2026-12-15 15:53:35",
       "item": "Esparadrapo 10x4,5",
       "usuario": "Leiliana"
-    },
-    {
-      "id": 8463,
-      "item_id": 225,
-      "produto_nome": "Meropenem 1g",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:55:03",
-      "item": "Meropenem 1g",
-      "usuario": "Assucena"
     }
   ]
 }
