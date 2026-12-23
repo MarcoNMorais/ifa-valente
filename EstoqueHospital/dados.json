@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:10:08",
+  "atualizado_em": "23/12/2026 14:10:19",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106795,
-    "total_farmacia": 39197,
-    "total_geral": 145992,
+    "total_farmacia": 39187,
+    "total_geral": 145982,
     "perto_de_terminar": 31,
     "zerados": 15
   },
@@ -5836,43 +5836,37 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 40,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 40,
+      "total": 30,
       "minimo": 0,
-      "validade": "05/28",
+      "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:10:06",
-      "validade_mais_proxima": "05/28",
-      "vencimento_mais_proximo": "05/28",
+      "atualizado_em": "2026-12-23 14:10:17",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
       "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "05/28",
-          "lote": "",
-          "quantidade": 5
-        },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 35
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 17,
-      "previsao_20_dias": 17,
+      "minimo_alerta": 18,
+      "previsao_20_dias": 18,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 0.82,
-      "total_saida_historica": 105,
-      "cobertura_dias": 48.8,
+      "media_diaria_saida": 0.9,
+      "total_saida_historica": 115,
+      "cobertura_dias": 33.4,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18142,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8952,
+      "item_id": 223,
+      "produto_nome": "Dramin B6 ampola 10ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:10:17",
+      "item": "Dramin B6 ampola 10ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8951,
       "item_id": 223,
       "produto_nome": "Dramin B6 ampola 10ml",
@@ -25630,21 +25639,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:53:34",
       "item": "Caixa de perfurocortante",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8451,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:53:27",
-      "item": "Polifix",
       "usuario": "Assucena"
     }
   ]
