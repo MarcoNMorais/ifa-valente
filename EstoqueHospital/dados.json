@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "23/12/2026 14:13:26",
+  "atualizado_em": "23/12/2026 14:13:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106771,
-    "total_farmacia": 39061,
+    "total_almoxarifado": 106731,
+    "total_farmacia": 39101,
     "total_geral": 145832,
     "perto_de_terminar": 31,
     "zerados": 15
@@ -13043,8 +13043,8 @@
       "nome": "Polifix",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 2840,
-      "farmacia": 3,
+      "almoxarifado": 2800,
+      "farmacia": 43,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13056,7 +13056,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:13:24",
+      "atualizado_em": "2026-12-23 14:13:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13064,13 +13064,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2840
+          "quantidade": 2800
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 43
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 8965,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:13:38",
+      "item": "Polifix",
+      "usuario": "Leiliana"
+    },
     {
       "id": 8964,
       "item_id": 329,
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 15:53:50",
       "item": "Luva de látex tam. M",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8465,
-      "item_id": 276,
-      "produto_nome": "Esparadrapo 10x4,5",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 15:53:35",
-      "item": "Esparadrapo 10x4,5",
       "usuario": "Leiliana"
     }
   ]
