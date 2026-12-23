@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "23/12/2026 14:09:13",
+  "atualizado_em": "23/12/2026 14:10:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106830,
-    "total_farmacia": 39162,
+    "total_almoxarifado": 106795,
+    "total_farmacia": 39197,
     "total_geral": 145992,
     "perto_de_terminar": 31,
     "zerados": 15
@@ -5835,8 +5835,8 @@
       "nome": "Dramin B6 ampola 10ml",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 35,
-      "farmacia": 5,
+      "almoxarifado": 0,
+      "farmacia": 40,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5848,7 +5848,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:10:06",
       "validade_mais_proxima": "05/28",
       "vencimento_mais_proximo": "05/28",
       "lotes_validade": [
@@ -5859,7 +5859,7 @@
           "quantidade": 5
         },
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 35
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8951,
+      "item_id": 223,
+      "produto_nome": "Dramin B6 ampola 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 35,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:10:06",
+      "item": "Dramin B6 ampola 10ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8950,
       "item_id": 68,
       "produto_nome": "Dexametasona",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:53:27",
       "item": "Polifix",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8450,
-      "item_id": 204,
-      "produto_nome": "Soro fisiológico 500ml",
-      "tipo": "Farmácia para fornecer para paciente",
-      "origem": "Farmácia",
-      "destino": "fornecer para paciente",
-      "quantidade": 8,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:53:14",
-      "item": "Soro fisiológico 500ml",
       "usuario": "Assucena"
     }
   ]
