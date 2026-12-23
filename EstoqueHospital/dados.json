@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "23/12/2026 14:08:07",
+  "atualizado_em": "23/12/2026 14:08:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 106830,
-    "total_farmacia": 39232,
-    "total_geral": 146062,
+    "total_farmacia": 39222,
+    "total_geral": 146052,
     "perto_de_terminar": 31,
     "zerados": 15
   },
@@ -8849,19 +8849,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 111,
-      "farmacia": 14,
+      "farmacia": 4,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 125,
+      "total": 115,
       "minimo": 0,
       "validade": "2028-02",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-23 14:03:56",
+      "atualizado_em": "2026-12-23 14:08:35",
       "validade_mais_proxima": "2028-02",
       "vencimento_mais_proximo": "2028-02",
       "lotes_validade": [
@@ -8869,7 +8869,7 @@
           "local": "farmacia",
           "validade": "2028-02",
           "lote": "",
-          "quantidade": 14
+          "quantidade": 4
         },
         {
           "local": "almoxarifado",
@@ -8879,13 +8879,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 10,
-      "previsao_20_dias": 10,
+      "minimo_alerta": 11,
+      "previsao_20_dias": 11,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 0.46,
-      "total_saida_historica": 61,
-      "cobertura_dias": 272.5,
+      "media_diaria_saida": 0.53,
+      "total_saida_historica": 71,
+      "cobertura_dias": 215.4,
       "alerta_estoque": false
     },
     {
@@ -18148,6 +18148,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 8947,
+      "item_id": 8,
+      "produto_nome": "Haloperidol 5mg/ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-23",
+      "obs": "",
+      "criado_em": "2026-12-23 14:08:35",
+      "item": "Haloperidol 5mg/ml",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 8946,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25630,21 +25645,6 @@
       "obs": "",
       "criado_em": "2026-12-15 10:52:12",
       "item": "Seringa 5ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8444,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-15",
-      "obs": "",
-      "criado_em": "2026-12-15 10:46:13",
-      "item": "Seringa 10ml",
       "usuario": "Assucena"
     }
   ]
