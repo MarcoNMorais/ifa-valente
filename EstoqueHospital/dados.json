@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "24/12/2026 11:20:19",
+  "atualizado_em": "24/12/2026 11:20:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 105182,
-    "total_farmacia": 39794,
-    "total_geral": 144976,
+    "total_farmacia": 39774,
+    "total_geral": 144956,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -4518,19 +4518,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 182,
+      "farmacia": 162,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 182,
+      "total": 162,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido psf valilandia ",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:20:27",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -4538,17 +4538,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 182
+          "quantidade": 162
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 47,
-      "previsao_20_dias": 47,
+      "minimo_alerta": 50,
+      "previsao_20_dias": 50,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 134,
-      "media_diaria_saida": 2.31,
-      "total_saida_historica": 309,
-      "cobertura_dias": 78.9,
+      "media_diaria_saida": 2.46,
+      "total_saida_historica": 329,
+      "cobertura_dias": 66.0,
       "alerta_estoque": false
     },
     {
@@ -18135,6 +18135,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9036,
+      "item_id": 86,
+      "produto_nome": "Cloridrato de Metoclopramida",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:20:27",
+      "item": "Cloridrato de Metoclopramida",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9035,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25617,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-16 16:18:27",
       "item": "Seringa 3ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8536,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 16:14:56",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
