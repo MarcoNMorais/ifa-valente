@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:15:29",
+  "atualizado_em": "24/12/2026 11:15:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105583,
-    "total_farmacia": 39624,
+    "total_almoxarifado": 105483,
+    "total_farmacia": 39724,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -13767,8 +13767,8 @@
       "nome": "Seringa 1ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1420,
-      "farmacia": 10,
+      "almoxarifado": 1320,
+      "farmacia": 110,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13780,7 +13780,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13788,13 +13788,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1420
+          "quantidade": 1320
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 110
         }
       ],
       "minimo_manual": 0,
@@ -18146,6 +18146,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9018,
+      "item_id": 157,
+      "produto_nome": "Seringa 1ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:34",
+      "item": "Seringa 1ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9017,
       "item_id": 155,
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:54:16",
       "item": "Scalp nº 23",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8517,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 50,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:54:04",
-      "item": "AGULHA  40X1,2",
       "usuario": "Assucena"
     }
   ]
