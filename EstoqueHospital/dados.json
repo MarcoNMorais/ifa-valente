@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:12:36",
+  "atualizado_em": "24/12/2026 11:14:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106383,
-    "total_farmacia": 38824,
+    "total_almoxarifado": 106258,
+    "total_farmacia": 38949,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -6184,8 +6184,8 @@
       "nome": "Equipo macrogotas",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1425,
-      "farmacia": 75,
+      "almoxarifado": 1300,
+      "farmacia": 200,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6197,7 +6197,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:14:45",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6205,13 +6205,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1425
+          "quantidade": 1300
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 100
+          "quantidade": 225
         }
       ],
       "minimo_manual": 300,
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9012,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 125,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:14:45",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9011,
       "item_id": 201,
       "produto_nome": "Soro Ringer Lactato 500ml",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:13",
       "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8510,
-      "item_id": 59,
-      "produto_nome": "Ceftriaxona 1g",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 8,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:53:04",
-      "item": "Ceftriaxona 1g",
       "usuario": "Assucena"
     }
   ]
