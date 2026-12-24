@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:15:13",
+  "atualizado_em": "24/12/2026 11:15:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105598,
-    "total_farmacia": 39609,
+    "total_almoxarifado": 105593,
+    "total_farmacia": 39614,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -5181,8 +5181,8 @@
       "nome": "Dexclorfeniramina XRP",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 7,
-      "farmacia": 4,
+      "almoxarifado": 2,
+      "farmacia": 9,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5194,7 +5194,7 @@
       "lote": "",
       "origem": "Carga Almoxerifado",
       "obs": "Importação Almoxerifado",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5202,13 +5202,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 7
+          "quantidade": 2
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 4
+          "quantidade": 9
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9016,
+      "item_id": 304,
+      "produto_nome": "Dexclorfeniramina XRP",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 5,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:20",
+      "item": "Dexclorfeniramina XRP",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9015,
       "item_id": 181,
       "produto_nome": "Luva de látex tam. M",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:55",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8515,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:53:49",
-      "item": "Seringa 20ml",
       "usuario": "Assucena"
     }
   ]
