@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:24:22",
+  "atualizado_em": "24/12/2026 11:24:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105182,
-    "total_farmacia": 39373,
+    "total_almoxarifado": 104882,
+    "total_farmacia": 39673,
     "total_geral": 144555,
     "perto_de_terminar": 32,
     "zerados": 16
@@ -16303,8 +16303,8 @@
       "nome": "Soro fisiológico 100ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 2420,
-      "farmacia": 0,
+      "almoxarifado": 2120,
+      "farmacia": 300,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16316,7 +16316,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:24:34",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16324,13 +16324,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2540
+          "quantidade": 2240
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 360
         }
       ],
       "minimo_manual": 0,
@@ -18134,6 +18134,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9064,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 300,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:24:34",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9063,
       "item_id": 201,
@@ -25616,21 +25631,6 @@
       "data": "2026-12-17",
       "obs": "",
       "criado_em": "2026-12-17 16:24:13",
-      "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8564,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:24:01",
       "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
