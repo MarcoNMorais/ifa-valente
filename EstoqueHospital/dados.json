@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "24/12/2026 11:22:44",
+  "atualizado_em": "24/12/2026 11:22:53",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 105182,
-    "total_farmacia": 39604,
-    "total_geral": 144786,
+    "total_farmacia": 39594,
+    "total_geral": 144776,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -11755,19 +11755,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 100,
-      "farmacia": 55,
+      "farmacia": 45,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 155,
+      "total": 145,
       "minimo": 0,
       "validade": "2028-01",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:22:51",
       "validade_mais_proxima": "2028-01",
       "vencimento_mais_proximo": "2028-01",
       "lotes_validade": [
@@ -11775,7 +11775,7 @@
           "local": "farmacia",
           "validade": "2028-01",
           "lote": "",
-          "quantidade": 55
+          "quantidade": 45
         },
         {
           "local": "almoxarifado",
@@ -11785,13 +11785,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 34,
-      "previsao_20_dias": 34,
+      "minimo_alerta": 36,
+      "previsao_20_dias": 36,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 134,
-      "media_diaria_saida": 1.68,
-      "total_saida_historica": 225,
-      "cobertura_dias": 92.3,
+      "media_diaria_saida": 1.75,
+      "total_saida_historica": 235,
+      "cobertura_dias": 82.7,
       "alerta_estoque": false
     },
     {
@@ -18134,6 +18134,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9052,
+      "item_id": 12,
+      "produto_nome": "Morfina 10mg/ml 1ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:22:51",
+      "item": "Morfina 10mg/ml 1ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9051,
       "item_id": 152,
@@ -25617,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-17 16:21:24",
       "item": "Tramadol 50mg/ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8552,
-      "item_id": 76,
-      "produto_nome": "Escopolamina + Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:21:14",
-      "item": "Escopolamina + Dipirona",
       "usuario": "Leiliana"
     }
   ]
