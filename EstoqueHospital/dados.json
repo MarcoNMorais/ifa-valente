@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:14:54",
+  "atualizado_em": "24/12/2026 11:15:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106208,
-    "total_farmacia": 38999,
+    "total_almoxarifado": 105608,
+    "total_farmacia": 39599,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -606,8 +606,8 @@
       "nome": "AGULHA  40X1,2",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 3800,
-      "farmacia": 705,
+      "almoxarifado": 3200,
+      "farmacia": 1305,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -619,7 +619,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -627,13 +627,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 3800
+          "quantidade": 3200
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 705
+          "quantidade": 1305
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9014,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 600,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:00",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9013,
       "item_id": 185,
       "produto_nome": "Luva cirúrgica tam. 7,5",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:41",
       "item": "OLEO MINERAL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8512,
-      "item_id": 82,
-      "produto_nome": "Hidrocortisona 100MG",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 15,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:53:21",
-      "item": "Hidrocortisona 100MG",
       "usuario": "Assucena"
     }
   ]
