@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:15:37",
+  "atualizado_em": "24/12/2026 11:15:46",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105483,
-    "total_farmacia": 39724,
+    "total_almoxarifado": 105453,
+    "total_farmacia": 39754,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -16539,8 +16539,8 @@
       "nome": "Soro glicose 5% 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 108,
-      "farmacia": 0,
+      "almoxarifado": 78,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16552,7 +16552,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16560,13 +16560,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 138
+          "quantidade": 108
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 40
         }
       ],
       "minimo_manual": 0,
@@ -18146,6 +18146,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9019,
+      "item_id": 205,
+      "produto_nome": "Soro glicose 5% 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:43",
+      "item": "Soro glicose 5% 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9018,
       "item_id": 157,
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:54:32",
       "item": "MASCARA DESCARTAVEL",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8518,
-      "item_id": 98,
-      "produto_nome": "Scalp nº 23",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:54:16",
-      "item": "Scalp nº 23",
       "usuario": "Assucena"
     }
   ]
