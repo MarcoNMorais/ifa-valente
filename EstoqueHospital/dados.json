@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:19:18",
+  "atualizado_em": "24/12/2026 11:19:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105302,
-    "total_farmacia": 39820,
+    "total_almoxarifado": 105182,
+    "total_farmacia": 39940,
     "total_geral": 145122,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -3909,8 +3909,8 @@
       "nome": "Cimetidina 150mg",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 120,
-      "farmacia": 36,
+      "almoxarifado": 0,
+      "farmacia": 156,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -3922,21 +3922,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:19:31",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 120
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 36
+          "quantidade": 156
         }
       ],
       "minimo_manual": 0,
@@ -18141,6 +18135,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9029,
+      "item_id": 62,
+      "produto_nome": "Cimetidina 150mg",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 120,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:19:31",
+      "item": "Cimetidina 150mg",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9028,
       "item_id": 66,
       "produto_nome": "Complexo B",
@@ -25623,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-16 16:10:03",
       "item": "HIDROCORTIZONA 500MG",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8529,
-      "item_id": 69,
-      "produto_nome": "Diclofenaco 25mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 16:09:50",
-      "item": "Diclofenaco 25mg",
       "usuario": "Leiliana"
     }
   ]
