@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "24/12/2026 11:22:53",
+  "atualizado_em": "24/12/2026 11:23:04",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 105182,
-    "total_farmacia": 39594,
-    "total_geral": 144776,
+    "total_farmacia": 39534,
+    "total_geral": 144716,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -607,19 +607,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3200,
-      "farmacia": 1305,
+      "farmacia": 1245,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 4505,
+      "total": 4445,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:15:00",
+      "atualizado_em": "2026-12-24 11:23:02",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -633,17 +633,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1305
+          "quantidade": 1245
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1839,
-      "previsao_20_dias": 1839,
+      "minimo_alerta": 1850,
+      "previsao_20_dias": 1850,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 91.92,
-      "total_saida_historica": 10295,
-      "cobertura_dias": 49.0,
+      "media_diaria_saida": 92.46,
+      "total_saida_historica": 10355,
+      "cobertura_dias": 48.1,
       "alerta_estoque": false
     },
     {
@@ -18135,6 +18135,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9053,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:23:02",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9052,
       "item_id": 12,
       "produto_nome": "Morfina 10mg/ml 1ml",
@@ -25617,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-17 16:21:34",
       "item": "Diazepam 10mg/2ml 2ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8553,
-      "item_id": 239,
-      "produto_nome": "Tramadol 50mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:21:24",
-      "item": "Tramadol 50mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
