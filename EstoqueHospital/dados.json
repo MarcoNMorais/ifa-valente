@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "24/12/2026 11:19:45",
+  "atualizado_em": "24/12/2026 11:19:57",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 105182,
-    "total_farmacia": 39870,
-    "total_geral": 145052,
+    "total_farmacia": 39840,
+    "total_geral": 145022,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -401,19 +401,19 @@
       "tipo": "Medicamento",
       "unidade": "Ampola",
       "almoxarifado": 0,
-      "farmacia": 60,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 60,
+      "total": 30,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:19:55",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -421,17 +421,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 140,
-      "previsao_20_dias": 140,
+      "minimo_alerta": 145,
+      "previsao_20_dias": 145,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 112,
-      "media_diaria_saida": 6.96,
-      "total_saida_historica": 780,
-      "cobertura_dias": 8.6,
+      "media_diaria_saida": 7.23,
+      "total_saida_historica": 810,
+      "cobertura_dias": 4.1,
       "alerta_estoque": true
     },
     {
@@ -18135,6 +18135,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9032,
+      "item_id": 384,
+      "produto_nome": "ACIDO ASCORBICO",
+      "tipo": "Farmácia para SALA DE PARTO",
+      "origem": "Farmácia",
+      "destino": "SALA DE PARTO",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:19:55",
+      "item": "ACIDO ASCORBICO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9031,
       "item_id": 76,
       "produto_nome": "Escopolamina + Dipirona",
@@ -25617,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-16 16:14:21",
       "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8532,
-      "item_id": 390,
-      "produto_nome": "AGULHA  40X1,2",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 16:10:24",
-      "item": "AGULHA  40X1,2",
       "usuario": "Leiliana"
     }
   ]
