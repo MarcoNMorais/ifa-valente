@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:15:46",
+  "atualizado_em": "24/12/2026 11:15:55",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105453,
-    "total_farmacia": 39754,
+    "total_almoxarifado": 105422,
+    "total_farmacia": 39785,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -16585,8 +16585,8 @@
       "nome": "Soro Ringer Lactato 500ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 31,
-      "farmacia": 48,
+      "almoxarifado": 0,
+      "farmacia": 79,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16598,21 +16598,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:53",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 31
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 52
+          "quantidade": 83
         }
       ],
       "minimo_manual": 0,
@@ -18146,6 +18140,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9020,
+      "item_id": 201,
+      "produto_nome": "Soro Ringer Lactato 500ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 31,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:53",
+      "item": "Soro Ringer Lactato 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9019,
       "item_id": 205,
@@ -25629,21 +25638,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:54:39",
       "item": "Sonda Foley nº 16",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8520,
-      "item_id": 398,
-      "produto_nome": "MASCARA DESCARTAVEL",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:54:32",
-      "item": "MASCARA DESCARTAVEL",
       "usuario": "Assucena"
     }
   ]
