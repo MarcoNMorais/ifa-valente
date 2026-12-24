@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:15:02",
+  "atualizado_em": "24/12/2026 11:15:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 105608,
-    "total_farmacia": 39599,
+    "total_almoxarifado": 105598,
+    "total_farmacia": 39609,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -10613,8 +10613,8 @@
       "nome": "Luva de látex tam. M",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 118,
-      "farmacia": 6,
+      "almoxarifado": 108,
+      "farmacia": 16,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10626,7 +10626,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:15:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10634,13 +10634,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 118
+          "quantidade": 108
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 9
+          "quantidade": 19
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9015,
+      "item_id": 181,
+      "produto_nome": "Luva de látex tam. M",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:15:11",
+      "item": "Luva de látex tam. M",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9014,
       "item_id": 390,
       "produto_nome": "AGULHA  40X1,2",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:49",
       "item": "Seringa 20ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8514,
-      "item_id": 380,
-      "produto_nome": "OLEO MINERAL",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:53:41",
-      "item": "OLEO MINERAL",
       "usuario": "Assucena"
     }
   ]
