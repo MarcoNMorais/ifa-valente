@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "24/12/2026 11:14:47",
+  "atualizado_em": "24/12/2026 11:14:54",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 106258,
-    "total_farmacia": 38949,
+    "total_almoxarifado": 106208,
+    "total_farmacia": 38999,
     "total_geral": 145207,
     "perto_de_terminar": 31,
     "zerados": 16
@@ -10481,8 +10481,8 @@
       "nome": "Luva cirúrgica tam. 7,5",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 455,
-      "farmacia": 13,
+      "almoxarifado": 405,
+      "farmacia": 63,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -10494,7 +10494,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:14:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10502,13 +10502,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 505
+          "quantidade": 455
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 18
+          "quantidade": 68
         }
       ],
       "minimo_manual": 0,
@@ -18147,6 +18147,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9013,
+      "item_id": 185,
+      "produto_nome": "Luva cirúrgica tam. 7,5",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 50,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:14:52",
+      "item": "Luva cirúrgica tam. 7,5",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9012,
       "item_id": 220,
       "produto_nome": "Equipo macrogotas",
@@ -25629,21 +25644,6 @@
       "obs": "",
       "criado_em": "2026-12-16 10:53:21",
       "item": "Hidrocortisona 100MG",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8511,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 6,
-      "responsavel": "Assucena",
-      "data": "2026-12-16",
-      "obs": "",
-      "criado_em": "2026-12-16 10:53:13",
-      "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Assucena"
     }
   ]
