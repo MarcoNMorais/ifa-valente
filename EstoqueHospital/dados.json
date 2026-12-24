@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "24/12/2026 11:25:32",
+  "atualizado_em": "24/12/2026 11:25:39",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 104882,
-    "total_farmacia": 39598,
-    "total_geral": 144480,
+    "total_farmacia": 39592,
+    "total_geral": 144474,
     "perto_de_terminar": 32,
     "zerados": 16
   },
@@ -11510,19 +11510,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 207,
+      "farmacia": 201,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 207,
+      "total": 201,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-24 11:12:34",
+      "atualizado_em": "2026-12-24 11:25:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -11530,7 +11530,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 209
+          "quantidade": 203
         }
       ],
       "minimo_manual": 0,
@@ -11538,9 +11538,9 @@
       "previsao_20_dias": 40,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 129,
-      "media_diaria_saida": 1.95,
-      "total_saida_historica": 252,
-      "cobertura_dias": 106.0,
+      "media_diaria_saida": 2.0,
+      "total_saida_historica": 258,
+      "cobertura_dias": 100.5,
       "alerta_estoque": false
     },
     {
@@ -18134,6 +18134,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9070,
+      "item_id": 290,
+      "produto_nome": "Metronidazol 100ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 6,
+      "responsavel": "Assucena",
+      "data": "2026-12-24",
+      "obs": "",
+      "criado_em": "2026-12-24 11:25:36",
+      "item": "Metronidazol 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9069,
       "item_id": 295,
@@ -25617,21 +25632,6 @@
       "obs": "",
       "criado_em": "2026-12-17 16:25:14",
       "item": "Polifix",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8570,
-      "item_id": 157,
-      "produto_nome": "Seringa 1ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:25:04",
-      "item": "Seringa 1ml",
       "usuario": "Leiliana"
     }
   ]
