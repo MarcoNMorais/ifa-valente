@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:21:29",
+  "atualizado_em": "28/12/2026 14:21:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102094,
-    "total_farmacia": 38716,
-    "total_geral": 140810,
+    "total_farmacia": 38701,
+    "total_geral": 140795,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -13032,19 +13032,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 2680,
-      "farmacia": 83,
+      "farmacia": 68,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2763,
+      "total": 2748,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:07:30",
+      "atualizado_em": "2026-12-28 14:21:38",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13058,17 +13058,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 83
+          "quantidade": 68
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 235,
-      "previsao_20_dias": 235,
+      "minimo_alerta": 237,
+      "previsao_20_dias": 237,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 11.71,
-      "total_saida_historica": 1557,
-      "cobertura_dias": 236.0,
+      "media_diaria_saida": 11.82,
+      "total_saida_historica": 1572,
+      "cobertura_dias": 232.5,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9265,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:21:38",
+      "item": "Polifix",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9264,
       "item_id": 102,
@@ -25604,21 +25619,6 @@
       "data": "2026-12-21",
       "obs": "",
       "criado_em": "2026-12-21 14:01:01",
-      "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8765,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:00:50",
       "item": "Seringa 20ml",
       "usuario": "Leiliana"
     }
