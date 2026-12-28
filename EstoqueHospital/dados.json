@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 11:28:37",
+  "atualizado_em": "28/12/2026 11:28:49",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 104244,
-    "total_farmacia": 39518,
+    "total_almoxarifado": 103044,
+    "total_farmacia": 40718,
     "total_geral": 143762,
     "perto_de_terminar": 33,
     "zerados": 16
@@ -5433,8 +5433,8 @@
       "nome": "Dipirona",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 1200,
-      "farmacia": 150,
+      "almoxarifado": 0,
+      "farmacia": 1350,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5446,21 +5446,15 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:28:34",
+      "atualizado_em": "2026-12-28 11:28:43",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
-          "validade": "",
-          "lote": "",
-          "quantidade": 1200
-        },
-        {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 230
+          "quantidade": 1430
         }
       ],
       "minimo_manual": 0,
@@ -18129,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9113,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 1200,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 11:28:43",
+      "item": "Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9107,
       "item_id": 204,
       "produto_nome": "Soro fisiológico 500ml",
@@ -25611,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-17 16:33:29",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8613,
-      "item_id": 199,
-      "produto_nome": "Lençol descartável papel",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:33:19",
-      "item": "Lençol descartável papel",
       "usuario": "Leiliana"
     }
   ]
