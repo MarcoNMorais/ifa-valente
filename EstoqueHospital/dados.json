@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:30:13",
+  "atualizado_em": "28/12/2026 14:30:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38339,
-    "total_geral": 140421,
+    "total_farmacia": 38279,
+    "total_geral": 140361,
     "perto_de_terminar": 34,
     "zerados": 16
   },
@@ -16292,19 +16292,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 2120,
-      "farmacia": 60,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2180,
+      "total": 2120,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:10:30",
+      "atualizado_em": "2026-12-28 14:30:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16318,17 +16318,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 120
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 835,
-      "previsao_20_dias": 835,
+      "minimo_alerta": 844,
+      "previsao_20_dias": 844,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 41.74,
-      "total_saida_historica": 5760,
-      "cobertura_dias": 52.2,
+      "media_diaria_saida": 42.17,
+      "total_saida_historica": 5820,
+      "cobertura_dias": 50.3,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9296,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:30:22",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9295,
       "item_id": 274,
@@ -25604,21 +25619,6 @@
       "data": "2026-12-21",
       "obs": "",
       "criado_em": "2026-12-21 14:07:49",
-      "item": "Fio categute nº 0",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8796,
-      "item_id": 322,
-      "produto_nome": "Fio categute nº 0",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 24,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:07:39",
       "item": "Fio categute nº 0",
       "usuario": "Leiliana"
     }
