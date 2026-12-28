@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 11:16:40",
+  "atualizado_em": "28/12/2026 11:16:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 104352,
-    "total_farmacia": 39526,
+    "total_almoxarifado": 104304,
+    "total_farmacia": 39574,
     "total_geral": 143878,
     "perto_de_terminar": 33,
     "zerados": 16
@@ -16435,8 +16435,8 @@
       "nome": "soro glicofidiologoco",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 87,
-      "farmacia": 16,
+      "almoxarifado": 39,
+      "farmacia": 64,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16448,7 +16448,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 11:16:45",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16456,13 +16456,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 87
+          "quantidade": 39
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 16
+          "quantidade": 64
         }
       ],
       "minimo_manual": 0,
@@ -18128,6 +18128,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9106,
+      "item_id": 404,
+      "produto_nome": "soro glicofidiologoco",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 48,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 11:16:45",
+      "item": "soro glicofidiologoco",
+      "usuario": "Assucena"
+    },
     {
       "id": 9105,
       "item_id": 203,
@@ -25611,21 +25626,6 @@
       "obs": "",
       "criado_em": "2026-12-17 16:32:17",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8606,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:32:08",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
