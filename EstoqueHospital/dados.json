@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:23:48",
+  "atualizado_em": "28/12/2026 14:26:31",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38651,
-    "total_geral": 140733,
+    "total_farmacia": 38650,
+    "total_geral": 140732,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -11077,19 +11077,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 26,
-      "farmacia": 7,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 33,
+      "total": 32,
       "minimo": 0,
       "validade": "2026-11",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:26:28",
       "validade_mais_proxima": "2026-11",
       "vencimento_mais_proximo": "2026-11",
       "lotes_validade": [
@@ -11097,7 +11097,7 @@
           "local": "farmacia",
           "validade": "2026-11",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 2
         },
         {
           "local": "almoxarifado",
@@ -11118,8 +11118,8 @@
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 126,
       "media_diaria_saida": 0.02,
-      "total_saida_historica": 2,
-      "cobertura_dias": 2079.0,
+      "total_saida_historica": 3,
+      "cobertura_dias": 1344.0,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9276,
+      "item_id": 349,
+      "produto_nome": "MANITOL 250ML",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:26:28",
+      "item": "MANITOL 250ML",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9275,
       "item_id": 225,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:03:26",
       "item": "ACIDO ASCORBICO",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8776,
-      "item_id": 68,
-      "produto_nome": "Dexametasona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:03:17",
-      "item": "Dexametasona",
       "usuario": "Leiliana"
     }
   ]
