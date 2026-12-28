@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 16:20:05",
+  "atualizado_em": "28/12/2026 16:20:18",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38128,
-    "total_geral": 140210,
+    "total_farmacia": 38118,
+    "total_geral": 140200,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -13519,19 +13519,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 120,
-      "farmacia": 88,
+      "farmacia": 78,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 208,
+      "total": 198,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 16:20:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13545,17 +13545,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 88
+          "quantidade": 78
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 24,
-      "previsao_20_dias": 24,
+      "minimo_alerta": 25,
+      "previsao_20_dias": 25,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 1.16,
-      "total_saida_historica": 160,
-      "cobertura_dias": 179.4,
+      "media_diaria_saida": 1.23,
+      "total_saida_historica": 170,
+      "cobertura_dias": 160.7,
       "alerta_estoque": false
     },
     {
@@ -18115,6 +18115,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9313,
+      "item_id": 97,
+      "produto_nome": "Scalp nº 19",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 16:20:16",
+      "item": "Scalp nº 19",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9312,
       "item_id": 331,
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:12:21",
       "item": "Atenolol 25mg CPR",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8813,
-      "item_id": 28,
-      "produto_nome": "Dipirona 500mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:12:09",
-      "item": "Dipirona 500mg",
       "usuario": "Leiliana"
     }
   ]
