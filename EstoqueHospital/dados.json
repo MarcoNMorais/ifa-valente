@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:15:44",
+  "atualizado_em": "28/12/2026 14:15:54",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102794,
-    "total_farmacia": 38484,
-    "total_geral": 141278,
+    "total_farmacia": 38464,
+    "total_geral": 141258,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -13750,19 +13750,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1320,
-      "farmacia": 70,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1390,
+      "total": 1370,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:09:28",
+      "atualizado_em": "2026-12-28 14:15:52",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13776,17 +13776,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 80
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 139,
-      "previsao_20_dias": 139,
+      "minimo_alerta": 142,
+      "previsao_20_dias": 142,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 6.94,
-      "total_saida_historica": 958,
-      "cobertura_dias": 200.2,
+      "media_diaria_saida": 7.09,
+      "total_saida_historica": 978,
+      "cobertura_dias": 193.3,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9237,
+      "item_id": 157,
+      "produto_nome": "Seringa 1ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:15:52",
+      "item": "Seringa 1ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9236,
       "item_id": 204,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:53:39",
       "item": "AGULHA  40X1,2",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8737,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:53:23",
-      "item": "Gelco nº 22",
       "usuario": "Leiliana"
     }
   ]
