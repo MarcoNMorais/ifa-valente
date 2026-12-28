@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 11:29:07",
+  "atualizado_em": "28/12/2026 11:29:20",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 103044,
-    "total_farmacia": 40702,
+    "total_almoxarifado": 103014,
+    "total_farmacia": 40732,
     "total_geral": 143746,
     "perto_de_terminar": 33,
     "zerados": 16
@@ -6924,8 +6924,8 @@
       "nome": "fenitoina 50mg/ml inj",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 30,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6937,12 +6937,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 11:29:17",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 30
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9117,
+      "item_id": 425,
+      "produto_nome": "fenitoina 50mg/ml inj",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 11:29:17",
+      "item": "fenitoina 50mg/ml inj",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9113,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25606,21 +25621,6 @@
       "criado_em": "2026-12-18 10:49:58",
       "item": "Cetoprofeno EV 100mg",
       "usuario": "Assucena"
-    },
-    {
-      "id": 8617,
-      "item_id": 180,
-      "produto_nome": "Luva de látex tam. P",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-17",
-      "obs": "",
-      "criado_em": "2026-12-17 16:33:54",
-      "item": "Luva de látex tam. P",
-      "usuario": "Leiliana"
     }
   ]
 }
