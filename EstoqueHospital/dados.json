@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:07:21",
+  "atualizado_em": "28/12/2026 14:07:32",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102894,
-    "total_farmacia": 39274,
-    "total_geral": 142168,
+    "total_farmacia": 39249,
+    "total_geral": 142143,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -13032,19 +13032,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 2680,
-      "farmacia": 108,
+      "farmacia": 83,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2788,
+      "total": 2763,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:38:33",
+      "atualizado_em": "2026-12-28 14:07:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13058,17 +13058,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 108
+          "quantidade": 83
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 231,
-      "previsao_20_dias": 231,
+      "minimo_alerta": 235,
+      "previsao_20_dias": 235,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 11.52,
-      "total_saida_historica": 1532,
-      "cobertura_dias": 242.0,
+      "media_diaria_saida": 11.71,
+      "total_saida_historica": 1557,
+      "cobertura_dias": 236.0,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9197,
+      "item_id": 329,
+      "produto_nome": "Polifix",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 25,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:07:30",
+      "item": "Polifix",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9196,
       "item_id": 205,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:41:42",
       "item": "Ergometrina",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8697,
-      "item_id": 210,
-      "produto_nome": "Ocitocina",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:41:34",
-      "item": "Ocitocina",
       "usuario": "Leiliana"
     }
   ]
