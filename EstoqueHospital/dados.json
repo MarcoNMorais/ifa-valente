@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:18:30",
+  "atualizado_em": "28/12/2026 14:18:38",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102794,
-    "total_farmacia": 38294,
-    "total_geral": 141088,
+    "total_farmacia": 38291,
+    "total_geral": 141085,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -9869,19 +9869,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 133,
-      "farmacia": 18,
+      "farmacia": 15,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 151,
+      "total": 148,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:11:16",
+      "atualizado_em": "2026-12-28 14:18:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9895,7 +9895,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 18
+          "quantidade": 15
         }
       ],
       "minimo_manual": 50,
@@ -9903,9 +9903,9 @@
       "previsao_20_dias": 26,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 1.26,
-      "total_saida_historica": 157,
-      "cobertura_dias": 120.2,
+      "media_diaria_saida": 1.28,
+      "total_saida_historica": 160,
+      "cobertura_dias": 115.6,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9251,
+      "item_id": 376,
+      "produto_nome": "LENÇOL DESCARTAVEL PAPEL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 3,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:18:36",
+      "item": "LENÇOL DESCARTAVEL PAPEL",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9250,
       "item_id": 239,
       "produto_nome": "Tramadol 50mg/ml 2ml",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:56:55",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8751,
-      "item_id": 238,
-      "produto_nome": "Ondansetrona 2mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:56:43",
-      "item": "Ondansetrona 2mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
