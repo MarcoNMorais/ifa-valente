@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 16:22:39",
+  "atualizado_em": "28/12/2026 16:22:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101982,
-    "total_farmacia": 38000,
-    "total_geral": 139982,
+    "total_farmacia": 37999,
+    "total_geral": 139981,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -7872,19 +7872,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 165,
-      "farmacia": 13,
+      "farmacia": 12,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 178,
+      "total": 177,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:22:30",
+      "atualizado_em": "2026-12-28 16:22:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7898,7 +7898,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 15
+          "quantidade": 14
         }
       ],
       "minimo_manual": 0,
@@ -7906,9 +7906,9 @@
       "previsao_20_dias": 5,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 0.23,
-      "total_saida_historica": 32,
-      "cobertura_dias": 767.6,
+      "media_diaria_saida": 0.24,
+      "total_saida_historica": 33,
+      "cobertura_dias": 740.2,
       "alerta_estoque": false
     },
     {
@@ -18116,6 +18116,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9326,
+      "item_id": 175,
+      "produto_nome": "Fita cirúrgica microporosa",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 16:22:46",
+      "item": "Fita cirúrgica microporosa",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9325,
       "item_id": 201,
       "produto_nome": "Soro Ringer Lactato 500ml",
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 16:35:58",
       "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8826,
-      "item_id": 238,
-      "produto_nome": "Ondansetrona 2mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 16:35:47",
-      "item": "Ondansetrona 2mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
