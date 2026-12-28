@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:06:39",
+  "atualizado_em": "28/12/2026 14:06:48",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102894,
-    "total_farmacia": 39310,
-    "total_geral": 142204,
+    "total_farmacia": 39280,
+    "total_geral": 142174,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -13796,19 +13796,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6720,
-      "farmacia": 125,
+      "farmacia": 95,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6845,
+      "total": 6815,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:34:39",
+      "atualizado_em": "2026-12-28 14:06:46",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13822,17 +13822,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 150
+          "quantidade": 120
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 761,
-      "previsao_20_dias": 761,
+      "minimo_alerta": 765,
+      "previsao_20_dias": 765,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 38.01,
-      "total_saida_historica": 5055,
-      "cobertura_dias": 180.1,
+      "media_diaria_saida": 38.23,
+      "total_saida_historica": 5085,
+      "cobertura_dias": 178.2,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9194,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:06:46",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9193,
       "item_id": 104,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 11:39:09",
       "item": "AGUA OXIGENADA VOL 10",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8694,
-      "item_id": 241,
-      "produto_nome": "Lactulose solução",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-18",
-      "obs": "",
-      "criado_em": "2026-12-21 11:39:02",
-      "item": "Lactulose solução",
       "usuario": "Assucena"
     }
   ]
