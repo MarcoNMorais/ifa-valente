@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 14:22:20",
+  "atualizado_em": "28/12/2026 14:22:32",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 102094,
-    "total_farmacia": 38670,
+    "total_almoxarifado": 102082,
+    "total_farmacia": 38682,
     "total_geral": 140764,
     "perto_de_terminar": 33,
     "zerados": 16
@@ -7878,8 +7878,8 @@
       "nome": "Fita cirúrgica microporosa",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 177,
-      "farmacia": 1,
+      "almoxarifado": 165,
+      "farmacia": 13,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -7891,7 +7891,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:22:18",
+      "atualizado_em": "2026-12-28 14:22:30",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -7899,13 +7899,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 177
+          "quantidade": 165
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 15
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9270,
+      "item_id": 175,
+      "produto_nome": "Fita cirúrgica microporosa",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 12,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:22:30",
+      "item": "Fita cirúrgica microporosa",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9269,
       "item_id": 175,
       "produto_nome": "Fita cirúrgica microporosa",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:02:05",
       "item": "Paracetamol 500mg",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8770,
-      "item_id": 256,
-      "produto_nome": "Simeticona gotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:01:49",
-      "item": "Simeticona gotas",
       "usuario": "Leiliana"
     }
   ]
