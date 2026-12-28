@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:15:08",
+  "atualizado_em": "28/12/2026 14:15:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102794,
-    "total_farmacia": 38509,
-    "total_geral": 141303,
+    "total_farmacia": 38505,
+    "total_geral": 141299,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -5910,19 +5910,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 30,
-      "farmacia": 109,
+      "farmacia": 105,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 139,
+      "total": 135,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:15:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5936,7 +5936,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 109
+          "quantidade": 105
         }
       ],
       "minimo_manual": 0,
@@ -5944,9 +5944,9 @@
       "previsao_20_dias": 13,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 0.61,
-      "total_saida_historica": 81,
-      "cobertura_dias": 228.2,
+      "media_diaria_saida": 0.64,
+      "total_saida_historica": 85,
+      "cobertura_dias": 211.2,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9234,
+      "item_id": 226,
+      "produto_nome": "Enoxaparina sódica 40mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 4,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:15:20",
+      "item": "Enoxaparina sódica 40mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9233,
       "item_id": 82,
       "produto_nome": "Hidrocortisona 100MG",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:53:00",
       "item": "Etomidato 2mg/ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8734,
-      "item_id": 1,
-      "produto_nome": "Fentanila solução 50mcg/ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:52:50",
-      "item": "Fentanila solução 50mcg/ml",
       "usuario": "Leiliana"
     }
   ]
