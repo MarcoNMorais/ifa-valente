@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:12:31",
+  "atualizado_em": "28/12/2026 14:12:42",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102894,
-    "total_farmacia": 38704,
-    "total_geral": 141598,
+    "total_farmacia": 38674,
+    "total_geral": 141568,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -13796,19 +13796,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6720,
-      "farmacia": 95,
+      "farmacia": 65,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6815,
+      "total": 6785,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:06:46",
+      "atualizado_em": "2026-12-28 14:12:40",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13822,17 +13822,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 120
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 765,
-      "previsao_20_dias": 765,
+      "minimo_alerta": 770,
+      "previsao_20_dias": 770,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 38.23,
-      "total_saida_historica": 5085,
-      "cobertura_dias": 178.2,
+      "media_diaria_saida": 38.46,
+      "total_saida_historica": 5115,
+      "cobertura_dias": 176.4,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9222,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:12:40",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9221,
       "item_id": 384,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:50:20",
       "item": "Caixa de perfurocortante",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8722,
-      "item_id": 185,
-      "produto_nome": "Luva cirúrgica tam. 7,5",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:50:09",
-      "item": "Luva cirúrgica tam. 7,5",
       "usuario": "Leiliana"
     }
   ]
