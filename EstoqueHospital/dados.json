@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:09:53",
+  "atualizado_em": "28/12/2026 14:10:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102894,
-    "total_farmacia": 39089,
-    "total_geral": 141983,
+    "total_farmacia": 39080,
+    "total_geral": 141974,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -11498,19 +11498,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 201,
+      "farmacia": 192,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 201,
+      "total": 192,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:10:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -11518,17 +11518,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 203
+          "quantidade": 194
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 39,
-      "previsao_20_dias": 39,
+      "minimo_alerta": 41,
+      "previsao_20_dias": 41,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 1.94,
-      "total_saida_historica": 258,
-      "cobertura_dias": 103.6,
+      "media_diaria_saida": 2.01,
+      "total_saida_historica": 267,
+      "cobertura_dias": 95.6,
       "alerta_estoque": false
     },
     {
@@ -18122,6 +18122,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9209,
+      "item_id": 290,
+      "produto_nome": "Metronidazol 100ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 9,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:10:00",
+      "item": "Metronidazol 100ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9208,
       "item_id": 115,
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:47:45",
       "item": "Equipo macrogotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8709,
-      "item_id": 177,
-      "produto_nome": "Gelco nº 22",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:47:33",
-      "item": "Gelco nº 22",
       "usuario": "Leiliana"
     }
   ]
