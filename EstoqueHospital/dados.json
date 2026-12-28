@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:19:54",
+  "atualizado_em": "28/12/2026 14:20:08",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102194,
-    "total_farmacia": 38771,
-    "total_geral": 140965,
+    "total_farmacia": 38731,
+    "total_geral": 140925,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -779,19 +779,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 4395,
-      "farmacia": 605,
+      "farmacia": 565,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 5000,
+      "total": 4960,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:19:52",
+      "atualizado_em": "2026-12-28 14:20:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -805,17 +805,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 605
+          "quantidade": 565
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 256,
-      "previsao_20_dias": 256,
+      "minimo_alerta": 262,
+      "previsao_20_dias": 262,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 133,
-      "media_diaria_saida": 12.78,
-      "total_saida_historica": 1700,
-      "cobertura_dias": 391.2,
+      "media_diaria_saida": 13.08,
+      "total_saida_historica": 1740,
+      "cobertura_dias": 379.1,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9257,
+      "item_id": 289,
+      "produto_nome": "Agulha 25x8",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:20:01",
+      "item": "Agulha 25x8",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9256,
       "item_id": 289,
       "produto_nome": "Agulha 25x8",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:58:29",
       "item": "Caixa de perfurocortante",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8757,
-      "item_id": 239,
-      "produto_nome": "Tramadol 50mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 5,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:58:20",
-      "item": "Tramadol 50mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
