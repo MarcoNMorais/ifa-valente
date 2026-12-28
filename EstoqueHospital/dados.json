@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 16:22:48",
+  "atualizado_em": "28/12/2026 16:23:12",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101982,
-    "total_farmacia": 37999,
+    "total_almoxarifado": 101757,
+    "total_farmacia": 38224,
     "total_geral": 139981,
     "perto_de_terminar": 35,
     "zerados": 17
@@ -6165,8 +6165,8 @@
       "nome": "Equipo macrogotas",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 1300,
-      "farmacia": 0,
+      "almoxarifado": 1075,
+      "farmacia": 225,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -6178,7 +6178,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 16:21:44",
+      "atualizado_em": "2026-12-28 16:23:10",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6186,13 +6186,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 1300
+          "quantidade": 1075
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 25
+          "quantidade": 250
         }
       ],
       "minimo_manual": 300,
@@ -18116,6 +18116,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9327,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 225,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 16:23:10",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9326,
       "item_id": 175,
       "produto_nome": "Fita cirúrgica microporosa",
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 16:36:06",
       "item": "Lençol descartável papel",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8827,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 16:35:58",
-      "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Leiliana"
     }
   ]
