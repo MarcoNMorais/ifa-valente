@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 16:20:38",
+  "atualizado_em": "28/12/2026 16:20:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 102082,
-    "total_farmacia": 38088,
+    "total_almoxarifado": 101982,
+    "total_farmacia": 38188,
     "total_geral": 140170,
     "perto_de_terminar": 35,
     "zerados": 17
@@ -13696,8 +13696,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4950,
-      "farmacia": 46,
+      "almoxarifado": 4850,
+      "farmacia": 146,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13709,7 +13709,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:30:00",
+      "atualizado_em": "2026-12-28 16:20:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13717,13 +13717,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4950
+          "quantidade": 4850
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 106
+          "quantidade": 206
         }
       ],
       "minimo_manual": 0,
@@ -18115,6 +18115,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9316,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 16:20:57",
+      "item": "Seringa 10ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9315,
       "item_id": 98,
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:12:52",
       "item": "Prednisolona 3mg/ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8816,
-      "item_id": 241,
-      "produto_nome": "Lactulose solução",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:12:42",
-      "item": "Lactulose solução",
       "usuario": "Leiliana"
     }
   ]
