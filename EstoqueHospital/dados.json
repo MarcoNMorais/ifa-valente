@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "28/12/2026 14:20:08",
+  "atualizado_em": "28/12/2026 14:20:25",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 102194,
-    "total_farmacia": 38731,
+    "total_almoxarifado": 102094,
+    "total_farmacia": 38831,
     "total_geral": 140925,
     "perto_de_terminar": 33,
     "zerados": 16
@@ -5697,8 +5697,8 @@
       "nome": "Dispositivo intravenoso Gelco nº 20",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 480,
-      "farmacia": 17,
+      "almoxarifado": 380,
+      "farmacia": 117,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -5710,7 +5710,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:10:53",
+      "atualizado_em": "2026-12-28 14:20:23",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5718,13 +5718,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 480
+          "quantidade": 380
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 42
+          "quantidade": 142
         }
       ],
       "minimo_manual": 0,
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9258,
+      "item_id": 178,
+      "produto_nome": "Dispositivo intravenoso Gelco nº 20",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:20:23",
+      "item": "Dispositivo intravenoso Gelco nº 20",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9257,
       "item_id": 289,
       "produto_nome": "Agulha 25x8",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 13:58:37",
       "item": "Lençol descartável papel",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8758,
-      "item_id": 200,
-      "produto_nome": "Caixa de perfurocortante",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:58:29",
-      "item": "Caixa de perfurocortante",
       "usuario": "Leiliana"
     }
   ]
