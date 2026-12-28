@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:16:04",
+  "atualizado_em": "28/12/2026 14:16:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102794,
-    "total_farmacia": 38452,
-    "total_geral": 141246,
+    "total_farmacia": 38451,
+    "total_geral": 141245,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -9691,19 +9691,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 23,
-      "farmacia": 3,
+      "farmacia": 2,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 26,
+      "total": 25,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:16:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9717,7 +9717,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 3
+          "quantidade": 2
         }
       ],
       "minimo_manual": 0,
@@ -9725,9 +9725,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 106,
-      "media_diaria_saida": 0.03,
-      "total_saida_historica": 3,
-      "cobertura_dias": 918.7,
+      "media_diaria_saida": 0.04,
+      "total_saida_historica": 4,
+      "cobertura_dias": 662.5,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9239,
+      "item_id": 402,
+      "produto_nome": "KIT ACESSO CENTRAL",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:16:11",
+      "item": "KIT ACESSO CENTRAL",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9238,
       "item_id": 203,
       "produto_nome": "Soro fisiológico 250ml",
@@ -25604,21 +25619,6 @@
       "data": "2026-12-21",
       "obs": "",
       "criado_em": "2026-12-21 13:54:17",
-      "item": "Polifix",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8739,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 50,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 13:54:08",
       "item": "Polifix",
       "usuario": "Leiliana"
     }
