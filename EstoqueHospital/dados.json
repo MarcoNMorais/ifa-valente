@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:28:36",
+  "atualizado_em": "28/12/2026 14:28:50",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38515,
-    "total_geral": 140597,
+    "total_farmacia": 38500,
+    "total_geral": 140582,
     "perto_de_terminar": 34,
     "zerados": 16
   },
@@ -6655,19 +6655,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 135,
-      "farmacia": 60,
+      "farmacia": 45,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 195,
+      "total": 180,
       "minimo": 0,
       "validade": "2027-04",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:28:48",
       "validade_mais_proxima": "2027-04",
       "vencimento_mais_proximo": "2027-04",
       "lotes_validade": [
@@ -6675,7 +6675,7 @@
           "local": "farmacia",
           "validade": "2027-04",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 45
         },
         {
           "local": "almoxarifado",
@@ -6685,13 +6685,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 5,
-      "previsao_20_dias": 5,
+      "minimo_alerta": 7,
+      "previsao_20_dias": 7,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 0.22,
-      "total_saida_historica": 30,
-      "cobertura_dias": 897.0,
+      "media_diaria_saida": 0.33,
+      "total_saida_historica": 45,
+      "cobertura_dias": 552.0,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9288,
+      "item_id": 39,
+      "produto_nome": "Espironolactona 25mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:28:48",
+      "item": "Espironolactona 25mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9287,
       "item_id": 229,
       "produto_nome": "Oxacilina 500mg pó injetável",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:05:44",
       "item": "Atadura crepon nº 10",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8788,
-      "item_id": 104,
-      "produto_nome": "Seringa 3ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:05:30",
-      "item": "Seringa 3ml",
       "usuario": "Leiliana"
     }
   ]
