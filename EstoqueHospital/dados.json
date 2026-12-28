@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:02:10",
+  "atualizado_em": "28/12/2026 14:02:23",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102894,
-    "total_farmacia": 39600,
-    "total_geral": 142494,
+    "total_farmacia": 39560,
+    "total_geral": 142454,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -5354,19 +5354,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 270,
+      "farmacia": 230,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 270,
+      "total": 230,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:02:21",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5374,17 +5374,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 270
+          "quantidade": 230
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 221,
-      "previsao_20_dias": 221,
+      "minimo_alerta": 227,
+      "previsao_20_dias": 227,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 11.01,
-      "total_saida_historica": 1520,
-      "cobertura_dias": 24.5,
+      "media_diaria_saida": 11.3,
+      "total_saida_historica": 1560,
+      "cobertura_dias": 20.3,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9180,
+      "item_id": 69,
+      "produto_nome": "Diclofenaco 25mg",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:02:21",
+      "item": "Diclofenaco 25mg",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9179,
       "item_id": 70,
       "produto_nome": "Dipirona",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-18 15:42:42",
       "item": "Salbutamol spray",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8680,
-      "item_id": 175,
-      "produto_nome": "Fita cirúrgica microporosa",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Leiliana",
-      "data": "2026-12-18",
-      "obs": "",
-      "criado_em": "2026-12-18 15:42:32",
-      "item": "Fita cirúrgica microporosa",
       "usuario": "Leiliana"
     }
   ]
