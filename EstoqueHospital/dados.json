@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:27:37",
+  "atualizado_em": "28/12/2026 14:27:51",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38575,
-    "total_geral": 140657,
+    "total_farmacia": 38565,
+    "total_geral": 140647,
     "perto_de_terminar": 33,
     "zerados": 16
   },
@@ -8613,19 +8613,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 115,
-      "farmacia": 82,
+      "farmacia": 72,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 197,
+      "total": 187,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:27:49",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8639,17 +8639,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 82
+          "quantidade": 72
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 6,
-      "previsao_20_dias": 6,
+      "minimo_alerta": 8,
+      "previsao_20_dias": 8,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 125,
-      "media_diaria_saida": 0.28,
-      "total_saida_historica": 35,
-      "cobertura_dias": 703.6,
+      "media_diaria_saida": 0.36,
+      "total_saida_historica": 45,
+      "cobertura_dias": 519.4,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9283,
+      "item_id": 351,
+      "produto_nome": "GLICOSE 25% AMP 10ML",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:27:49",
+      "item": "GLICOSE 25% AMP 10ML",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9282,
       "item_id": 60,
       "produto_nome": "Cetoprofeno EV 100mg",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:04:45",
       "item": "Paracetamol gotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8783,
-      "item_id": 99,
-      "produto_nome": "Scalp nº 21",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:04:30",
-      "item": "Scalp nº 21",
       "usuario": "Leiliana"
     }
   ]
