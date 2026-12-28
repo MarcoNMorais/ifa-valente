@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 14:33:20",
+  "atualizado_em": "28/12/2026 14:33:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 102082,
-    "total_farmacia": 38249,
-    "total_geral": 140331,
+    "total_farmacia": 38248,
+    "total_geral": 140330,
     "perto_de_terminar": 34,
     "zerados": 16
   },
@@ -9445,19 +9445,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 23,
+      "farmacia": 22,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 23,
+      "total": 22,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga inicial Farmácia",
       "obs": "Estoque inicial digitado a partir das fichas da Farmácia",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-28 14:33:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -9465,7 +9465,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 23
+          "quantidade": 22
         }
       ],
       "minimo_manual": 0,
@@ -9473,9 +9473,9 @@
       "previsao_20_dias": 1,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 0.02,
-      "total_saida_historica": 3,
-      "cobertura_dias": 1058.0,
+      "media_diaria_saida": 0.03,
+      "total_saida_historica": 4,
+      "cobertura_dias": 759.0,
       "alerta_estoque": false
     },
     {
@@ -18123,6 +18123,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9304,
+      "item_id": 207,
+      "produto_nome": "Insulina Regular",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 1,
+      "responsavel": "Leiliana",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-28 14:33:26",
+      "item": "Insulina Regular",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9303,
       "item_id": 208,
       "produto_nome": "Insulina NPH",
@@ -25605,21 +25620,6 @@
       "obs": "",
       "criado_em": "2026-12-21 14:10:12",
       "item": "Furosemida",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8804,
-      "item_id": 384,
-      "produto_nome": "ACIDO ASCORBICO",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 14:10:01",
-      "item": "ACIDO ASCORBICO",
       "usuario": "Leiliana"
     }
   ]
