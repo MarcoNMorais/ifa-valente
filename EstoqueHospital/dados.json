@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "29/12/2026 10:39:20",
+  "atualizado_em": "29/12/2026 10:39:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101457,
-    "total_farmacia": 37812,
+    "total_almoxarifado": 101367,
+    "total_farmacia": 37902,
     "total_geral": 139269,
     "perto_de_terminar": 35,
     "zerados": 17
@@ -2433,8 +2433,8 @@
       "nome": "Atorvastatina 40mg CPR",
       "tipo": "Medicamento",
       "unidade": "Unidade",
-      "almoxarifado": 90,
-      "farmacia": 0,
+      "almoxarifado": 0,
+      "farmacia": 90,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -2446,12 +2446,12 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-29 10:39:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
         {
-          "local": "almoxarifado",
+          "local": "farmacia",
           "validade": "",
           "lote": "",
           "quantidade": 90
@@ -18110,6 +18110,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9369,
+      "item_id": 119,
+      "produto_nome": "Atorvastatina 40mg CPR",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 90,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:39:24",
+      "item": "Atorvastatina 40mg CPR",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9368,
       "item_id": 33,
       "produto_nome": "Atorvastatina 20mg CPR",
@@ -25592,21 +25607,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:31:33",
       "item": "Coletor de urina 100ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8869,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 25,
-      "responsavel": "Assucena",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-22 10:31:26",
-      "item": "Equipo macrogotas",
       "usuario": "Assucena"
     }
   ]
