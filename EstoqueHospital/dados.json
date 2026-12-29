@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:40:12",
+  "atualizado_em": "29/12/2026 10:40:22",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37835,
-    "total_geral": 139202,
+    "total_farmacia": 37825,
+    "total_geral": 139192,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -13599,19 +13599,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1160,
-      "farmacia": 60,
+      "farmacia": 50,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1220,
+      "total": 1210,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 16:20:36",
+      "atualizado_em": "2026-12-29 10:40:20",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13625,17 +13625,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 70
+          "quantidade": 60
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 198,
-      "previsao_20_dias": 198,
+      "minimo_alerta": 199,
+      "previsao_20_dias": 199,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 9.87,
-      "total_saida_historica": 1372,
-      "cobertura_dias": 123.6,
+      "media_diaria_saida": 9.94,
+      "total_saida_historica": 1382,
+      "cobertura_dias": 121.7,
       "alerta_estoque": false
     },
     {
@@ -18103,6 +18103,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9376,
+      "item_id": 98,
+      "produto_nome": "Scalp nº 23",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:40:20",
+      "item": "Scalp nº 23",
+      "usuario": "Assucena"
+    },
     {
       "id": 9375,
       "item_id": 177,
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:32:27",
       "item": "Luva de vinil M",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8876,
-      "item_id": 200,
-      "produto_nome": "Caixa de perfurocortante",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-22 10:32:18",
-      "item": "Caixa de perfurocortante",
       "usuario": "Assucena"
     }
   ]
