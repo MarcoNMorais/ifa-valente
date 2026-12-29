@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "29/12/2026 16:08:54",
+  "atualizado_em": "29/12/2026 16:09:11",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101267,
-    "total_farmacia": 37558,
+    "total_almoxarifado": 101257,
+    "total_farmacia": 37568,
     "total_geral": 138825,
     "perto_de_terminar": 36,
     "zerados": 17
@@ -17125,8 +17125,8 @@
       "nome": "Tira Reagente G-Tech",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 96,
-      "farmacia": 1,
+      "almoxarifado": 86,
+      "farmacia": 11,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -17138,7 +17138,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-29 16:09:09",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -17146,13 +17146,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 96
+          "quantidade": 86
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1
+          "quantidade": 11
         }
       ],
       "minimo_manual": 0,
@@ -18103,6 +18103,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9400,
+      "item_id": 195,
+      "produto_nome": "Tira Reagente G-Tech",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-29 16:09:09",
+      "item": "Tira Reagente G-Tech",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9399,
       "item_id": 294,
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 14:08:44",
       "item": "Esparadrapo 10x4,5",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8900,
-      "item_id": 185,
-      "produto_nome": "Luva cirúrgica tam. 7,5",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 14:08:33",
-      "item": "Luva cirúrgica tam. 7,5",
       "usuario": "Assucena"
     }
   ]
