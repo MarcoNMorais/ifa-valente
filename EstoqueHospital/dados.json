@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:40:30",
+  "atualizado_em": "29/12/2026 10:40:38",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37785,
-    "total_geral": 139152,
+    "total_farmacia": 37760,
+    "total_geral": 139127,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -6160,19 +6160,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1075,
-      "farmacia": 200,
+      "farmacia": 175,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1275,
+      "total": 1250,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:37:27",
+      "atualizado_em": "2026-12-29 10:40:36",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6186,17 +6186,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 225
+          "quantidade": 200
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1018,
-      "previsao_20_dias": 1018,
+      "minimo_alerta": 1022,
+      "previsao_20_dias": 1022,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 50.9,
-      "total_saida_historica": 7075,
-      "cobertura_dias": 25.0,
+      "media_diaria_saida": 51.08,
+      "total_saida_historica": 7100,
+      "cobertura_dias": 24.5,
       "alerta_estoque": false
     },
     {
@@ -18104,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9378,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 25,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:40:36",
+      "item": "Equipo macrogotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9377,
       "item_id": 103,
       "produto_nome": "Seringa 10ml",
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:33:01",
       "item": "Ondansetrona 2mg/ml 2ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8878,
-      "item_id": 104,
-      "produto_nome": "Seringa 3ml",
-      "tipo": "Farmácia para SALA DE PARTO",
-      "origem": "Farmácia",
-      "destino": "SALA DE PARTO",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 10:32:47",
-      "item": "Seringa 3ml",
       "usuario": "Assucena"
     }
   ]
