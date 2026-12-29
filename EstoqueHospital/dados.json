@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:39:47",
+  "atualizado_em": "29/12/2026 10:39:54",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37880,
-    "total_geral": 139247,
+    "total_farmacia": 37865,
+    "total_geral": 139232,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -2262,28 +2262,22 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 15,
-      "farmacia": 15,
+      "farmacia": 0,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 30,
+      "total": 15,
       "minimo": 0,
-      "validade": "2026-09",
+      "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
-      "validade_mais_proxima": "2026-09",
-      "vencimento_mais_proximo": "2026-09",
+      "atualizado_em": "2026-12-29 10:39:50",
+      "validade_mais_proxima": "",
+      "vencimento_mais_proximo": "",
       "lotes_validade": [
-        {
-          "local": "farmacia",
-          "validade": "2026-09",
-          "lote": "",
-          "quantidade": 15
-        },
         {
           "local": "almoxarifado",
           "validade": "",
@@ -2292,13 +2286,13 @@
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 3,
-      "previsao_20_dias": 3,
+      "minimo_alerta": 5,
+      "previsao_20_dias": 5,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 0.11,
-      "total_saida_historica": 15,
-      "cobertura_dias": 278.0,
+      "media_diaria_saida": 0.22,
+      "total_saida_historica": 30,
+      "cobertura_dias": 69.5,
       "alerta_estoque": false
     },
     {
@@ -18110,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9373,
+      "item_id": 43,
+      "produto_nome": "Atenolol 50mg CPR",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 15,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:39:50",
+      "item": "Atenolol 50mg CPR",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9372,
       "item_id": 44,
       "produto_nome": "Clopidogrel 75mg CP",
@@ -25592,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:32:04",
       "item": "Cateter tipo óculos adulto",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8873,
-      "item_id": 281,
-      "produto_nome": "Luva P procedimento",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-22 10:31:56",
-      "item": "Luva P procedimento",
       "usuario": "Assucena"
     }
   ]
