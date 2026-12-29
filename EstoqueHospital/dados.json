@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 16:07:17",
+  "atualizado_em": "29/12/2026 16:07:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37581,
-    "total_geral": 138948,
+    "total_farmacia": 37531,
+    "total_geral": 138898,
     "perto_de_terminar": 36,
     "zerados": 17
   },
@@ -6160,19 +6160,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1075,
-      "farmacia": 175,
+      "farmacia": 125,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1250,
+      "total": 1200,
       "minimo": 300,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:40:36",
+      "atualizado_em": "2026-12-29 16:07:26",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6186,17 +6186,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 200
+          "quantidade": 150
         }
       ],
       "minimo_manual": 300,
-      "minimo_alerta": 1022,
-      "previsao_20_dias": 1022,
+      "minimo_alerta": 1029,
+      "previsao_20_dias": 1029,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 51.08,
-      "total_saida_historica": 7100,
-      "cobertura_dias": 24.5,
+      "media_diaria_saida": 51.44,
+      "total_saida_historica": 7150,
+      "cobertura_dias": 23.3,
       "alerta_estoque": false
     },
     {
@@ -18104,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9392,
+      "item_id": 220,
+      "produto_nome": "Equipo macrogotas",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 50,
+      "responsavel": "Leiliana",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-29 16:07:26",
+      "item": "Equipo macrogotas",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9391,
       "item_id": 397,
       "produto_nome": "Dispositivo intravenoso Gelco nº 18",
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 14:06:42",
       "item": "Tramadol 50mg/ml 2ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8892,
-      "item_id": 228,
-      "produto_nome": "Omeprazol sódico 40mg AMP",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 6,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 10:35:08",
-      "item": "Omeprazol sódico 40mg AMP",
       "usuario": "Assucena"
     }
   ]
