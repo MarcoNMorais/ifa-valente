@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:40:00",
+  "atualizado_em": "29/12/2026 10:40:12",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37855,
-    "total_geral": 139222,
+    "total_farmacia": 37835,
+    "total_geral": 139202,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -8330,19 +8330,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 880,
-      "farmacia": 50,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 930,
+      "total": 910,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:35:28",
+      "atualizado_em": "2026-12-29 10:40:10",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8356,17 +8356,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 458,
-      "previsao_20_dias": 458,
+      "minimo_alerta": 461,
+      "previsao_20_dias": 461,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 22.86,
-      "total_saida_historica": 3178,
-      "cobertura_dias": 40.7,
+      "media_diaria_saida": 23.01,
+      "total_saida_historica": 3198,
+      "cobertura_dias": 39.6,
       "alerta_estoque": false
     },
     {
@@ -18104,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9375,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:40:10",
+      "item": "Gelco nº 22",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9374,
       "item_id": 329,
       "produto_nome": "Polifix",
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:32:18",
       "item": "Caixa de perfurocortante",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8875,
-      "item_id": 203,
-      "produto_nome": "Soro fisiológico 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Assucena",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-22 10:32:11",
-      "item": "Soro fisiológico 250ml",
       "usuario": "Assucena"
     }
   ]
