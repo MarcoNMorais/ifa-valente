@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:34:13",
+  "atualizado_em": "29/12/2026 10:34:20",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101757,
-    "total_farmacia": 38142,
-    "total_geral": 139899,
+    "total_farmacia": 38112,
+    "total_geral": 139869,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -5427,19 +5427,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 1130,
+      "farmacia": 1100,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1130,
+      "total": 1100,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:27:25",
+      "atualizado_em": "2026-12-29 10:34:17",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5447,17 +5447,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1210
+          "quantidade": 1180
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 857,
-      "previsao_20_dias": 857,
+      "minimo_alerta": 861,
+      "previsao_20_dias": 861,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 42.81,
-      "total_saida_historica": 5950,
-      "cobertura_dias": 26.4,
+      "media_diaria_saida": 43.02,
+      "total_saida_historica": 5980,
+      "cobertura_dias": 25.6,
       "alerta_estoque": false
     },
     {
@@ -18116,6 +18116,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9332,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 30,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:34:17",
+      "item": "Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9331,
       "item_id": 61,
       "produto_nome": "Cetoprofeno IM 50mg",
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 16:37:07",
       "item": "Scalp nº 21",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8832,
-      "item_id": 98,
-      "produto_nome": "Scalp nº 23",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 16:36:59",
-      "item": "Scalp nº 23",
       "usuario": "Leiliana"
     }
   ]
