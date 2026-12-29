@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 16:07:07",
+  "atualizado_em": "29/12/2026 16:07:17",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37591,
-    "total_geral": 138958,
+    "total_farmacia": 37581,
+    "total_geral": 138948,
     "perto_de_terminar": 36,
     "zerados": 17
   },
@@ -5639,19 +5639,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 70,
-      "farmacia": 40,
+      "farmacia": 30,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 110,
+      "total": 100,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-29 16:07:15",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5665,17 +5665,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 11,
-      "previsao_20_dias": 11,
+      "minimo_alerta": 13,
+      "previsao_20_dias": 13,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 111,
-      "media_diaria_saida": 0.54,
-      "total_saida_historica": 60,
-      "cobertura_dias": 203.5,
+      "media_diaria_saida": 0.63,
+      "total_saida_historica": 70,
+      "cobertura_dias": 158.6,
       "alerta_estoque": false
     },
     {
@@ -18104,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9391,
+      "item_id": 397,
+      "produto_nome": "Dispositivo intravenoso Gelco nº 18",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-29 16:07:15",
+      "item": "Dispositivo intravenoso Gelco nº 18",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9390,
       "item_id": 177,
       "produto_nome": "Gelco nº 22",
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:35:08",
       "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8891,
-      "item_id": 68,
-      "produto_nome": "Dexametasona",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 10:35:00",
-      "item": "Dexametasona",
       "usuario": "Assucena"
     }
   ]
