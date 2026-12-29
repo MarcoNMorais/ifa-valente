@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:38:38",
+  "atualizado_em": "29/12/2026 10:38:45",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101517,
-    "total_farmacia": 37756,
-    "total_geral": 139273,
+    "total_farmacia": 37755,
+    "total_geral": 139272,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -3196,19 +3196,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 22,
+      "farmacia": 21,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 22,
+      "total": 21,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Carga Farmácia 227-288",
       "obs": "Importação Farmácia 227-288",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-29 10:38:41",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3216,7 +3216,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 22
+          "quantidade": 21
         }
       ],
       "minimo_manual": 0,
@@ -3224,9 +3224,9 @@
       "previsao_20_dias": 7,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 138,
-      "media_diaria_saida": 0.32,
-      "total_saida_historica": 44,
-      "cobertura_dias": 69.0,
+      "media_diaria_saida": 0.33,
+      "total_saida_historica": 45,
+      "cobertura_dias": 64.4,
       "alerta_estoque": false
     },
     {
@@ -18110,6 +18110,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9364,
+      "item_id": 257,
+      "produto_nome": "Brometo de ipratrópio gotas",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:38:41",
+      "item": "Brometo de ipratrópio gotas",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9363,
       "item_id": 255,
       "produto_nome": "Ibuprofeno gotas",
@@ -25592,21 +25607,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:30:09",
       "item": "Seringa 20ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8864,
-      "item_id": 404,
-      "produto_nome": "soro glicofidiologoco",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 6,
-      "responsavel": "Assucena",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-22 10:29:57",
-      "item": "soro glicofidiologoco",
       "usuario": "Assucena"
     }
   ]
