@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 16:06:05",
+  "atualizado_em": "29/12/2026 16:06:18",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101367,
-    "total_farmacia": 37687,
-    "total_geral": 139054,
+    "total_farmacia": 37681,
+    "total_geral": 139048,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -2626,7 +2626,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 11
+          "quantidade": 29
         }
       ],
       "minimo_manual": 0,
@@ -3699,19 +3699,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 3,
-      "farmacia": 346,
+      "farmacia": 340,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 349,
+      "total": 343,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "recebido usf dr toninho",
-      "atualizado_em": "2026-12-29 15:04:26",
+      "atualizado_em": "2026-12-29 16:06:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3725,7 +3725,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 356
+          "quantidade": 350
         }
       ],
       "minimo_manual": 0,
@@ -3733,9 +3733,9 @@
       "previsao_20_dias": 310,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 15.45,
-      "total_saida_historica": 2148,
-      "cobertura_dias": 22.6,
+      "media_diaria_saida": 15.5,
+      "total_saida_historica": 2154,
+      "cobertura_dias": 22.1,
       "alerta_estoque": false
     },
     {
@@ -18104,6 +18104,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9385,
+      "item_id": 59,
+      "produto_nome": "Ceftriaxona 1g",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Leiliana",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-29 16:06:16",
+      "item": "Ceftriaxona 1g",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9384,
       "item_id": 55,
       "produto_nome": "Benzilpenicilina 1.200",
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 10:34:20",
       "item": "Seringa 10ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8885,
-      "item_id": 155,
-      "produto_nome": "Bolsa coletora",
-      "tipo": "Farmácia para Posto de Internamento",
-      "origem": "Farmácia",
-      "destino": "Posto de Internamento",
-      "quantidade": 2,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 10:34:12",
-      "item": "Bolsa coletora",
       "usuario": "Assucena"
     }
   ]
