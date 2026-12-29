@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 10:36:24",
+  "atualizado_em": "29/12/2026 10:36:34",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101517,
-    "total_farmacia": 38071,
-    "total_geral": 139588,
+    "total_farmacia": 38011,
+    "total_geral": 139528,
     "perto_de_terminar": 35,
     "zerados": 17
   },
@@ -16285,19 +16285,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 1880,
-      "farmacia": 240,
+      "farmacia": 180,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2120,
+      "total": 2060,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:36:22",
+      "atualizado_em": "2026-12-29 10:36:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16311,17 +16311,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 300
+          "quantidade": 240
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 838,
-      "previsao_20_dias": 838,
+      "minimo_alerta": 847,
+      "previsao_20_dias": 847,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 139,
-      "media_diaria_saida": 41.87,
-      "total_saida_historica": 5820,
-      "cobertura_dias": 50.6,
+      "media_diaria_saida": 42.3,
+      "total_saida_historica": 5880,
+      "cobertura_dias": 48.7,
       "alerta_estoque": false
     },
     {
@@ -18115,6 +18115,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9346,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-28",
+      "obs": "",
+      "criado_em": "2026-12-29 10:36:32",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9345,
       "item_id": 202,
@@ -25598,21 +25613,6 @@
       "obs": "",
       "criado_em": "2026-12-21 16:39:40",
       "item": "Caixa de perfurocortante",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8846,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-21",
-      "obs": "",
-      "criado_em": "2026-12-21 16:39:20",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
   ]
