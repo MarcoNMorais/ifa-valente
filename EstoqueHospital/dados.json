@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "29/12/2026 16:07:59",
+  "atualizado_em": "29/12/2026 16:08:24",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101367,
-    "total_farmacia": 37500,
+    "total_almoxarifado": 101267,
+    "total_farmacia": 37600,
     "total_geral": 138867,
     "perto_de_terminar": 36,
     "zerados": 17
@@ -13776,8 +13776,8 @@
       "nome": "Seringa 20ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 6720,
-      "farmacia": 15,
+      "almoxarifado": 6620,
+      "farmacia": 115,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13789,7 +13789,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:36:54",
+      "atualizado_em": "2026-12-29 16:08:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13797,13 +13797,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 6770
+          "quantidade": 6670
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 40
+          "quantidade": 140
         }
       ],
       "minimo_manual": 0,
@@ -18103,6 +18103,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9396,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Leiliana",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-29 16:08:22",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9395,
       "item_id": 82,
@@ -25586,21 +25601,6 @@
       "obs": "",
       "criado_em": "2026-12-22 14:07:55",
       "item": "Escopolamina + Dipirona",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8896,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 14:07:31",
-      "item": "Dipirona",
       "usuario": "Assucena"
     }
   ]
