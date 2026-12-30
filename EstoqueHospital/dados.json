@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "30/12/2026 11:50:01",
+  "atualizado_em": "30/12/2026 11:50:14",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101157,
-    "total_farmacia": 37192,
+    "total_almoxarifado": 100907,
+    "total_farmacia": 37442,
     "total_geral": 138349,
     "perto_de_terminar": 36,
     "zerados": 18
@@ -13671,8 +13671,8 @@
       "nome": "Seringa 10ml",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 4850,
-      "farmacia": 6,
+      "almoxarifado": 4600,
+      "farmacia": 256,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -13684,7 +13684,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 16:08:43",
+      "atualizado_em": "2026-12-30 11:50:12",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13692,13 +13692,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 4850
+          "quantidade": 4600
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 66
+          "quantidade": 316
         }
       ],
       "minimo_manual": 0,
@@ -18090,6 +18090,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9428,
+      "item_id": 103,
+      "produto_nome": "Seringa 10ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 250,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:50:12",
+      "item": "Seringa 10ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9427,
       "item_id": 274,
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:33:30",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8928,
-      "item_id": 226,
-      "produto_nome": "Enoxaparina sódica 40mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:33:21",
-      "item": "Enoxaparina sódica 40mg",
       "usuario": "Leiliana"
     }
   ]
