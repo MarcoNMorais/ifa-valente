@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:51:27",
+  "atualizado_em": "30/12/2026 11:51:35",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 37298,
-    "total_geral": 138205,
+    "total_farmacia": 37297,
+    "total_geral": 138204,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -5116,19 +5116,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 8,
+      "farmacia": 7,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 8,
+      "total": 7,
       "minimo": 0,
       "validade": "04/28",
       "lote": "",
       "origem": "Carga Farmácia 227-288",
       "obs": "Importação Farmácia 227-288",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-30 11:51:33",
       "validade_mais_proxima": "04/28",
       "vencimento_mais_proximo": "04/28",
       "lotes_validade": [
@@ -5136,7 +5136,7 @@
           "local": "farmacia",
           "validade": "04/28",
           "lote": "",
-          "quantidade": 8
+          "quantidade": 7
         }
       ],
       "minimo_manual": 0,
@@ -5144,9 +5144,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 135,
-      "media_diaria_saida": 0.1,
-      "total_saida_historica": 14,
-      "cobertura_dias": 77.1,
+      "media_diaria_saida": 0.11,
+      "total_saida_historica": 15,
+      "cobertura_dias": 63.0,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9439,
+      "item_id": 244,
+      "produto_nome": "Dexclorfeniramina 0,4mg/ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:51:33",
+      "item": "Dexclorfeniramina 0,4mg/ml",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9438,
       "item_id": 380,
       "produto_nome": "OLEO MINERAL",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:06:49",
       "item": "Seringa 3ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8939,
-      "item_id": 274,
-      "produto_nome": "Seringa 20ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 250,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:06:12",
-      "item": "Seringa 20ml",
       "usuario": "Leiliana"
     }
   ]
