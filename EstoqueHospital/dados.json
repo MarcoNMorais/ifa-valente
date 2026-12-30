@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:49:13",
+  "atualizado_em": "30/12/2026 11:49:20",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101157,
-    "total_farmacia": 37353,
-    "total_geral": 138510,
+    "total_farmacia": 37333,
+    "total_geral": 138490,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -8323,19 +8323,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 780,
-      "farmacia": 110,
+      "farmacia": 90,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 890,
+      "total": 870,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-30 11:49:11",
+      "atualizado_em": "2026-12-30 11:49:14",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8349,17 +8349,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 110
+          "quantidade": 90
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 460,
-      "previsao_20_dias": 460,
+      "minimo_alerta": 463,
+      "previsao_20_dias": 463,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 140,
-      "media_diaria_saida": 22.99,
-      "total_saida_historica": 3218,
-      "cobertura_dias": 38.7,
+      "media_diaria_saida": 23.13,
+      "total_saida_historica": 3238,
+      "cobertura_dias": 37.6,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9421,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:49:14",
+      "item": "Gelco nº 22",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9420,
       "item_id": 177,
       "produto_nome": "Gelco nº 22",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:32:13",
       "item": "Seringa 3ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8921,
-      "item_id": 102,
-      "produto_nome": "Seringa 5ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:32:04",
-      "item": "Seringa 5ml",
       "usuario": "Leiliana"
     }
   ]
