@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "30/12/2026 11:48:59",
+  "atualizado_em": "30/12/2026 11:49:13",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 101257,
-    "total_farmacia": 37253,
+    "total_almoxarifado": 101157,
+    "total_farmacia": 37353,
     "total_geral": 138510,
     "perto_de_terminar": 36,
     "zerados": 18
@@ -8322,8 +8322,8 @@
       "nome": "Gelco nº 22",
       "tipo": "Material",
       "unidade": "Unidade",
-      "almoxarifado": 880,
-      "farmacia": 10,
+      "almoxarifado": 780,
+      "farmacia": 110,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -8335,7 +8335,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 16:07:05",
+      "atualizado_em": "2026-12-30 11:49:11",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8343,13 +8343,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 880
+          "quantidade": 780
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 10
+          "quantidade": 110
         }
       ],
       "minimo_manual": 0,
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9420,
+      "item_id": 177,
+      "produto_nome": "Gelco nº 22",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 100,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:49:11",
+      "item": "Gelco nº 22",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9419,
       "item_id": 285,
       "produto_nome": "Agulha 30x7",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:32:04",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8920,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:31:51",
-      "item": "Seringa 10ml",
       "usuario": "Leiliana"
     }
   ]
