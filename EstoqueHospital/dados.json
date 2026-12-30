@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:48:53",
+  "atualizado_em": "30/12/2026 11:48:59",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101257,
-    "total_farmacia": 37273,
-    "total_geral": 138530,
+    "total_farmacia": 37253,
+    "total_geral": 138510,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -818,19 +818,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 15300,
-      "farmacia": 460,
+      "farmacia": 440,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 15760,
+      "total": 15740,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:35:12",
+      "atualizado_em": "2026-12-30 11:48:57",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -844,17 +844,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 460
+          "quantidade": 440
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 643,
-      "previsao_20_dias": 643,
+      "minimo_alerta": 646,
+      "previsao_20_dias": 646,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 135,
-      "media_diaria_saida": 32.15,
-      "total_saida_historica": 4340,
-      "cobertura_dias": 490.2,
+      "media_diaria_saida": 32.3,
+      "total_saida_historica": 4360,
+      "cobertura_dias": 487.4,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9419,
+      "item_id": 285,
+      "produto_nome": "Agulha 30x7",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:48:57",
+      "item": "Agulha 30x7",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9418,
       "item_id": 331,
       "produto_nome": "Agulha 30x8",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:31:51",
       "item": "Seringa 10ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8919,
-      "item_id": 154,
-      "produto_nome": "Equipo fotossensível",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 3,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:31:30",
-      "item": "Equipo fotossensível",
       "usuario": "Leiliana"
     }
   ]
