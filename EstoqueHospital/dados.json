@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:50:22",
+  "atualizado_em": "30/12/2026 11:50:28",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 37422,
-    "total_geral": 138329,
+    "total_farmacia": 37382,
+    "total_geral": 138289,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -13856,19 +13856,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6600,
-      "farmacia": 74,
+      "farmacia": 34,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6674,
+      "total": 6634,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:40:43",
+      "atualizado_em": "2026-12-30 11:50:22",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13882,17 +13882,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 119
+          "quantidade": 79
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1192,
-      "previsao_20_dias": 1192,
+      "minimo_alerta": 1198,
+      "previsao_20_dias": 1198,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 140,
-      "media_diaria_saida": 59.58,
-      "total_saida_historica": 8341,
-      "cobertura_dias": 112.0,
+      "media_diaria_saida": 59.86,
+      "total_saida_historica": 8381,
+      "cobertura_dias": 110.8,
       "alerta_estoque": false
     },
     {
@@ -18090,6 +18090,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9430,
+      "item_id": 102,
+      "produto_nome": "Seringa 5ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 40,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:50:22",
+      "item": "Seringa 5ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9429,
       "item_id": 103,
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:34:04",
       "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8930,
-      "item_id": 201,
-      "produto_nome": "Soro Ringer Lactato 500ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 4,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:33:50",
-      "item": "Soro Ringer Lactato 500ml",
       "usuario": "Leiliana"
     }
   ]
