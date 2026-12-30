@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:51:20",
+  "atualizado_em": "30/12/2026 11:51:27",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 37299,
-    "total_geral": 138206,
+    "total_farmacia": 37298,
+    "total_geral": 138205,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -12399,19 +12399,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 17,
-      "farmacia": 11,
+      "farmacia": 10,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 28,
+      "total": 27,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-30 11:51:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -12425,7 +12425,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 11
+          "quantidade": 10
         }
       ],
       "minimo_manual": 0,
@@ -12433,9 +12433,9 @@
       "previsao_20_dias": 4,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 118,
-      "media_diaria_saida": 0.16,
-      "total_saida_historica": 19,
-      "cobertura_dias": 173.9,
+      "media_diaria_saida": 0.17,
+      "total_saida_historica": 20,
+      "cobertura_dias": 159.3,
       "alerta_estoque": false
     },
     {
@@ -18090,6 +18090,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9438,
+      "item_id": 380,
+      "produto_nome": "OLEO MINERAL",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:51:24",
+      "item": "OLEO MINERAL",
+      "usuario": "Assucena"
+    },
     {
       "id": 9437,
       "item_id": 226,
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:06:12",
       "item": "Seringa 20ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8938,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 250,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:06:04",
-      "item": "Seringa 10ml",
       "usuario": "Leiliana"
     }
   ]
