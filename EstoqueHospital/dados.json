@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:50:41",
+  "atualizado_em": "30/12/2026 11:50:47",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 37360,
-    "total_geral": 138267,
+    "total_farmacia": 37350,
+    "total_geral": 138257,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -3481,19 +3481,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 90,
-      "farmacia": 182,
+      "farmacia": 172,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 272,
+      "total": 262,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 14:04:03",
+      "atualizado_em": "2026-12-30 11:50:44",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -3507,17 +3507,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 182
+          "quantidade": 172
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 25,
-      "previsao_20_dias": 25,
+      "minimo_alerta": 26,
+      "previsao_20_dias": 26,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 135,
-      "media_diaria_saida": 1.21,
-      "total_saida_historica": 163,
-      "cobertura_dias": 225.3,
+      "media_diaria_saida": 1.28,
+      "total_saida_historica": 173,
+      "cobertura_dias": 204.5,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9433,
+      "item_id": 291,
+      "produto_nome": "Cateter tipo óculos adulto",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:50:44",
+      "item": "Cateter tipo óculos adulto",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9432,
       "item_id": 181,
       "produto_nome": "Luva de látex tam. M",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-22 16:34:47",
       "item": "Soro glicose 5% 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8933,
-      "item_id": 206,
-      "produto_nome": "Soro glicose 5% 250ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 2,
-      "responsavel": "Leiliana",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 16:34:39",
-      "item": "Soro glicose 5% 250ml",
       "usuario": "Leiliana"
     }
   ]
