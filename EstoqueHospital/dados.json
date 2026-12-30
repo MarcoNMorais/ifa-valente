@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:52:45",
+  "atualizado_em": "30/12/2026 11:52:51",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 37092,
-    "total_geral": 137999,
+    "total_farmacia": 37080,
+    "total_geral": 137987,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -1825,19 +1825,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1346,
-      "farmacia": 261,
+      "farmacia": 249,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1607,
+      "total": 1595,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-29 10:37:20",
+      "atualizado_em": "2026-12-30 11:52:48",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -1851,17 +1851,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 261
+          "quantidade": 249
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 67,
-      "previsao_20_dias": 67,
+      "minimo_alerta": 69,
+      "previsao_20_dias": 69,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 140,
-      "media_diaria_saida": 3.35,
-      "total_saida_historica": 469,
-      "cobertura_dias": 479.7,
+      "media_diaria_saida": 3.44,
+      "total_saida_historica": 481,
+      "cobertura_dias": 464.2,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9449,
+      "item_id": 151,
+      "produto_nome": "Atadura crepon nº 15",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 12,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:52:48",
+      "item": "Atadura crepon nº 15",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9448,
       "item_id": 152,
       "produto_nome": "Atadura crepon nº 10",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:09:11",
       "item": "Dexametasona",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8949,
-      "item_id": 238,
-      "produto_nome": "Ondansetrona 2mg/ml 2ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:09:02",
-      "item": "Ondansetrona 2mg/ml 2ml",
       "usuario": "Leiliana"
     }
   ]
