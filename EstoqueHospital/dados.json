@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/12/2026 11:47:16",
+  "atualizado_em": "30/12/2026 11:47:26",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 101257,
-    "total_farmacia": 37535,
-    "total_geral": 138792,
+    "total_farmacia": 37515,
+    "total_geral": 138772,
     "perto_de_terminar": 36,
     "zerados": 17
   },
@@ -6338,19 +6338,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 14,
-      "farmacia": 155,
+      "farmacia": 135,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 169,
+      "total": 149,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "usf populares ",
-      "atualizado_em": "2026-12-28 14:16:52",
+      "atualizado_em": "2026-12-30 11:47:24",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -6364,17 +6364,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 155
+          "quantidade": 135
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 194,
-      "previsao_20_dias": 194,
+      "minimo_alerta": 197,
+      "previsao_20_dias": 197,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 140,
-      "media_diaria_saida": 9.69,
-      "total_saida_historica": 1356,
-      "cobertura_dias": 17.4,
+      "media_diaria_saida": 9.83,
+      "total_saida_historica": 1376,
+      "cobertura_dias": 15.2,
       "alerta_estoque": true
     },
     {
@@ -18098,6 +18098,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9409,
+      "item_id": 76,
+      "produto_nome": "Escopolamina + Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-29",
+      "obs": "",
+      "criado_em": "2026-12-30 11:47:24",
+      "item": "Escopolamina + Dipirona",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9408,
       "item_id": 205,
       "produto_nome": "Soro glicose 5% 500ml",
@@ -25579,21 +25594,6 @@
       "data": "2026-12-22",
       "obs": "",
       "criado_em": "2026-12-22 14:11:19",
-      "item": "Eletrodo ECG descartável",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 8909,
-      "item_id": 163,
-      "produto_nome": "Eletrodo ECG descartável",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 5,
-      "responsavel": "Assucena",
-      "data": "2026-12-22",
-      "obs": "",
-      "criado_em": "2026-12-22 14:11:02",
       "item": "Eletrodo ECG descartável",
       "usuario": "Assucena"
     }
