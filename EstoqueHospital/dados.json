@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 11:31:41",
+  "atualizado_em": "31/12/2026 11:31:49",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 36969,
-    "total_geral": 137356,
+    "total_farmacia": 36909,
+    "total_geral": 137296,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -16254,19 +16254,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 1880,
-      "farmacia": 120,
+      "farmacia": 60,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 2000,
+      "total": 1940,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-30 11:49:50",
+      "atualizado_em": "2026-12-31 11:31:47",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16280,17 +16280,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 180
+          "quantidade": 120
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 843,
-      "previsao_20_dias": 843,
+      "minimo_alerta": 852,
+      "previsao_20_dias": 852,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 42.13,
-      "total_saida_historica": 5940,
-      "cobertura_dias": 47.5,
+      "media_diaria_saida": 42.55,
+      "total_saida_historica": 6000,
+      "cobertura_dias": 45.6,
       "alerta_estoque": false
     },
     {
@@ -18084,6 +18084,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9498,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 60,
+      "responsavel": "Assucena",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 11:31:47",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9497,
       "item_id": 329,
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-23 16:29:14",
       "item": "Gelco nº 22",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8998,
-      "item_id": 70,
-      "produto_nome": "Dipirona",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 16:29:01",
-      "item": "Dipirona",
       "usuario": "Leiliana"
     }
   ]
