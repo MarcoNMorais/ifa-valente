@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "31/12/2026 14:51:03",
+  "atualizado_em": "31/12/2026 14:51:19",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
-    "total_almoxarifado": 100287,
-    "total_farmacia": 36457,
+    "total_almoxarifado": 100107,
+    "total_farmacia": 36637,
     "total_geral": 136744,
     "perto_de_terminar": 37,
     "zerados": 18
@@ -16253,8 +16253,8 @@
       "nome": "Soro fisiológico 100ml",
       "tipo": "Insumo",
       "unidade": "Unidade",
-      "almoxarifado": 1880,
-      "farmacia": 0,
+      "almoxarifado": 1700,
+      "farmacia": 180,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
@@ -16266,7 +16266,7 @@
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 14:51:01",
+      "atualizado_em": "2026-12-31 14:51:16",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16274,13 +16274,13 @@
           "local": "almoxarifado",
           "validade": "",
           "lote": "",
-          "quantidade": 2000
+          "quantidade": 1820
         },
         {
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 60
+          "quantidade": 240
         }
       ],
       "minimo_manual": 0,
@@ -18084,6 +18084,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9528,
+      "item_id": 202,
+      "produto_nome": "Soro fisiológico 100ml",
+      "tipo": "Almoxarifado para Farmácia",
+      "origem": "Almoxarifado",
+      "destino": "Farmácia",
+      "quantidade": 180,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:51:16",
+      "item": "Soro fisiológico 100ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9527,
       "item_id": 202,
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-24 11:19:31",
       "item": "Cimetidina 150mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 9028,
-      "item_id": 66,
-      "produto_nome": "Complexo B",
-      "tipo": "Farmácia para SALA DE PARTO",
-      "origem": "Farmácia",
-      "destino": "SALA DE PARTO",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-24",
-      "obs": "",
-      "criado_em": "2026-12-24 11:19:16",
-      "item": "Complexo B",
       "usuario": "Assucena"
     }
   ]
