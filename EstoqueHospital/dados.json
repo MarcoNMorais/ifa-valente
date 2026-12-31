@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 14:48:53",
+  "atualizado_em": "31/12/2026 14:49:03",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100287,
-    "total_farmacia": 36606,
-    "total_geral": 136893,
+    "total_farmacia": 36588,
+    "total_geral": 136875,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -16300,19 +16300,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 1530,
-      "farmacia": 81,
+      "farmacia": 63,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1611,
+      "total": 1593,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 12:58:25",
+      "atualizado_em": "2026-12-31 14:49:01",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16326,17 +16326,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 129
+          "quantidade": 111
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 522,
-      "previsao_20_dias": 522,
+      "minimo_alerta": 524,
+      "previsao_20_dias": 524,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 26.07,
-      "total_saida_historica": 3676,
-      "cobertura_dias": 61.8,
+      "media_diaria_saida": 26.2,
+      "total_saida_historica": 3694,
+      "cobertura_dias": 60.8,
       "alerta_estoque": false
     },
     {
@@ -18084,6 +18084,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9519,
+      "item_id": 203,
+      "produto_nome": "Soro fisiológico 250ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 18,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:49:01",
+      "item": "Soro fisiológico 250ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9518,
       "item_id": 204,
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-24 11:15:53",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 9019,
-      "item_id": 205,
-      "produto_nome": "Soro glicose 5% 500ml",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 30,
-      "responsavel": "Assucena",
-      "data": "2026-12-24",
-      "obs": "",
-      "criado_em": "2026-12-24 11:15:43",
-      "item": "Soro glicose 5% 500ml",
       "usuario": "Assucena"
     }
   ]
