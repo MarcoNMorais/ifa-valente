@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 11:24:26",
+  "atualizado_em": "31/12/2026 11:24:36",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 36819,
-    "total_geral": 137726,
+    "total_farmacia": 36813,
+    "total_geral": 137720,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -16490,19 +16490,19 @@
       "tipo": "Insumo",
       "unidade": "Unidade",
       "almoxarifado": 78,
-      "farmacia": 14,
+      "farmacia": 8,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 92,
+      "total": 86,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-30 11:47:14",
+      "atualizado_em": "2026-12-31 11:24:32",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -16516,17 +16516,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 24
+          "quantidade": 18
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 31,
-      "previsao_20_dias": 31,
+      "minimo_alerta": 32,
+      "previsao_20_dias": 32,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 1.55,
-      "total_saida_historica": 218,
-      "cobertura_dias": 59.5,
+      "media_diaria_saida": 1.59,
+      "total_saida_historica": 224,
+      "cobertura_dias": 54.1,
       "alerta_estoque": false
     },
     {
@@ -18090,6 +18090,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9465,
+      "item_id": 205,
+      "produto_nome": "Soro glicose 5% 500ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 6,
+      "responsavel": "Assucena",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 11:24:32",
+      "item": "Soro glicose 5% 500ml",
+      "usuario": "Assucena"
+    },
     {
       "id": 9464,
       "item_id": 201,
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:13:52",
       "item": "Equipo macrogotas",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8965,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Almoxarifado para Farmácia",
-      "origem": "Almoxarifado",
-      "destino": "Farmácia",
-      "quantidade": 40,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:13:38",
-      "item": "Polifix",
       "usuario": "Leiliana"
     }
   ]
