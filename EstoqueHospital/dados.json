@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 11:24:04",
+  "atualizado_em": "31/12/2026 11:24:10",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100907,
-    "total_farmacia": 36859,
-    "total_geral": 137766,
+    "total_farmacia": 36849,
+    "total_geral": 137756,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -8639,19 +8639,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 130,
-      "farmacia": 46,
+      "farmacia": 36,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 176,
+      "total": 166,
       "minimo": 50,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:10:34",
+      "atualizado_em": "2026-12-31 11:24:08",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -8665,17 +8665,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 46
+          "quantidade": 36
         }
       ],
       "minimo_manual": 50,
-      "minimo_alerta": 46,
-      "previsao_20_dias": 46,
+      "minimo_alerta": 48,
+      "previsao_20_dias": 48,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 128,
-      "media_diaria_saida": 2.28,
-      "total_saida_historica": 292,
-      "cobertura_dias": 77.2,
+      "media_diaria_saida": 2.36,
+      "total_saida_historica": 302,
+      "cobertura_dias": 70.4,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9462,
+      "item_id": 350,
+      "produto_nome": "GLICOSE 50% AMP 10ML",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Assucena",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 11:24:08",
+      "item": "GLICOSE 50% AMP 10ML",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9461,
       "item_id": 409,
       "produto_nome": "acido tranexamico inj",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:13:13",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8962,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:13:06",
-      "item": "Seringa 10ml",
       "usuario": "Leiliana"
     }
   ]
