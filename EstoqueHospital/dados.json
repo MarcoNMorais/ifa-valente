@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 14:53:30",
+  "atualizado_em": "31/12/2026 14:53:40",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100107,
-    "total_farmacia": 36544,
-    "total_geral": 136651,
+    "total_farmacia": 36524,
+    "total_geral": 136631,
     "perto_de_terminar": 38,
     "zerados": 18
   },
@@ -13758,19 +13758,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 6620,
-      "farmacia": 25,
+      "farmacia": 5,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 6645,
+      "total": 6625,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 14:47:36",
+      "atualizado_em": "2026-12-31 14:53:37",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13784,17 +13784,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 30
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 773,
-      "previsao_20_dias": 773,
+      "minimo_alerta": 776,
+      "previsao_20_dias": 776,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 136,
-      "media_diaria_saida": 38.64,
-      "total_saida_historica": 5255,
-      "cobertura_dias": 172.0,
+      "media_diaria_saida": 38.79,
+      "total_saida_historica": 5275,
+      "cobertura_dias": 170.8,
       "alerta_estoque": false
     },
     {
@@ -18084,6 +18084,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9538,
+      "item_id": 274,
+      "produto_nome": "Seringa 20ml",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:53:37",
+      "item": "Seringa 20ml",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9537,
       "item_id": 103,
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-24 11:20:50",
       "item": "Cetoprofeno IM 50mg",
-      "usuario": "Assucena"
-    },
-    {
-      "id": 9038,
-      "item_id": 195,
-      "produto_nome": "Tira Reagente G-Tech",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 1,
-      "responsavel": "Assucena",
-      "data": "2026-12-24",
-      "obs": "",
-      "criado_em": "2026-12-24 11:20:42",
-      "item": "Tira Reagente G-Tech",
       "usuario": "Assucena"
     }
   ]
