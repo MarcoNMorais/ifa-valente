@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 11:28:28",
+  "atualizado_em": "31/12/2026 11:31:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 36997,
-    "total_geral": 137384,
+    "total_farmacia": 36996,
+    "total_geral": 137383,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -10260,19 +10260,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 29,
-      "farmacia": 7,
+      "farmacia": 6,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 36,
+      "total": 35,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-28 11:40:05",
+      "atualizado_em": "2026-12-31 11:31:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -10286,7 +10286,7 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 8
+          "quantidade": 7
         }
       ],
       "minimo_manual": 0,
@@ -10294,9 +10294,9 @@
       "previsao_20_dias": 3,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 0.13,
-      "total_saida_historica": 16,
-      "cobertura_dias": 267.8,
+      "media_diaria_saida": 0.14,
+      "total_saida_historica": 17,
+      "cobertura_dias": 245.0,
       "alerta_estoque": false
     },
     {
@@ -18085,6 +18085,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9493,
+      "item_id": 377,
+      "produto_nome": "LORATADINA SUSPENSÃO",
+      "tipo": "Farmácia para Posto de Internamento",
+      "origem": "Farmácia",
+      "destino": "Posto de Internamento",
+      "quantidade": 1,
+      "responsavel": "Assucena",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 11:31:00",
+      "item": "LORATADINA SUSPENSÃO",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9492,
       "item_id": 60,
       "produto_nome": "Cetoprofeno EV 100mg",
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-23 16:28:15",
       "item": "Ceftriaxona 1g",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8993,
-      "item_id": 60,
-      "produto_nome": "Cetoprofeno EV 100mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 16:28:05",
-      "item": "Cetoprofeno EV 100mg",
       "usuario": "Leiliana"
     }
   ]
