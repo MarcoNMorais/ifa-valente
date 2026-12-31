@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 14:46:27",
+  "atualizado_em": "31/12/2026 14:46:37",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 36795,
-    "total_geral": 137182,
+    "total_farmacia": 36775,
+    "total_geral": 137162,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -5408,19 +5408,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 0,
-      "farmacia": 1020,
+      "farmacia": 1000,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1020,
+      "total": 1000,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 12:58:25",
+      "atualizado_em": "2026-12-31 14:46:35",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -5428,17 +5428,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 1100
+          "quantidade": 1080
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 860,
-      "previsao_20_dias": 860,
+      "minimo_alerta": 863,
+      "previsao_20_dias": 863,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 42.98,
-      "total_saida_historica": 6060,
-      "cobertura_dias": 23.7,
+      "media_diaria_saida": 43.12,
+      "total_saida_historica": 6080,
+      "cobertura_dias": 23.2,
       "alerta_estoque": false
     },
     {
@@ -18085,6 +18085,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9505,
+      "item_id": 70,
+      "produto_nome": "Dipirona",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:46:35",
+      "item": "Dipirona",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9504,
       "item_id": 59,
       "produto_nome": "Ceftriaxona 1g",
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-23 16:30:21",
       "item": "Soro fisiológico 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 9005,
-      "item_id": 220,
-      "produto_nome": "Equipo macrogotas",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 25,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 16:30:11",
-      "item": "Equipo macrogotas",
       "usuario": "Leiliana"
     }
   ]
