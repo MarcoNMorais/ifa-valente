@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 11:27:06",
+  "atualizado_em": "31/12/2026 11:27:15",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 37120,
-    "total_geral": 137507,
+    "total_farmacia": 37100,
+    "total_geral": 137487,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -600,19 +600,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 3200,
-      "farmacia": 235,
+      "farmacia": 215,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 3435,
+      "total": 3415,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 11:22:51",
+      "atualizado_em": "2026-12-31 11:27:13",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -626,17 +626,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 235
+          "quantidade": 215
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 1911,
-      "previsao_20_dias": 1911,
+      "minimo_alerta": 1914,
+      "previsao_20_dias": 1914,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 119,
-      "media_diaria_saida": 95.5,
-      "total_saida_historica": 11365,
-      "cobertura_dias": 36.0,
+      "media_diaria_saida": 95.67,
+      "total_saida_historica": 11385,
+      "cobertura_dias": 35.7,
       "alerta_estoque": false
     },
     {
@@ -18091,6 +18091,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9483,
+      "item_id": 390,
+      "produto_nome": "AGULHA  40X1,2",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 20,
+      "responsavel": "Assucena",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 11:27:13",
+      "item": "AGULHA  40X1,2",
+      "usuario": "Assucena"
+    },
+    {
       "id": 9482,
       "item_id": 231,
       "produto_nome": "Etilefrina 0,5mg/ml 1ml",
@@ -25573,21 +25588,6 @@
       "obs": "",
       "criado_em": "2026-12-23 14:18:35",
       "item": "Omeprazol sódico 40mg AMP",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 8983,
-      "item_id": 53,
-      "produto_nome": "Ácido Tranexâmico 50mg",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 20,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 14:18:21",
-      "item": "Ácido Tranexâmico 50mg",
       "usuario": "Leiliana"
     }
   ]
