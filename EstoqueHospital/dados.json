@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 12:58:27",
+  "atualizado_em": "31/12/2026 14:46:02",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 36833,
-    "total_geral": 137220,
+    "total_farmacia": 36823,
+    "total_geral": 137210,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -2593,19 +2593,19 @@
       "tipo": "Medicamento",
       "unidade": "Unidade",
       "almoxarifado": 230,
-      "farmacia": 11,
+      "farmacia": 1,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 241,
+      "total": 231,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 12:58:25",
+      "atualizado_em": "2026-12-31 14:46:00",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -2619,17 +2619,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 29
+          "quantidade": 19
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 143,
-      "previsao_20_dias": 143,
+      "minimo_alerta": 144,
+      "previsao_20_dias": 144,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 7.11,
-      "total_saida_historica": 1003,
-      "cobertura_dias": 33.9,
+      "media_diaria_saida": 7.18,
+      "total_saida_historica": 1013,
+      "cobertura_dias": 32.2,
       "alerta_estoque": false
     },
     {
@@ -18085,6 +18085,21 @@
   ],
   "movimentacoes": [
     {
+      "id": 9502,
+      "item_id": 55,
+      "produto_nome": "Benzilpenicilina 1.200",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 10,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:46:00",
+      "item": "Benzilpenicilina 1.200",
+      "usuario": "Leiliana"
+    },
+    {
       "id": 9501,
       "item_id": 397,
       "produto_nome": "Dispositivo intravenoso Gelco nº 18",
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-23 16:29:54",
       "item": "Seringa 5ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 9002,
-      "item_id": 103,
-      "produto_nome": "Seringa 10ml",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 30,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 16:29:44",
-      "item": "Seringa 10ml",
       "usuario": "Leiliana"
     }
   ]
