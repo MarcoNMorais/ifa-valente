@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "31/12/2026 14:47:17",
+  "atualizado_em": "31/12/2026 14:47:29",
   "origem": "Controle Local de Estoque Hospitalar",
   "resumo": {
     "itens": 426,
     "total_almoxarifado": 100387,
-    "total_farmacia": 36689,
-    "total_geral": 137076,
+    "total_farmacia": 36674,
+    "total_geral": 137061,
     "perto_de_terminar": 36,
     "zerados": 18
   },
@@ -13580,19 +13580,19 @@
       "tipo": "Material",
       "unidade": "Unidade",
       "almoxarifado": 1160,
-      "farmacia": 40,
+      "farmacia": 25,
       "sala_medicacoes": 0,
       "internamento": 0,
       "sala_cirurgica": 0,
       "baixa": 0,
       "outro": 0,
-      "total": 1200,
+      "total": 1185,
       "minimo": 0,
       "validade": "",
       "lote": "",
       "origem": "Entrada externa",
       "obs": "",
-      "atualizado_em": "2026-12-31 12:58:25",
+      "atualizado_em": "2026-12-31 14:47:27",
       "validade_mais_proxima": "",
       "vencimento_mais_proximo": "",
       "lotes_validade": [
@@ -13606,17 +13606,17 @@
           "local": "farmacia",
           "validade": "",
           "lote": "",
-          "quantidade": 50
+          "quantidade": 35
         }
       ],
       "minimo_manual": 0,
-      "minimo_alerta": 198,
-      "previsao_20_dias": 198,
+      "minimo_alerta": 200,
+      "previsao_20_dias": 200,
       "criterio_alerta": "media_uso_20_dias",
       "dias_historico": 141,
-      "media_diaria_saida": 9.87,
-      "total_saida_historica": 1392,
-      "cobertura_dias": 121.6,
+      "media_diaria_saida": 9.98,
+      "total_saida_historica": 1407,
+      "cobertura_dias": 118.8,
       "alerta_estoque": false
     },
     {
@@ -18084,6 +18084,21 @@
     }
   ],
   "movimentacoes": [
+    {
+      "id": 9510,
+      "item_id": 98,
+      "produto_nome": "Scalp nº 23",
+      "tipo": "Farmácia para Sala de Medicações",
+      "origem": "Farmácia",
+      "destino": "Sala de Medicações",
+      "quantidade": 15,
+      "responsavel": "Leiliana",
+      "data": "2026-12-31",
+      "obs": "",
+      "criado_em": "2026-12-31 14:47:27",
+      "item": "Scalp nº 23",
+      "usuario": "Leiliana"
+    },
     {
       "id": 9509,
       "item_id": 97,
@@ -25567,21 +25582,6 @@
       "obs": "",
       "criado_em": "2026-12-23 16:39:34",
       "item": "Soro Ringer Lactato 500ml",
-      "usuario": "Leiliana"
-    },
-    {
-      "id": 9010,
-      "item_id": 329,
-      "produto_nome": "Polifix",
-      "tipo": "Farmácia para Sala de Medicações",
-      "origem": "Farmácia",
-      "destino": "Sala de Medicações",
-      "quantidade": 10,
-      "responsavel": "Leiliana",
-      "data": "2026-12-23",
-      "obs": "",
-      "criado_em": "2026-12-23 16:30:58",
-      "item": "Polifix",
       "usuario": "Leiliana"
     }
   ]
